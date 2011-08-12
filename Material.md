@@ -11,7 +11,7 @@ Then on our material nodes, as with all node types, we need only specify only th
 
 ##Usage Example
 
-The following example defines a sphere [[geometry]], wrapped with a directional [[lights - Defining Illumination|light]] source and a material that specifies how the geometry reflects the light components.
+The following example defines a sphere [[geometry]], wrapped with a directional [[light]] source and a material that specifies how the geometry reflects the light components.
 
 ````javascript
 {
