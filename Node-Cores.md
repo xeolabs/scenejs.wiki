@@ -8,6 +8,7 @@ The second part is called a **core**, and that may be reused among nodes of the 
 ##Example
 
 In this example we define a [[geometry]] and a [[material]] within a [[library]], assigning our own core IDs to those nodes. Then further down we define a section of scene that has a [[geometry]] and a [[material]] that reuse the cores defined by those nodes. Recall that a library node simply prevents its sub-nodes from being independently traversed into. We just use one here to help illustrate how cores can be used to implement content reuse within a scene graph.
+
 ````javascript
 {
     type: "library",  // Prevents traversal into children
