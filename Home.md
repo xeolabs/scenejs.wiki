@@ -1,6 +1,8 @@
 SceneJS is a WebGL-based 3D engine geared for engineering and data visualisation, where the
 priority requirement is high frame rates for thousands of individually pickable and articulated objects.
 
+![Tron Tank Demo](http://scenejs.org/images/tron-tank.jpg)
+
 ## Key Features:
 
  * [[JSON API]]
