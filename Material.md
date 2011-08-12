@@ -12,6 +12,7 @@ Then on our material nodes, as with all node types, we need only specify only th
 ##Usage Example
 
 The following example defines a sphere [[geometry - Defining Shapes|geometry]], wrapped with a directional [[lights - Defining Illumination|light]] source and a material that specifies how the geometry reflects the light components.
+
 ````javascript
 {
     type: "light",
@@ -47,6 +48,7 @@ Now lets make the sphere transparent. In the example below, we'll add an 'alpha'
 * We could put that flag on any node on the path from the geometry to the root, including the geometry.
 
 When we have multiple transparent objects, it may be a good idea to use [[node - layer#x-Ordered Selection of Layers-Transparency with Layers|transparency with layers]] to control the order in which they blend.
+
 ````javascript
 {
     type: "light",
