@@ -128,7 +128,7 @@ This is a useful technique for optimising scene performance (as used in games su
 
 It also allows us to apply different [[material]]s, [[texture]]s, transforms etc. to different portions of the same mesh. We'll demonstrate how to do that with an example, where we apply two different [[texture]]s to separate portions of a cube-shaped mesh, like this:
 
-[[image:composite-mesh.jpg align="center"]]
+![Composite Mesh](http://scenejs.wikispaces.com/file/view/composite-mesh.jpg)
 
 We'll define the same cube as before, but this time composed of three geometry nodes in a hierarchy; the root geometry defines the position, normal and UV coordinate arrays, while child geometry nodes each define a portion of the face index list. Furthermore, the child geometry's are each wrapped in a different texture node, so that the portions have different textures applied. In this example, both child-geometry's are wrapped in the same material.
 
