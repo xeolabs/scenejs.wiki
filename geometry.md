@@ -86,7 +86,7 @@ The following example defines a cube, with positions, normals, UV coordinates an
 We can also define a colour at each vertex, to interpolate the colors across the faces. These colours will define the **base colour** which colours defined by the interaction of [[material]] and [[light]] nodes will multiply by, then [[texture]] nodes will then either multiply or add to the final result.
 
 
-[[image:vertex-colors.jpg align="center"]]
+[[![x](http://scenejs.wikispaces.com/file/view/vertex-colors.jpg) align="center"]]
 
 
 To create the colors in the cube above, we add this colors array to our geometry, which consists of sets of red, green, blue and alpha values:
