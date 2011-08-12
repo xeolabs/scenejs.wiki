@@ -1,0 +1,69 @@
+Following a [technique used in OpenSG](http://www.opensg.org/htdocs/doc-1.8/PageSystemNodesNCores.html), a scene graph node has two parts:
+
+- generic node information such as children, parent, type, ID etc, and
+- type-specific information, such as geometry or material attributes
+
+The second part is called a **core**, and that may be reused among nodes of the same type, as shown below.
+
+##Example
+
+In this example we define a [[geometry]] and a [[material]] within a [[library]], assigning our own core IDs to those nodes. Then further down we define a section of scene that has a [[geometry]] and a [[material]] that reuse the cores defined by those nodes. Recall that a library node simply prevents its sub-nodes from being independently traversed into. We just use one here to help illustrate how cores can be used to implement content reuse within a scene graph.
+````javascript
+{
+    type: "library",  // Prevents traversal into children
+    nodes: [
+
+        {
+            type: "geometry",
+            coreId : "my-geometry-core",
+            positions: [..],
+            normals: [.,],
+            indices: [..],
+            primitive: "triangles"
+        },
+        {
+            type: "material",
+            coreId : "my-material-core",
+            baseColor: { r: 1.0 }
+        }
+   ]
+},
+{
+   type: "rotate",
+   id: "my-rotate",
+   angle: 30,
+   y: 1.0,
+
+   nodes: [
+      {
+         type: "material",
+         id: "my-material",
+         coreId: "my-material-core",
+         nodes: [
+            {
+               type: "geometry",
+               coreId: "my-geometry-core"
+            }
+         ]
+      }
+   ]
+}
+````
+
+Now we can query the ID of the the nodes' cores like this:
+
+````javascript
+var scene = SceneJs.scene("my-scene"); // Suppose this is our sceneId
+var materialCoreId = scene.findNode("my-material").getCoreId();
+var rotateCoreId = scene.findNode("my-rotate").getCoreId();
+````
+
+Since we did not specify a core ID for the [[rotate]] node, it will have created its own core instead of attempting to find one on some other rotate node. The core ID will therefore be a randomly generated ID.
+
+##Updating Cores
+
+Modifications to a core will instantly (ie. efficiently) apply to all nodes that use the core. For example, if we update the angle on either of the rotate nodes, then the angle will be set for both our rotate nodes:
+
+````javascript
+scene.findNode("my-rotate").set("angle", 45);
+````
