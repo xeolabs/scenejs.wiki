@@ -7,7 +7,7 @@ priority requirement is high frame rates for thousands of individually pickable 
  * fast
  * automatic shader generation
  * GPU state change minimisation
- * sharable OpenSG-style node cores
+ * sharable OpenSG-style [[Node Cores]]
  * geometry morphing
  * text
  * texture animation
