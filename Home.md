@@ -3,7 +3,7 @@ priority requirement is high frame rates for thousands of individually pickable 
 
 ## Key Features:
 
- * [JSON API](First Example)
+ * [JSON API]
  * fast
  * automatic shader generation
  * GPU state change minimisation
