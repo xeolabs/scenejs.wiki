@@ -1,4 +1,4 @@
-A **texture** node applies texture maps to [[geometry]] nodes contained within its subgraph.
+A **texture** node textures the [[material]] properties of [[geometry]] nodes contained within its subgraph.
 
 It may specify multiple texture layers, applied in the order specified. The layers may be applied to various [[material]] and [[geometry]] target properties, using different source images and parameters, and may be independently rotated, translated and scaled.
 
