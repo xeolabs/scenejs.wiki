@@ -15,9 +15,7 @@ It may specify multiple texture layers, applied in the order specified. The laye
 
 To demonstrate how to do basic colour-mapping using a texture, we'll create the cube below. We'll apply one texture layer, an image of General Zod, to the diffuse ("baseColor") material property of a cube geometry:
 
-
 ![Colour mapping](http://scenejs.wikispaces.com/file/view/zod-texture.jpg)
-
 
 To show the available attributes on a texture layer, we'll we'll specify all of the attributes, setting most of them to their default values. Only the layer's image URL is mandatory. We'll also rotate, translate and scale the layer a bit in the Animation section further down the page.
 
@@ -72,7 +70,6 @@ To show the available attributes on a texture layer, we'll we'll specify all of 
                     blendMode: "multiply",                 // Options are "add" (default) or
                                                            //      "multiply"
 
-
                     // Optional transformations to apply to geometry UV coordinates
                     // before they are mapped to the texture. Note that these
                     // will have some performance overhead.
@@ -106,7 +103,7 @@ To show the available attributes on a texture layer, we'll we'll specify all of 
 }
 ````
 
-##Animation## 
+##Animation
 
 ###UV Transformation
 
@@ -133,7 +130,7 @@ SceneJS.withNode("theTexture").set("layers", {
 Now to show off multi-layer textures, we'll model the planet Earth as shown below, using colour, specular and emission maps. Notice how the shininess is only on the water, and the glowing points of the city lights on the dark side of the sphere.
 
 
-[[image:earth-textured.jpg align##"center"]]
+![Texture layers](http://scenejs.wikispaces.com/file/view/earth-textured.jpg)
 
 
 This Earth consists of a sphere [[geometry - Defining Shapes|geometry]], wrapped in a [[material - Defining How a Surface Reflects Light|material]] node to define diffuse and specular properties. The material is wrapped by a texture node that applies one layer to the material's diffuse color (baseColor) to create the land and oceans, a second layer applied to the material's specular factor to make the oceans shiny (a specular map), and a third layer applied to the material's emmisive factor to make shining city lights (an emission map).
