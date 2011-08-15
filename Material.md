@@ -58,31 +58,36 @@ When we have multiple transparent objects, it may be a good idea to use [[node -
     specular: true,
     dir: { x: 1.0, y: 2.0, z: 0.0 }, // Direction of light from coordinate space origin
 
-    /* Enable our new material 'alpha' attribute to specify a degree of transparency
-     */
-    flags: {
-        transparent: true
-    },
+    nodes: [        
 
-    nodes: [
+        /* Enable transparency with a "transparent" flag
+         */
         {
-            type: "material",
-            baseColor:      { r: 0.9, g: 0.2, b: 0.2 },
-            specularColor:  { r: 0.9, g: 0.9, b: 0.2 },
-            emit:           0.0,
-            specular:       0.9,
-            shine:          6.0,
-
-            /* Combined with the 'transparent' flag on the super-node,
-             * this alpha value specifies 50% transparency
-             */
-            alpha: 0.5,
-
+            type: "flags",
+            flags: {
+                transparent: true
+            },
             nodes: [
                 {
-                    type: "sphere"
-                }
-            ]
+                    type: "material",
+                    baseColor:      { r: 0.9, g: 0.2, b: 0.2 },
+                    specularColor:  { r: 0.9, g: 0.9, b: 0.2 },
+                    emit:           0.0,
+                    specular:       0.9,
+                    shine:          6.0,
+
+                    /* Combined with the 'transparent' flag on the super-node,
+                     * this alpha value specifies 50% transparency
+                     */
+                    alpha: 0.5,
+
+                    nodes: [
+                        {
+                            type: "sphere"
+                        }
+                    ]
+                 }
+             ]
         }
     ]
 }
