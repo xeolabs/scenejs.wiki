@@ -8,19 +8,19 @@ SceneJS is a lean performance-oriented WebGL-based 3D engine for engineering and
  * very fast
  * automatic shader generation
  * GPU state change minimisation
- * [shareable node cores](Node Cores)
- * [geometry morphing][morphGeometry]
- * [[text]]
- * [texture animation](texture)
- * [render-to-texture](imageBuf)
- * [color, specular, glow, transparency and bump mapping](texture)
- * [rendering layers](layer)
- * [arbitrarily-aligned clipping planes](clip)
- * [multi-layered texture](texture)
- * [texture atlas support](Texture Atlases)
- * [debugging modes](Debug Modes)
- * [messaging system](Message System)
- * [IoC service container](Service Container)
+ * shareable node cores
+ * geometry morphing
+ * text
+ * texture animation
+ * render-to-texture
+ * color, specular, glow, transparency and bump mapping
+ * rendering layers
+ * arbitrarily clipping planes
+ * multi-layered texture
+ * texture atlas support
+ * debugging modes
+ * messaging system
+ * IoC service container
  * and more..
 
 ## Leaner and Meaner
@@ -46,68 +46,19 @@ each mouse-object intersection, useful for user annotation of models (work in pr
 
 ## Shared Node Cores
 
-The *instance* nodes have been replaced with "node cores", a concept borrowed from OpenSG in which we can
-define a node as having a "state core" that may be shared by other nodes of the same type. Updates to such
-nodes will immediately take effect on other nodes that share the same core.
-
-````javascript
-{
-    type: "library",  // Prevents traversal into children
-    nodes: [
-
-        {
-            type: "geometry",
-            coreId : "my-geometry-core",
-            positions: [..],
-            normals: [.,],
-            indices: [..],
-            primitive: "triangles"
-        },
-        {
-            type: "material",
-            coreId : "my-material-core",
-            baseColor: { r: 1.0 }
-        }
-   ]
-},
-{
-   type: "rotate",
-   id: "my-rotate",
-   angle: 30,
-   y: 1.0,
-
-   nodes: [
-      {
-         type: "material",
-         id: "my-material",
-         coreId: "my-material-core",
-         nodes: [
-            {
-               type: "geometry",
-               coreId: "my-geometry-core"
-            }
-         ]
-      }
-   ]
-}
-```
+Traditionally, re-use within a scene graph is done by attaching nodes to multiple parents. This can have a rather explosive performance impact when the engine must process multiple parent paths, so SceneJS takes an alternative approach with "node cores", a concept borrowed from OpenSG in which we can define a node as having a "state core" that may be shared by other nodes of the same type. A bonus is that updates to any node will immediately take effect on other nodes that share the same core.
 
 ## Layer Bins
 
-Scene nodes can be organised into layers, which are are useful for doing transparency correctly - when we have
-multiple transparent objects in a scene, we can assign them to ordered layers to ensure that they are alpha-blended
-in the correct order. This is to ensure that the pixels for farthest/innermost objects exist in the framebuffer,
-ready for the pixels of nearer/outermost outer objects to blend with.
+Scene nodes can be organised into layers, which are are useful for doing transparency correctly - when we have multiple transparent objects in a scene, we can assign them to ordered layers to ensure that they are alpha-blended in the correct order. This is to ensure that the pixels for farthest/innermost objects exist in the framebuffer, ready for the pixels of nearer/outermost outer objects to blend with.
+
+Layers can also be enabled/disabled, so are also useful for efficiently controlling the visibility of portions of the scene.
 
 ## Multiple Scene Graphs
 
-Multiple scene graphs can be created within the same JavaScript runtime environment, where the nodes within each scene
-can have the same IDs as nodes in the other scenes.
+Multiple scene graphs can be created within the same JavaScript runtime environment, where the nodes within each scene can have the same IDs as nodes in the other scenes.
 
-This makes it easy to create/update/destroy nodes across multiple scenes in parallel. For example, we could have a
-different view of a model in each scene, then to animate parts of the model we can "broadcast" updates to target nodes
-(eg. transform nodes) that share the same ID across the different scenes.
-
+This makes it easy to create/update/destroy nodes across multiple scenes in parallel. For example, we could have a different view of a model in each scene, then to animate parts of the model we can "broadcast" updates to target nodes (eg. transform nodes) that share the same ID across the different scenes.
 
 For an example of what can be done with SceneJS, take a look at http://biodigitalhuman.com
 
