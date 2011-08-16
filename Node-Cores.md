@@ -1,9 +1,11 @@
-Following a [technique used in OpenSG](http://www.opensg.org/htdocs/doc-1.8/PageSystemNodesNCores.html), a scene [[node]] has two parts:
+*Node cores* is a [concept borrowed from OpenSG](http://www.opensg.org/htdocs/doc-1.8/PageSystemNodesNCores.html) in which we can define a scene graph node as having a named "state core" that may be shared by other nodes of the same type. Updates to a node will immediately take effect on other nodes that share the same core, which is useful for sharing efficiently updateable state across many objects.
+
+So a scene node has two parts:
 
 - generic node information such as children, parent, type, ID etc, and
-- attributes specific to the node type
+- attributes specific to the node type - ie. the shareable core
 
-The second part is called a **core**, and that may be reused among nodes of the same type, as shown below.
+Node cores replace the **instance** node that formerly existing in earlier versions of SceneJS.
 
 ##Example
 
