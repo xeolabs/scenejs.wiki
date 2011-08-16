@@ -207,8 +207,7 @@ This is useful for animating a fade from one texture to another.
 
 The example below creates one layer that applies an image of Superman, followed by a second layer that applies General Zod. The second layer has a **blendFactor** of 0.4, causing it to blend 40% with the first layer:
 
-
-[[image:textureBlend.jpg align##"center"]]
+![Texture Layer Blending](http://scenejs.wikispaces.com/file/view/textureBlend.jpg)
 
 ````javascript
  {
@@ -254,11 +253,11 @@ We can simulate a bumpy surface by applying a texture layer to the geometry's no
 
 To show how it's done, we'll create the bumpy cube below. The checked pattern is done with one layer, which defines a colour map, while the bumps are done with a second layer that defines the bump map:
 
-<span style##"display: block; text-align: center;">
-</span><span style##"display: block; text-align: center;">[[image:bump-map.jpg]] [[image:normal_map.jpg]] [[image:pattern.jpg]]
-</span>
-<span style##"display: block; text-align: center;">**The bump mapped cube, along with the bump and color map images**</span>
+![Applied bump map](http://scenejs.wikispaces.com/file/view/bump-map.jpg)
 
+![Bump map texture](http://scenejs.wikispaces.com/file/view/normal_map.jpg)
+
+![Color map pattern](http://scenejs.wikispaces.com/file/view/pattern.jpg)
 
 Here's the implementation - note that we only specify attributes for the layers where we need to override the default values:
 
@@ -307,27 +306,3 @@ Here's the implementation - note that we only specify attributes for the layers 
 }
 ````
 
-##Rendering while Loading
-
-By default, a texture node renders it's child nodes while its layers are loading. We can override this behaviour with an optional **waitForLoad** flag (which is implicitly false by default). In the example below, we'll specify a texture that only renders its child [[cube]] once the texture has loaded.
-
-````javascript
-{
-    type: "texture",
-
-    waitForLoad: true,
-
-    layers: [
-        {
-            uri:"normal_map.jpg",
-            applyTo:"normals"
-        }
-    ],
-
-    nodes: [
-        {
-           type: "cube"
-        }
-   ]
-}
-````
