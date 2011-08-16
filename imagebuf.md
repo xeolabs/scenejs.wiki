@@ -3,7 +3,7 @@ An **imagebuf** node renders its subgraph to a hidden image buffer, which may th
 As we'll show in this example, we typically put an imageBuf and it's consumer texture(s) in separate [[node - layer|scene layers]], ordering the layers so that the imageBuf is rendered before the texture(s). This ensures that the imageBuf has prepared the buffer in time for when the texture(s) require it.
 
 
-[[image:imageBufTest1.jpg width="280" height="283" align="center"]]
+![Texture captured from imagebuf and applied to cube](http://scenejs.wikispaces.com/file/view/imageBufTest1.jpg)
 
 
 In the example below, we'll define the [[cube]] shown above, which has a texture that shows an animated image of a rotating [[teapot]]. We'll start by defining the teapot, wrapped in an imagebuf node which will capture it as a texture:
