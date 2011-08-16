@@ -1,7 +1,7 @@
 Following a [technique used in OpenSG](http://www.opensg.org/htdocs/doc-1.8/PageSystemNodesNCores.html), a scene [[node]] has two parts:
 
 - generic node information such as children, parent, type, ID etc, and
-- type-specific information, such as geometry or material attributes
+- type-specific information, for example attributes for [[geometry]] or [[material]]
 
 The second part is called a **core**, and that may be reused among nodes of the same type, as shown below.
 
