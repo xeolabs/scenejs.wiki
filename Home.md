@@ -3,8 +3,8 @@
 ![Tron Tank Demo](http://scenejs.org/images/tron-tank.jpg)
 
 For examples of what SceneJS can do, take a look at 
-* http://biodigitalhuman.com
-* http://mybimshare.com
+ * http://biodigitalhuman.com
+ * http://mybimshare.com
 
 ## Key Features in V2.0:
 
