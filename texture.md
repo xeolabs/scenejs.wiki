@@ -1,16 +1,18 @@
-A **texture** node textures the [[material]] properties of [[geometry]] nodes contained within its subgraph.
+A **texture** node textures the [[geometry]] nodes contained within its subgraph.
 
 ![Colour, specular, alpha and emission mapping layers](http://scenejs.org/images/earth2.jpg)
 
-A texture node works in conjunction with a material node to effect the way the material's colors are applied to geometry nodes. A texture has one or more independently-transformable _texture layers_, each defining the application of a given texture image to a specified material property. The material properties we can apply to are:
+As will be shown below, texture nodes can have multiple layers, where each layer is a separate texture that may be independently transformed and applied to a different target.
 
-[[Material]] properties that may be texture targets:
+A texture layer may be applied to a target [[material]] attribute to affect the way that is applied to geometry nodes. The [[material]] properties that may be texture targets:
+
 * **baseColor** for colour mapping,
 * **specular** for specular mapping,
 * **alpha** for transparency mapping
 * **emit** for glow mapping
 
-[[Geometry]] properties that may be texture targets:
+A texture can also apply directly to [[geometry]] properties. The [[geometry]] properties that may be texture targets:
+
 * **normals** for bump mapping
 
 ##Basic Colour Mapping
