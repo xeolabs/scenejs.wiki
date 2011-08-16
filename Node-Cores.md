@@ -5,7 +5,7 @@ So a scene node has two parts:
 - generic node information such as children, parent, type, ID etc, and
 - attributes specific to the node type - ie. the shareable core
 
-Node cores replace the **instance** node that formerly existing in earlier versions of SceneJS.
+Node cores replace the **instance** node that exists in earlier versions of SceneJS.
 
 ##Example
 
