@@ -5,16 +5,17 @@ SceneJS is a lean performance-oriented WebGL-based 3D engine for engineering and
 ## Key Features:
 
  * [[JSON API]]
- * very fast
- * automatic shader generation
+ * Lean and fast
+ * Automatic shader generation
  * GPU state change minimisation
+ * fast picking
  * shareable node cores
+ * layer bins
  * geometry morphing
  * text
  * texture animation
  * render-to-texture
  * color, specular, glow, transparency and bump mapping
- * rendering layers
  * arbitrarily clipping planes
  * multi-layered texture
  * texture atlas support
@@ -23,7 +24,7 @@ SceneJS is a lean performance-oriented WebGL-based 3D engine for engineering and
  * IoC service container
  * and more..
 
-## Leaner and Meaner
+## Lean and Fast
 
 To efficiently support these core requirements, SceneJS omits features such as animation, physics and
 visibility culling. However, since the result is a lean kernel through which it's very efficient to update
@@ -35,7 +36,15 @@ graph layered on top. As updates are made to the scene graph, SceneJS dynamicall
 portions of the draw list, while taking care of such things as shader generation, state minimisation and
 depth ordering for transparency.
 
-## Picking Enhancements
+## Automatic Shader Generation
+
+As SceneJS builds its internal draw list, it automatically generates the shaders required to render the scene objects; for each geometry, SceneJS composes a shader program from the nodes that are defined above it in the scene graph, reusing shaders wherever possible. While this means that you don't have to think about GLSL, you can customise the shaders by injecting custom GLSL functions.
+
+## GPU State Change Minimisation
+
+SceneJS will sort its internal draw list to minimise the amount of work done by the GPU to render each frame. By ordering the objects by shader, texture, VBOs etc. it can avoid redundantly re-binding state to the GPU. Though SceneJS does a pretty good job of sorting, if you program your scene to share plenty of state between your objects, you can achieve some very fast results.
+
+## Fast Picking
 
 SceneJS optimises picking for fast mouseover effects such as highlight and tooltips, which are also
 common requirements in visualisation systems. It does this by retaining pick buffers for re-reading,
