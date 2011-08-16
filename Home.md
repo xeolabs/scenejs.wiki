@@ -4,7 +4,7 @@
 
 For an example of what can it can do, take a look at http://biodigitalhuman.com
 
-## Key Features in SceneJS 2.0:
+## Key Features in V2.0:
 
  * [[JSON API]]
  * Lean and fast
