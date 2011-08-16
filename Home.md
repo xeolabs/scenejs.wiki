@@ -12,8 +12,8 @@ priority requirement is high frame rates for thousands of individually pickable 
  * sharable OpenSG-style [[Node Cores]]
  * [[geometry morphing]]
  * text
- * [texture animation][texture]
- * [render-to-texture][imagebuf]
+ * [texture animation] [texture]
+ * [render-to-texture] [imagebuf]
  * [color, specular, glow, transparency and bump mapping][texture]
  * arbitrarily-aligned clipping planes
  * multi-layered [[texture]]s
