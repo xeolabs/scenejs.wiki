@@ -10,17 +10,17 @@ SceneJS is a lean performance-oriented WebGL-based 3D engine for engineering and
  * GPU state change minimisation
  * [shareable node cores](Node Cores)
  * [geometry morphing](morphGeometry)
- * text
- * [[texture]] animation
+ * [[text]]
+ * [texture animation](texture)
  * [render-to-texture](imageBuf)
  * [color, specular, glow, transparency and bump mapping](texture)
  * [rendering layers](layer)
- * arbitrarily-aligned clipping planes
+ * [arbitrarily-aligned clipping planes](clip)
  * [multi-layered texture](texture)
- * [[texture]] atlas support
- * debugging modes
- * messaging system
- * IoC container
+ * [texture atlas support](Texture Atlases)
+ * [debugging modes](Debug Modes)
+ * [messaging system](Message System)
+ * [IoC service container](Service Container)
  * and more..
 
 ## Leaner and Meaner
