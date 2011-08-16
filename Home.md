@@ -10,15 +10,15 @@ priority requirement is high frame rates for thousands of individually pickable 
  * automatic shader generation
  * GPU state change minimisation
  * sharable OpenSG-style [[Node Cores]]
- * [[geometry morphing]]
+ * [geometry morphing](morphGeometry
  * text
- * [texture animation] [texture]
- * [render-to-texture] [imagebuf]
- * [color, specular, glow, transparency and bump mapping][texture]
+ * [texture animation](texture)
+ * [render-to-texture](imagebuf)
+ * [color, specular, glow, transparency and bump mapping](texture)
+ * [rendering layers](layer)
  * arbitrarily-aligned clipping planes
- * multi-layered [[texture]]s
+ * [multi-layered texture](texture)
  * [[texture]] atlas support
- * render-order layers, useful for correct transparency
  * debugging modes
  * messaging system
  * IoC container
