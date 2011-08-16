@@ -1,6 +1,8 @@
 Traditionally, reuse within a scene graph is done by attaching nodes to multiple parents, which can have a  performance impact when the engine must process multiple parent paths.
 
-SceneJS takes an alternative approach with "node cores", a [concept borrowed from OpenSG](http://www.opensg.org/htdocs/doc-1.8/PageSystemNodesNCores.html) in which we may define a node as having a named "state core" that may be shared by other nodes of the same type. This has the added bonus that updates to any node will immediately take effect on other nodes that share the same core.
+SceneJS takes an alternative approach with "node cores", a [concept borrowed from OpenSG](http://www.opensg.org/htdocs/doc-1.8/PageSystemNodesNCores.html) in which we may define a node as having a named "state core" that may be shared by other nodes of the same type. 
+
+This has the added bonus that updates to any node will immediately take effect on other nodes that share the same core, which helps realise the SceneJS philosophy that JavaScript execution paths be as short as possible.
 
 So a SceneJS node has two parts:
 
@@ -67,8 +69,8 @@ Since we did not specify a core ID for the [[rotate]] node, it will have created
 
 ##Updating Cores
 
-Modifications to a core will instantly (ie. efficiently) apply to all nodes that use the core. For example, if we update the angle on either of the rotate nodes, then the angle will be set for both our rotate nodes:
+Modifications to a core will instantly (ie. efficiently) apply to all nodes that use the core. For example, if we update the baseColor on the "my-material" node then any other [[material]] using the same core will instantly receive the same baseColor:
 
 ````javascript
-scene.findNode("my-rotate").set("angle", 45);
+scene.findNode("my-material").set("baseColor", { r: 1.0, g: 0.5 });
 ````
