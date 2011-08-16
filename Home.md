@@ -63,6 +63,10 @@ Scene nodes can be organised into ordered layers to control the order in which t
 
 Layers can also be enabled/disabled, so are also useful for efficiently controlling the visibility of aspects of our scenes.
 
+## Geometry Morphing
+
+SceneJS allows you to define key frames for morphing of positions, normals, colors, and/or UV coordinates of geometry. As many frames may be defined as your video RAM will contain.
+
 ## Render-to-texture
 
 Scene subgraphs can be dynamically captured to an image buffer, which can be applied as textures within other parts of the scene. This is useful for approximating reflection and can also be used in conjunction with SceneJS extensible shaders to apply post-processing effects.
