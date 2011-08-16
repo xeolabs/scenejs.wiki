@@ -11,7 +11,7 @@ SceneJS is a lean performance-oriented WebGL-based 3D engine for engineering and
  * [shareable node cores](Node Cores)
  * [geometry morphing](morphGeometry)
  * text
- * [texture animation](texture)
+ * [[texture]] animation
  * [render-to-texture](imageBuf)
  * [color, specular, glow, transparency and bump mapping](texture)
  * [rendering layers](layer)
