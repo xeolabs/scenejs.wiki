@@ -2,7 +2,7 @@
 
 ![Tron Tank Demo](http://scenejs.org/images/tron-tank.jpg)
 
-## Key Features:
+## Key Features in SceneJS 2.0:
 
  * [[JSON API]]
  * Lean and fast
