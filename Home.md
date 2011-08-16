@@ -46,13 +46,17 @@ each mouse-object intersection, useful for user annotation of models (work in pr
 
 ## Shared Node Cores
 
-Traditionally, re-use within a scene graph is done by attaching nodes to multiple parents. This can have a rather explosive performance impact when the engine must process multiple parent paths, so SceneJS takes an alternative approach with "node cores", a concept borrowed from OpenSG in which we can define a node as having a "state core" that may be shared by other nodes of the same type. A bonus is that updates to any node will immediately take effect on other nodes that share the same core.
+Traditionally, re-use within a scene graph is done by attaching nodes to multiple parents. For dynamically updated scenes this can have a performance impact when the engine must process multiple parent paths, so SceneJS takes an alternative approach with "node cores", a concept borrowed from OpenSG in which we can define a node as having a "state core" that may be shared by other nodes of the same type. This also means that updates to any node will immediately take effect on other nodes that share the same core, which helps keeps JavaScript execution paths short.
 
 ## Layer Bins
 
-Scene nodes can be organised into layers, which are are useful for doing transparency correctly - when we have multiple transparent objects in a scene, we can assign them to ordered layers to ensure that they are alpha-blended in the correct order. This is to ensure that the pixels for farthest/innermost objects exist in the framebuffer, ready for the pixels of nearer/outermost outer objects to blend with.
+Scene nodes can be organised into ordered layers to control the order in which they are rendered. This is useful for doing transparency correctly; when we have multiple transparent objects in a scene, we can assign them to ordered layers to ensure that they are alpha-blended in the correct order, ensuring that the pixels of far objects exist in the framebuffer ready for near objects to blend with.
 
-Layers can also be enabled/disabled, so are also useful for efficiently controlling the visibility of portions of the scene.
+Layers can also be enabled/disabled, so are also useful for efficiently controlling the visibility of aspects of our scenes.
+
+## Render-to-texture
+
+Scene subgraphs can be dynamically captured to an image buffer, which can be applied as textures within other parts of the scene. This is useful for approximating reflection and can also be used in conjunction with SceneJS extensible shaders to apply post-processing effects.
 
 ## Multiple Scene Graphs
 
