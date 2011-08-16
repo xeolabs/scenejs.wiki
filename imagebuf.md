@@ -44,18 +44,20 @@ Now we'll define a cube, wrapped by a [[texture]] node that will obtain its text
 
 ````javascript
 {
-    type: "texture",
-    layers: [
+    type: "layer",
+    priority: 2,
+
+    nodes: [
         {
-            imageBuf: "teapot-imagebuf",
-            blendMode: "multiply"
+            type: "texture",
+            layers: [
+                {
+                    imagebuf: "teapot-imagebuf",
+                    blendMode: "multiply"
+                }
+            ]
         }
     ],
-
-    /* Put our cube in a scene layer that we'll order to render
-     * AFTER our imagebuf's layer
-     */
-    layer: "my-layer-2",
 
     nodes: [
         {
