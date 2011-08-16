@@ -2,7 +2,7 @@ Traditionally, reuse within a scene graph is done by attaching nodes to multiple
 
 SceneJS takes an alternative approach with "node cores", a [concept borrowed from OpenSG](http://www.opensg.org/htdocs/doc-1.8/PageSystemNodesNCores.html) in which we may define a node as having a named "state core" that may be shared by other nodes of the same type. This has the added bonus that updates to any node will immediately take effect on other nodes that share the same core.
 
-So a scene node has two parts:
+So a SceneJS node has two parts:
 
 - generic node information such as children, parent, type, ID etc, and
 - attributes specific to the node type - ie. the shareable core
