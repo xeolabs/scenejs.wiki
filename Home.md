@@ -1,4 +1,4 @@
-SceneJS is a lean performance-oriented WebGL-based 3D engine for engineering and information visualisation applications in which the priority requirement is high FPS for thousands of individually pickable and articulated objects.
+**SceneJS 2.0** is a lean performance-oriented WebGL-based 3D engine for engineering and information visualisation applications in which the priority requirement is high FPS for thousands of individually pickable and articulated objects.
 
 ![Tron Tank Demo](http://scenejs.org/images/tron-tank.jpg)
 
