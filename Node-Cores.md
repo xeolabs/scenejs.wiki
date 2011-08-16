@@ -1,4 +1,4 @@
-**Node cores** is a [concept borrowed from OpenSG](http://www.opensg.org/htdocs/doc-1.8/PageSystemNodesNCores.html) in which we can define a scene node as having a named "state core" that may be shared by other nodes of the same type. Updates to a node will immediately take effect on other nodes that share the same core, which is useful for sharing efficiently updateable state across many objects.
+Traditionally, re-use within a scene graph is done by attaching nodes to multiple parents. This can have an  explosive performance impact when the engine must process multiple parent paths, so SceneJS takes an alternative approach with "node cores", a [concept borrowed from OpenSG](http://www.opensg.org/htdocs/doc-1.8/PageSystemNodesNCores.html) in which we can define a node as having a named "state core" that may be shared by other nodes of the same type. A bonus is that updates to any node will immediately take effect on other nodes that share the same core.
 
 So a scene node has two parts:
 
