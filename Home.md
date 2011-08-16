@@ -4,8 +4,8 @@
 
 For examples of what SceneJS can do, take a look at:
 
- * http://biodigitalhuman.com
- * http://mybimshare.com
+ * http://biodigitalhuman.com (using 2.0)
+ * http://mybimshare.com (using V0.8)
 
 ## Key Features in V2.0:
 
