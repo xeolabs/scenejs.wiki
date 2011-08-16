@@ -1,5 +1,7 @@
 **SceneJS 2.0** is a lean performance-oriented WebGL-based 3D engine for engineering and information visualisation applications in which the priority requirement is high FPS for thousands of individually pickable and articulated objects.
 
+For an example of what can it can do, take a look at http://biodigitalhuman.com
+
 ![Tron Tank Demo](http://scenejs.org/images/tron-tank.jpg)
 
 ## Key Features in SceneJS 2.0:
@@ -76,8 +78,6 @@ Scene subgraphs can be dynamically captured to an image buffer, which can be app
 Multiple scene graphs can be created within the same JavaScript runtime environment, where the nodes within each scene can have the same IDs as nodes in the other scenes.
 
 This makes it easy to create/update/destroy nodes across multiple scenes in parallel. For example, we could have a different view of a model in each scene, then to animate parts of the model we can "broadcast" updates to target nodes (eg. transform nodes) that share the same ID across the different scenes.
-
-For an example of what can be done with SceneJS, take a look at http://biodigitalhuman.com
 
 # Building
 
