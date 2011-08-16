@@ -1,8 +1,8 @@
+![Tron Tank Demo](http://scenejs.org/images/tron-tank.jpg)
+
 **SceneJS 2.0** is a lean performance-oriented WebGL-based 3D engine for engineering and information visualisation applications in which the priority requirement is high FPS for thousands of individually pickable and articulated objects.
 
 For an example of what can it can do, take a look at http://biodigitalhuman.com
-
-![Tron Tank Demo](http://scenejs.org/images/tron-tank.jpg)
 
 ## Key Features in SceneJS 2.0:
 
