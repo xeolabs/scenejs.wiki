@@ -60,6 +60,6 @@ The tagMask can also be an attribute of the root [[scene]] object:
 
 ## Performance
 
-* Keep the tag strings short to avoid expression matching overhead
+* Keep the tag strings short to minimise expression matching overhead
 * Optimise your expressions
-* Specifying a new expression every frame may have impact
+* Beware possible performance impact of specifying a new expression every frame 
