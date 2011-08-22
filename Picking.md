@@ -51,6 +51,7 @@ if (pickRecord) {
 }
 ````
 
-## Performance
+## Notes
 
+* Child names override parent names
 * Picking is optimised for things like mouseover; the pickbuffer is retained and remains bound as long as a new frame is not rendered
