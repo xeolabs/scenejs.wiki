@@ -20,7 +20,7 @@ To make parts of our scene pickable, we wrap them in **name** nodes:
             
             nodes: [
                 {
-                    type: "spheres"
+                    type: "sphere"
                 }
             ]
         },
@@ -30,7 +30,7 @@ To make parts of our scene pickable, we wrap them in **name** nodes:
             
             nodes: [
                 {
-                    type: "teapots"
+                    type: "teapot"
                 }
             ]
         }
