@@ -16,7 +16,7 @@ For examples of what SceneJS can do, take a look at:
  * fast picking
  * shareable node cores
  * [[layer]] bins
- * render masking
+ * [tag](render masking)
  * geometry morphing
  * text
  * texture animation
