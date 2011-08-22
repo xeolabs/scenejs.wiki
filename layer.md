@@ -38,12 +38,12 @@ To control the order in which parts of our scene render, we can wrap them in **l
 }
 ````
 
-Now the [[cube]] will render first, followed by the [[sphere]], then the [[teapot]]. The *layer nodes organise their subtrees into bins, sorted in ascending order by their **priority** attribute. 
+Now the [[cube]] will render first, followed by the [[sphere]], then the [[teapot]]. 
 
-Anything not within a layer node is in an implicit layer of priority 0.
+The layer nodes work by organising their subtrees into bins, sorted in ascending order by their **priority** attribute. Anything not within a layer node is in an implicit layer of priority 0.
 
 Layers are useful for correct alpha blending, in which we need to order the rendering of transparent layers back-to-front so that they blend nicely.
 
 ## Performance
 
-* Layers can negatively impact performance; since they partition the draw list into bins, they counteract SceneJS state sorting
+* Layers can negatively impact performance - by partitioning the draw list into bins, they counteract SceneJS state sorting
