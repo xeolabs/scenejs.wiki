@@ -1,4 +1,4 @@
-Wrap your subgraphs in **layer** nodes to cause them to render in a particular order:
+Wrap your subgraphs in **layer** nodes to render them in a particular order:
 
 ````javascript
 {
