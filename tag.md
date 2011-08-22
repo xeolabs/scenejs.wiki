@@ -1,0 +1,63 @@
+The **tag** node allows us to use regular expressions to mask which subgraphs are rendered. 
+
+In this example we'll wrap a cube, sphere and teapot in tag nodes that each have some user-defined tag string:
+
+````JavaScript
+{
+    type: "node",
+    nodes: [
+        {
+            type: "tag",
+            tag: "cubes",
+            
+            nodes: [
+                {
+                    type: "cube"
+                }
+            ]
+        },
+        {
+            type: "tag",
+            tag: "spheres",
+            
+            nodes: [
+                {
+                    type: "spheres"
+                }
+            ]
+        },
+        {
+            type: "tag",
+            tag: "teapots",
+            
+            nodes: [
+                {
+                    type: "teapots"
+                }
+            ]
+        }
+    ]
+}
+````
+
+Then at any time we can specify a regular expression to select the which subset of those three objects are rendered. In this example we'll select just the cube and teapot:
+
+````JavaScript
+myScene.set("tagMask", "(cubes|teapots)");
+````
+The tagMask can also be an attribute of the root [[scene]] object:
+
+````JavaScript
+{
+    type: "scene",
+    id: "myScene",
+    tagMask: "(cubes|teapots)",
+    nodes: [ 
+         //...
+    ]
+}
+````
+
+* Keep the tag strings short to avoid expression matching overhead
+* Optimise your expressions
+* Specifying a new expression every frame may have impact
