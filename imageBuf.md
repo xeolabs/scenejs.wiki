@@ -2,7 +2,7 @@ To render a portion of your scene to a texture, wrap it in an **imageBuf** node,
 
 The imageBuf will then continuously refresh the texture with each frame, in effect working as a sort of live video feed of the subgraph.
 
-As we'll show in this example, we typically put an imageBuf and it's consumer texture(s) in separate [[layer]]s, ordering the layers so that the imageBuf is rendered before the texture(s). This ensures that the imageBuf has prepared the buffer in time for when the texture(s) require it.
+As we'll show in this example, we typically put an imageBuf and it's consumer [[texture]](s) in separate [[layer]]s, ordering the layers so that the imageBuf is rendered before the [[texture]](s). This ensures that the imageBuf has prepared the buffer in time for when the [[texture]](s) require it.
 
 
 ![Texture captured from imageBuf and applied to cube](http://scenejs.wikispaces.com/file/view/imageBufTest1.jpg)
