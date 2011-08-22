@@ -1,4 +1,4 @@
-To make parts of our scene pickable, we wrap them in **name** nodes:
+Wrap your subgraphs in **name** nodes to make them pickable:
 
 ````javascript
 {
@@ -38,10 +38,10 @@ To make parts of our scene pickable, we wrap them in **name** nodes:
 }
 ````
 
-Then we can do a pick operation on the scene to find the **name** that contains [[geometry]] that intersects our mouse position:
+Then you can do a pick on your scene to find the **name** that contains [[geometry]] that intersects your mouse position:
 
 ````javascript
-var pickRecord = scene.pick(coords.x, coords.y);
+var pickRecord = scene.pick(45, 150);  // Canvas coordinates
 
 if (pickRecord) {
     alert("Picked 'name' node with id '" + pickRecord.nodeId + 
@@ -53,4 +53,4 @@ if (pickRecord) {
 
 ## Performance
 
-* Picking is optimised for things like mouseover, where the pickbuffer is retained for multiple picks between frames (IE. no re-render for each pick)
+* Picking is optimised for things like mouseover; the pickbuffer is retained and remains bound as long as a new frame is not rendered
