@@ -15,7 +15,7 @@ For examples of what SceneJS can do, take a look at:
  * GPU state change minimisation
  * fast picking
  * shareable node cores
- * layer bins
+ * [layer bins](layer)
  * geometry morphing
  * text
  * texture animation
