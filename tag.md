@@ -22,7 +22,7 @@ In this example we'll wrap a cube, sphere and teapot in tag nodes that each have
             
             nodes: [
                 {
-                    type: "spheres"
+                    type: "sphere"
                 }
             ]
         },
@@ -32,7 +32,7 @@ In this example we'll wrap a cube, sphere and teapot in tag nodes that each have
             
             nodes: [
                 {
-                    type: "teapots"
+                    type: "teapot"
                 }
             ]
         }
