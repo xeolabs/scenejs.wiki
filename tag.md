@@ -1,4 +1,4 @@
-Wrap your subgraphs in **tag** nodes when you want to selectively render them:
+Wrap your subgraphs in **tag** nodes when you want to be able to selectively render them:
 
 ````javascript
 {
