@@ -44,6 +44,7 @@ The layer nodes work by organising their subtrees into bins, sorted in ascending
 
 Layers are useful for correct alpha blending, in which we need to order the rendering of transparent layers back-to-front so that they blend nicely.
 
-## Performance
+## Notes
 
+* Child layers override parent layers
 * Layers can negatively impact performance - by partitioning the draw list into bins, they counteract SceneJS state sorting
