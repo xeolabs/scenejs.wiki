@@ -38,13 +38,13 @@ Wrap your subgraphs in **layer** nodes to make SceneJS render them in a particul
 }
 ````
 
-Now the [[cube]] will render first, followed by the [[sphere]], then the [[teapot]]. 
+Now the [[cube]] will always render first, followed by the [[sphere]], then the [[teapot]]. 
 
-The layer nodes work by organising their subtrees into bins, sorted in ascending order by their **priority** attribute. Anything not within a layer node is in an implicit layer of priority 0.
+The `layer` nodes work by organising their subtrees into bins, sorted in ascending order by their `priority` attribute. Anything not within a `layer` node is in an implicit layer of priority 0.
 
-Layers are useful for correct alpha blending, in which we need to order the rendering of transparent layers back-to-front so that they blend nicely.
+Layers are useful for correct alpha blending, in which we need to order the rendering of transparent objects back-to-front so that they blend nicely.
 
 ## Notes
 
-* Child layers override parent layers
+* Child `layers` override parent `layers`
 * Layers can negatively impact performance - by partitioning the draw list into bins, they counteract SceneJS state sorting
