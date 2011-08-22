@@ -1,4 +1,6 @@
-An **imageBuf** node renders its subgraph to a hidden image buffer, which may then be referenced as a texture source by **[[texture]]** nodes. An imageBuf can do this continuously, refreshing the buffer with each frame, so that the buffer works as a live a sort of video feed of the subgraph.
+To render a portion of your scene to a texture, wrap it in an **imageBuf** node then reference that from your **[[texture]]** node. 
+
+The imageBuf will then continuously refresh the texture with each frame, in effect working as a sort of live video feed of the subgraph.
 
 As we'll show in this example, we typically put an imageBuf and it's consumer texture(s) in separate [[layer]]s, ordering the layers so that the imageBuf is rendered before the texture(s). This ensures that the imageBuf has prepared the buffer in time for when the texture(s) require it.
 
