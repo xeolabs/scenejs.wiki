@@ -48,4 +48,4 @@ Layers are useful for correct alpha blending, in which we need to order the rend
 
 * Child `layers` override parent `layers`
 * Layers can negatively impact performance - by partitioning the draw list into bins, they counteract SceneJS state sorting
-* The depth buffer will still cause nearer objects to overlap farther objects - `layers' are typically used to control _blending order_
+* The depth buffer will still cause nearer objects to overlap farther objects - `layers` are typically used to control _blending order_
