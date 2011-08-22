@@ -1,4 +1,4 @@
-The **tag** node allows us to apply regular expressions to mask which subgraphs are rendered. 
+The **tag** node allows us to apply regular expressions to filter which subgraphs are rendered. 
 
 In this example we'll wrap a cube, sphere and teapot in tag nodes that each have some user-defined tag string:
 
