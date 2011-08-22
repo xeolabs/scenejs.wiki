@@ -1,4 +1,4 @@
-To render a portion of your scene to a texture, wrap it in an `imageBuf` node, then reference that `imageBuf` with a `texture` node. 
+To render a portion of your scene to a texture, wrap it in an `imageBuf` node, then reference that `imageBuf` with a [[texture]] node. 
 
 The `imageBuf` will then continuously refresh the [[texture]] with each frame, in effect working as a sort of live video feed of its sub-nodes.
 
