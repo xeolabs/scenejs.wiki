@@ -13,17 +13,17 @@ For examples of what SceneJS can do, take a look at:
  * Lean and fast
  * Automatic shader generation
  * GPU state change minimisation
- * fast picking
- * shareable node cores
- * [[layer]] bins
- * [tag](render masking)
- * geometry morphing
+ * [fast picking](https://github.com/xeolabs/scenejs/wiki/Picking)
+ * [shareable node cores](https://github.com/xeolabs/scenejs/wiki/Node-Cores)
+ * [layer bins](https://github.com/xeolabs/scenejs/wiki/layer)
+ * [render masking](https://github.com/xeolabs/scenejs/wiki/tag)
+ * [geometry morphing](https://github.com/xeolabs/scenejs/wiki/morphGeometry)
  * text
- * texture animation
- * render-to-texture
+ * [texture animation](https://github.com/xeolabs/scenejs/wiki/texture)
+ * [render-to-texture](https://github.com/xeolabs/scenejs/wiki/imageBuf)
  * color, specular, glow, transparency and bump mapping
  * arbitrarily clipping planes
- * multi-layered texture
+ * [multi-layered textures](https://github.com/xeolabs/scenejs/wiki/texture)
  * texture atlas support
  * debugging modes
  * messaging system
