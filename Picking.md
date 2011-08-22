@@ -44,7 +44,8 @@ Then we can do a pick operation on the scene to find the **name** that contains 
 var pickRecord = scene.pick(coords.x, coords.y);
 
 if (pickRecord) {
-    alert("Picked 'name' node with id '" + pickRecord.nodeId + "' at canvasX=" + pickRecord.canvasX + ", canvasY=" + pickRecord.canvasY);
+    alert("Picked 'name' node with id '" + pickRecord.nodeId + 
+             "' at canvasX=" + pickRecord.canvasX + ", canvasY=" + pickRecord.canvasY);
 } else {
     alert("Nothing picked");
 }
