@@ -1,4 +1,4 @@
-To control the order in which parts of our scene render, we can wrap them in **layer** nodes:
+Wrap your subgraphs in **layer** nodes to cause them to render in a particular order:
 
 ````javascript
 {
