@@ -1,12 +1,14 @@
 The material nodes defines how light is reflected by the [[geometry]] within their subgraphs. These may be defined anywhere within our scene graphs, and may be nested. When nested, the inner material nodes will completely override those on outer material nodes. They may be defined either above or below [[lights]] nodes, which provide the light for the geometry to reflect.
 
 When we do not specify material nodes, SceneJS provides an implicit material with the following attributes:
-|| **baseColor** || { r: 0.0, g: 0.0, b: 0.0 } ||
-|| **specularColor** || { r: 0.0, g: 0.0, b: 0.0 } ||
-|| **specular** || 1 ||
-|| **shine** || 10 ||
-|| **alpha** || 1.0 ||
-|| **emit** || 0.0 ||
+
+* baseColor  { r: 0.0, g: 0.0, b: 0.0 } 
+* specularColor { r: 0.0, g: 0.0, b: 0.0 } 
+* specular 1 
+* shine 10 
+* alpha 1.0 
+* emit 0.0 
+
 Then on our material nodes, as with all node types, we need only specify only the attributes we want to override.
 
 ##Usage Example
