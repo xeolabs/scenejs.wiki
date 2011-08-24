@@ -21,7 +21,7 @@ For examples of what SceneJS can do, take a look at:
  * text
  * [texture animation](https://github.com/xeolabs/scenejs/wiki/texture)
  * [render-to-texture](https://github.com/xeolabs/scenejs/wiki/imageBuf)
- * color, specular, glow, transparency and bump mapping
+ * [color, specular, glow transparency and bump mapping](https://github.com/xeolabs/scenejs/wiki/texture)
  * arbitrarily clipping planes
  * [multi-layered textures](https://github.com/xeolabs/scenejs/wiki/texture)
  * texture atlas support
