@@ -118,7 +118,7 @@ Once a texture is created, the transformation attributes of the layers may be up
 Lets adjust the scale and rotation of our texture layer:
 
 ````javascript
-SceneJS.withNode("theTexture").set("layers", {
+SceneJS.scene("theScene").findNode("theTexture").set("layers", {
     "0": {
         scale: {
             x: 1.2,
