@@ -51,12 +51,14 @@ The example below morphs a [[geometry]]'s positions and normals. We'll not defin
 }
 ````
 Now to drive our morph to half way between targets, we set it's interpolation factor, which is a value within the range of the morph's `keys`:
+
 ````javascript
 myScene.findNode("my-morph").set("factor", 0.5);
 ````
 ##Customised Loading
 You'll probably want to load your morph data from some secret and compressed custom format. Do that by plugging in a custom implementation of the [[MorphGeoLoader]] service, then configure your `morphGeometry' to load through a stream provided by that service:
-````
+
+````javascript
 {
      type: "morphGeometry",
      stream: "my-stream"
