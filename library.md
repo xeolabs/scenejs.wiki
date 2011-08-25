@@ -1,6 +1,6 @@
 The **library** node marks its subgraph as a **library section**, causing traversal to bypass it. These are useful when we want certain nodes within our scene graph to define a library of [cores](https://github.com/xeolabs/scenejs/wiki/Node-Cores) for use by other nodes within other "live" sections of the graph.
 
-The example below defines a [[geometry]] and a [[material]] within a [[library]], assigning our core IDs to those nodes. Then further down we define a section of scene that has a [[geometry]] and a [[material]] that reuse the cores. 
+The example below defines a [[geometry]] and a [[material]] within a [[library]], assigning **core IDs** to those nodes. Then further down we define a section of scene that has a [[geometry]] and a [[material]] that reuse the cores. 
 
 ````javascript
 {
