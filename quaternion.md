@@ -26,6 +26,7 @@ Below is a quaternion that defines a rotation for the nodes in its subgraph. Sin
 ````
 
 Then to rotate our quaternion one more time, 15 degrees about the Z axis (assuming our scene has ID "my-scene"):
+
 ````javascript
 SceneJS.scene("my-scene").findNode("my-quaternion").add("rotation", { x : 0, y : 0, z : 1, angle : 15 });
 ````
