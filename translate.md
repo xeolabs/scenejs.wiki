@@ -25,7 +25,7 @@ Now to interact with our translate node (assumes our scene has ID "my-scene"):
 var myTranslate = SceneJS.scene("my-scene").findNode("my-translate");
 
 // Set the X-axis offset:
-myRotate.set("x", 1.5);
+myTranslate.set("x", 1.5);
 
 // Another way to set the offsets:
 myTranslate.set("xyz", { x: 0.5, z: 3.2 });
