@@ -78,10 +78,10 @@ scene.findNode("my-material").set("baseColor", { r: 1.0, g: 0.5 });
 ## Non-shareable nodes in V2.0
 All node types will be shareable eventually. Until then, the non-shareable nodes types are:
 
-* rotate
-* scale
-* translate
-* quaternion
-* matrix
-* clip
-* billboard
+* [[rotate]]
+* [[scale]]
+* [[translate]]
+* [[quaternion]]
+* [[matrix]]
+* [[clip]]
+* [[billboard]]
