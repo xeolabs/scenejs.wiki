@@ -75,7 +75,7 @@ Modifications to a core will instantly (ie. efficiently) apply to all nodes that
 scene.findNode("my-material").set("baseColor", { r: 1.0, g: 0.5 });
 ````
 
-## Non-shareable nodes in V2.0
+## Non-coreable nodes in V2.0
 All node types will be shareable eventually. Until then, the non-shareable nodes types are:
 
 * [[rotate]]
@@ -85,3 +85,5 @@ All node types will be shareable eventually. Until then, the non-shareable nodes
 * [[matrix]]
 * [[clip]]
 * [[billboard]]
+
+This still leaves enough shareable types to support libraries of things like effects and geometries.
