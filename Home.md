@@ -1,4 +1,6 @@
-**SceneJS 2.0** is a lean performance-oriented WebGL-based 3D engine for engineering and information visualisation applications in which the priority requirement is high FPS for thousands of individually pickable and articulated objects.
+**SceneJS 2.0** is an open-source 3D engine on WebGL that is geared towards rendering large numbers of individually pickable and articulated objects as required for engineering and data visualisation applications. 
+
+On the inside, SceneJS is a GPU-optimised draw list that's optimised for things like fast redraw and picking, while on the outside it's a convenient JSON-based scene graph API that easy to hook into the rest of the application stack.
 
 ![Tron Tank Demo](http://scenejs.org/images/tron-tank.jpg)
 
@@ -24,7 +26,7 @@
 
 * **[Logical JSON API](JSON API)** - SceneJS provides an almost pure JSON-based API that plays well with the rest of the application stack. JSON content is nice to export, store in a database (like CouchDB), transport across a network, transform, and read by humans.
 
-* **Lean and Fast** - To efficiently render large object counts for engineering and visualisation application, SceneJS omits features such as animation, physics and visibility culling. However, since the result is a lean kernel through which it's very efficient to update the states of objects, it's therefore practical to integrate your choice of third-party toolkits for these tasks, such as TweenJS, JSBullet and jsBVH. 
+* **Lean and Fast** - To efficiently render large object counts for engineering and visualisation application, SceneJS omits features such as physics and visibility culling. However, since the result is a lean kernel through which it's very efficient to update the states of objects, it's therefore practical to integrate your choice of third-party toolkits for these tasks, such as TweenJS, JSBullet and jsBVH. 
 
 * **Automatic Shader Generation** - SceneJS automatically generates the shaders required to render the scene objects. For each geometry, SceneJS composes a shader program from the nodes that are defined above it in the scene graph, reusing shaders wherever possible. While this means that you don't have to think about GLSL, you can customise the shaders by injecting custom GLSL functions.
 
