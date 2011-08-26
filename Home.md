@@ -32,9 +32,9 @@ For examples of what SceneJS can do, take a look at:
  * and more..
 
 ### Logical JSON API
-[Read more >>](JSON API)
-
 SceneJS provides an almost pure JSON-based API that plays well with the rest of the application stack. JSON content is nice to export, store in a database (like CouchDB), transport across a network, transform, and read by humans.
+
+[Read more >>](JSON API)
 
 ### Lean and fast
 To efficiently support these core requirements, SceneJS omits features such as animation, physics and
@@ -59,29 +59,29 @@ common requirements in visualisation systems. It does this by retaining pick buf
 rewriting them only when the view changes.
 
 ### Shared Node Cores
-[Read more >>](https://github.com/xeolabs/scenejs/wiki/Node-Cores)
-
 Traditionally, re-use within a scene graph is done by attaching nodes to multiple parents. For dynamically updated scenes this can have a performance impact when the engine must process multiple parent paths, so SceneJS takes an alternative approach with "node cores", a concept borrowed from OpenSG.
 
-### Layer Bins
-[Read more >>](https://github.com/xeolabs/scenejs/wiki/layer)
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/Node-Cores)
 
+### Layer Bins
 Scene nodes can be organised into ordered layer bins to control their rendering order. This is useful for doing transparency correctly; when we have multiple transparent objects in a scene, we can assign them to ordered layers to ensure that they are alpha-blended in the correct order, ensuring that the pixels of far objects exist in the framebuffer ready for near objects to blend with.
 
-### Geometry Morphing
-[Read more >>](https://github.com/xeolabs/scenejs/wiki/morphGeometry)
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/layer)
 
+### Geometry Morphing
 SceneJS allows you to define key frames for morphing of positions, normals, colors, and/or UV coordinates of geometry. As many frames may be defined as your video RAM will contain.
 
-### Render-to-Texture
-[Read more >>](https://github.com/xeolabs/scenejs/wiki/imageBuf)
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/morphGeometry)
 
+### Render-to-Texture
 Scene subgraphs can be dynamically captured to an image buffer, which can be applied as textures within other parts of the scene. This is useful for approximating reflection and can also be used in conjunction with SceneJS extensible shaders to apply post-processing effects.
 
-### Multiple Scenes per Page
-[Read more >>](https://github.com/xeolabs/scenejs/wiki/)
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/imageBuf)
 
+### Multiple Scenes per Page
 Multiple scene graphs can be created within the same JavaScript runtime environment, allowing us to update them concurrently and share JSON content between them.
+
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/)
 
 # Building
 
