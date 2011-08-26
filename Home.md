@@ -2,6 +2,8 @@
 
 On the inside, SceneJS is a GPU-optimised draw list that's optimised for things like fast redraw and picking, while on the outside it's a convenient JSON-based scene graph API that easy to hook into the rest of the application stack.
 
+
+
 ![Tron Tank Demo](http://scenejs.org/images/tron-tank.jpg)
 
 ## Who's using SceneJS
