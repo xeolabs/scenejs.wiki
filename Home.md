@@ -55,6 +55,10 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
 
 * **[Messaging System](https://github.com/xeolabs/scenejs/wiki/Messaging System)** - Create and update your scene graphs remotely using the Messaging System
 
+## Tools
+
+* **[COLLADA Importer](https://github.com/xeolabs/scenejs-pycollada)** - scenejs-pycollada, a Python-based COLLADA importer 
+
 ## Building
 
 To build SceneJS, you'll need Java and ANT. Then at the same level as build.xml, type:
