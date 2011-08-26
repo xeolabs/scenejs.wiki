@@ -83,6 +83,14 @@ Multiple scene graphs can be created within the same JavaScript runtime environm
 
 [Read more >>](https://github.com/xeolabs/scenejs/wiki/)
 
+### Lots of Texture Features
+ * Animation - rotate, scale, translate, blending
+ * Render-to-texture - render live portions of your scene to textures
+ * Color, specular, glow transparency and bump mapping
+ * Multi-layered textures with  blending
+
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/texture)
+
 # Building
 
 To build SceneJS, you'll need Java and ANT. Then at the same level as build.xml, type:
