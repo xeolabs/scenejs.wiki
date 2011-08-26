@@ -32,8 +32,8 @@ For examples of what SceneJS can do, take a look at:
  * and more..
 
 ### Logical JSON API
-
 [Read more >>](JSON API)
+
 SceneJS provides an almost pure JSON-based API that plays well with the rest of the application stack. JSON content is nice to export, store in a database (like CouchDB), transport across a network, transform, and read by humans.
 
 ### Lean and fast
