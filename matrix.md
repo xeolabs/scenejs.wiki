@@ -1,0 +1,15 @@
+What is the matrix? In SceneJS it's a node that applies a model space transformation to its sub-graph.
+
+For example, a cube translated along the X, Y and Z axis:
+
+````javascript
+{
+    type: "matrix",
+    elements : [  1, 0, 0, 10,
+                  0, 1, 0, 5,
+                  0, 0, 1, 3,
+                  0, 0, 0, 1
+         ],
+      nodes: [{ type: "cube" }]
+}
+````
