@@ -24,7 +24,11 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
  * [Google Group](http://groups.google.co.nz/group/scenejs?lnk=gcimh)
  * [Issues](https://github.com/xeolabs/scenejs/issues?sort=created&direction=desc&state=open)
 
-## Key Features
+## Tools
+
+* **[scenejs-pycollada](https://github.com/xeolabs/scenejs-pycollada)** - a Python-based COLLADA importer
+
+## Features
 (Not a complete list)
 
 * **[Logical JSON API](JSON API)** - SceneJS provides an almost pure JSON-based API that plays well with the rest of the application stack. JSON content is nice to export, store in a database (like CouchDB), transport across a network, transform, and read by humans.
@@ -54,10 +58,6 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
 * **[IoC Container](https://github.com/xeolabs/scenejs/wiki/Service-Container)** - Customise key functionality by plugging your own strategies into the Inversion-of-Control container. Great for implementing your own compressed/obfuscated content loading strategies.
 
 * **[Messaging System](https://github.com/xeolabs/scenejs/wiki/Messaging System)** - Create and update your scene graphs remotely using the Messaging System
-
-## Tools
-
-* **[COLLADA Importer](https://github.com/xeolabs/scenejs-pycollada)** - scenejs-pycollada, a Python-based COLLADA importer 
 
 ## Building
 
