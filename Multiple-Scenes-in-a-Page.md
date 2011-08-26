@@ -2,8 +2,6 @@ SceneJS allows us to create multiple scene graphs within the same JavaScript run
 
 This makes it easy to create/update/destroy nodes across multiple scenes in parallel. For example, we could have a different view of a model in each scene, then to animate parts of the model we can "broadcast" updates to target nodes (eg. transform nodes) that share the same ID across the different scenes.
 
-=Requirements= 
-* Minimal disruption to the existing API and projects
 * Multiple scenes, each in a different canvas
 * One scene per canvas (might allow multiple scenes per canvas in future)
 * Ability to duplicate the same node IDs across many scene graphs (without the nodes necessarily being the same type - just ID duplication)
