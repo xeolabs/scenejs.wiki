@@ -7,7 +7,19 @@ For examples of what SceneJS can do, take a look at:
  * http://biodigitalhuman.com 
  * http://mybimshare.com 
 
-## Key Features
+## Links
+
+ * [Website](http://scenejs.org)
+ * [Source](https://github.com/xeolabs/scenejs)
+ * [Wiki - V0.8](http://scenejs.wikispaces.com/)
+ * [Wiki - V2.0](https://github.com/xeolabs/scenejs/wiki/Home)
+ * [Facebook](http://www.facebook.com/group.php?gid=350488973712)
+ * [YouTube](http://www.youtube.com/user/xeolabs)
+ * [Twitter](http://twitter.com/xeolabs)
+ * [Google Group](http://groups.google.co.nz/group/scenejs?lnk=gcimh)
+ * [Issues](https://github.com/xeolabs/scenejs/issues?sort=created&direction=desc&state=open)
+
+## Features
 
 * **[Logical JSON API](JSON API)** - SceneJS provides an almost pure JSON-based API that plays well with the rest of the application stack. JSON content is nice to export, store in a database (like CouchDB), transport across a network, transform, and read by humans.
 
@@ -39,11 +51,11 @@ For examples of what SceneJS can do, take a look at:
 
 * **[Messaging System](https://github.com/xeolabs/scenejs/wiki/Messaging System)** - Create and update your scene graphs remotely using the Messaging System
 
-# Building
+## Building
 
 To build SceneJS, you'll need Java and ANT. Then at the same level as build.xml, type:
 
-ant all
+`ant all`
 
 Create the "dist" directory, which will contain all the SceneJS libraries, JSDocs and examples.
 
@@ -51,40 +63,11 @@ If you are modifying the source code and testing it with a new example or your o
 ant tasks which complete in just a couple of seconds may be helpful. These tasks do not clean the dist 
 directory so previously-generated JSDocs will still available
 
-ant package-lib
+`ant package-lib`
 
 Create the "dist" directory and populate the lib directory with scenejs.js, scenejs.min.js, and the plugins and utils directories.
 
-ant packge-examples
+`ant packge-examples`
 
 Create the "dist" directory and populate the lib directory and the examples directory.
 
-
-# Resources
-
-Website:
-http://scenejs.org
-
-Contributors:
-http://scenejs.wikispaces.com/Contributors
-
-Live examples:
-http://scenejs.org/dist/curr/extr/examples/index.html
-
-Wiki:
-http://scenejs.wikispaces.com/
-
-Facebook Group:
-http://www.facebook.com/group.php?gid=350488973712
-
-YouTube channel:
-http://www.youtube.com/user/xeolabs
-
-Twitter:
-http://twitter.com/xeolabs
-
-Google group:
-http://groups.google.co.nz/group/scenejs?lnk=gcimh
-
-Issue tracker:
-http://bit.ly/9Cpzi0
