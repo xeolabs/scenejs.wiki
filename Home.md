@@ -7,29 +7,7 @@ For examples of what SceneJS can do, take a look at:
  * http://biodigitalhuman.com 
  * http://mybimshare.com 
 
-## Key Features in V2.0:
-
- * [[JSON API]]
- * Lean and fast
- * Automatic shader generation
- * GPU state change minimisation
- * [fast picking](https://github.com/xeolabs/scenejs/wiki/Picking)
- * [shareable node cores](https://github.com/xeolabs/scenejs/wiki/Node-Cores)
- * [layer bins](https://github.com/xeolabs/scenejs/wiki/layer)
- * [render masking](https://github.com/xeolabs/scenejs/wiki/tag)
- * [geometry morphing](https://github.com/xeolabs/scenejs/wiki/morphGeometry)
- * text
- * [texture animation](https://github.com/xeolabs/scenejs/wiki/texture)
- * [render-to-texture](https://github.com/xeolabs/scenejs/wiki/imageBuf)
- * [color, specular, glow transparency and bump mapping](https://github.com/xeolabs/scenejs/wiki/texture)
- * arbitrarily clipping planes
- * [multi-layered textures](https://github.com/xeolabs/scenejs/wiki/texture)
- * texture atlas support
- * [multiple scenes per page](https://github.com/xeolabs/scenejs/wiki/Multiple-Scenes-in-a-Page)
- * debugging modes
- * messaging system
- * IoC service container
- * and more..
+## Key Features
 
 ### Logical JSON API
 SceneJS provides an almost pure JSON-based API that plays well with the rest of the application stack. JSON content is nice to export, store in a database (like CouchDB), transport across a network, transform, and read by humans.
@@ -57,6 +35,8 @@ SceneJS sorts its internal draw list to minimise the work done by the GPU. By or
 SceneJS optimises picking for fast mouseover effects such as highlight and tooltips, which are also
 common requirements in visualisation systems. It does this by retaining pick buffers for re-reading,
 rewriting them only when the view changes.
+
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/Picking)
 
 ### Shared Node Cores
 Traditionally, re-use within a scene graph is done by attaching nodes to multiple parents. For dynamically updated scenes this can have a performance impact when the engine must process multiple parent paths, so SceneJS takes an alternative approach with "node cores", a concept borrowed from OpenSG.
@@ -90,6 +70,16 @@ Multiple scene graphs can be created within the same JavaScript runtime environm
  * Multi-layered textures with  blending
 
 [Read more >>](https://github.com/xeolabs/scenejs/wiki/texture)
+
+### IoC Service Container 
+Customise key functionality by plugging your own strategies into the Inversion-of-Control container. Great for implementing your own compressed/obfuscated content loading strategies.
+
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/Service-Container)
+
+### Messaging System
+Create and update your scene graphs remotely using the Messaging System
+
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/Messaging System)
 
 # Building
 
