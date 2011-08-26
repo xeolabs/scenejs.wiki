@@ -9,7 +9,7 @@ For examples of what SceneJS can do, take a look at:
 
 ## Links
 
- * [Website](http://scenejs.org)
+ * [SceneJS.org](http://scenejs.org)
  * [Source](https://github.com/xeolabs/scenejs)
  * [Wiki - V0.8](http://scenejs.wikispaces.com/)
  * [Wiki - V2.0](https://github.com/xeolabs/scenejs/wiki/Home)
