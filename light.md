@@ -2,11 +2,11 @@ The **light** node defines a light source which works in combination with [[mate
 
 ![Light source](http://scenejs.wikispaces.com/file/view/pos-light.jpg)
 
-As shown in the example below, they are positioned within the scene graph to illuminate geometry that's visited downstream from them during scene traversal (SceneJS traversal happens depth-first, working down the page).
+As shown in the example below, they are positioned within the scene graph to illuminate [[geometry]] that's visited downstream from them during scene traversal (SceneJS traversal happens depth-first, working down the page).
 
 Multiple `light` nodes may appear anywhere in the scene graph, the number of which is only limited by the number of `varying vec4` variables your GLSL implementation supports, one of which is used for each light.
 
-SceneJS does not create any default light sources for you, so if you have non-emissive materials with no lights you may not see anything in your scene until you add a light.
+SceneJS does not create any default light sources for you, so if you have non-emissive [[material]]s with no lights you may not see anything in your scene until you add a light.
 
 Currently, two modes of light are supported: point and directional. Point lights have a location, like a lightbulb, while directional only have a vector that describes their direction, where they have no actual location since they are an infinite distance away.
 
