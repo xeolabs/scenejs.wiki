@@ -11,9 +11,7 @@ For examples of what SceneJS can do, take a look at:
 
 * **[Logical JSON API](JSON API)** - SceneJS provides an almost pure JSON-based API that plays well with the rest of the application stack. JSON content is nice to export, store in a database (like CouchDB), transport across a network, transform, and read by humans.
 
-* **Lean and Fast** - To efficiently support these core requirements, SceneJS omits features such as animation, physics and
-visibility culling. However, since the result is a lean kernel through which it's very efficient to update
-the states of objects, it's therefore practical to integrate your choice of third-party toolkits for these tasks, such as TweenJS, JSBullet and jsBVH. Under the hood, SceneJS is essentially an state-optimised draw list of WebGL calls with a simple scene graph layered on top. As updates are made to the scene graph, SceneJS dynamically rebuilds the affected portions of the draw list, while taking care of such things as shader generation, state minimisation and depth ordering for transparency.
+* **Lean and Fast** - To efficiently render large object counts for engineering and visualisation application, SceneJS omits features such as animation, physics and visibility culling. However, since the result is a lean kernel through which it's very efficient to update the states of objects, it's therefore practical to integrate your choice of third-party toolkits for these tasks, such as TweenJS, JSBullet and jsBVH. 
 
 * **Automatic Shader Generation** - SceneJS automatically generates the shaders required to render the scene objects. For each geometry, SceneJS composes a shader program from the nodes that are defined above it in the scene graph, reusing shaders wherever possible. While this means that you don't have to think about GLSL, you can customise the shaders by injecting custom GLSL functions.
 
