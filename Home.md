@@ -25,6 +25,7 @@ For examples of what SceneJS can do, take a look at:
  * arbitrarily clipping planes
  * [multi-layered textures](https://github.com/xeolabs/scenejs/wiki/texture)
  * texture atlas support
+ * [multiple scenes per page](https://github.com/xeolabs/scenejs/wiki/Multiple-Scenes-in-a-Page)
  * debugging modes
  * messaging system
  * IoC service container
