@@ -1,4 +1,4 @@
-From [[http://en.wikipedia.org/wiki/Utah_teapot|Wikipedia]]: "The **[[@http://en.wikipedia.org/wiki/Utah_teapot|Utah teapot]]** or **Newell teapot** is a 3D computer model which has become a standard reference object (and something of an in-joke) in the computer graphics community". Many graphics programs and frameworks feature their own teapot primitive, and SceneJS is no exception.
+From [Wikipedia](http://en.wikipedia.org/wiki/Utah_teapot): "The **[Utah teapot](http://en.wikipedia.org/wiki/Utah_teapot)** or **Newell teapot** is a 3D computer model which has become a standard reference object (and something of an in-joke) in the computer graphics community". Many graphics programs and frameworks feature their own teapot primitive, and SceneJS is no exception.
 
 In the XeoLabs office, we even have our own [[@http://en.wikipedia.org/wiki/Melitta|Melitta]] teapot, which is the very same kind that was sampled for John Newell's model:
 
