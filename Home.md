@@ -31,8 +31,12 @@ For examples of what SceneJS can do, take a look at:
  * IoC service container
  * and more..
 
-## Lean and Fast
+### Logical JSON API
 
+[Read more >>](JSON API)
+SceneJS provides an almost pure JSON-based API that plays well with the rest of the application stack. JSON content is nice to export, store in a database (like CouchDB), transport across a network, transform, and read by humans.
+
+### Lean and fast
 To efficiently support these core requirements, SceneJS omits features such as animation, physics and
 visibility culling. However, since the result is a lean kernel through which it's very efficient to update
 the states of objects, it's therefore practical to integrate your choice of third-party toolkits for these tasks,
@@ -43,46 +47,41 @@ graph layered on top. As updates are made to the scene graph, SceneJS dynamicall
 portions of the draw list, while taking care of such things as shader generation, state minimisation and
 depth ordering for transparency.
 
-## Automatic Shader Generation
+### Automatic Shader Generation
+SceneJS automatically generates the shaders required to render the scene objects. For each geometry, SceneJS composes a shader program from the nodes that are defined above it in the scene graph, reusing shaders wherever possible. While this means that you don't have to think about GLSL, you can customise the shaders by injecting custom GLSL functions.
 
-As SceneJS builds its internal draw list, it automatically generates the shaders required to render the scene objects; for each geometry, SceneJS composes a shader program from the nodes that are defined above it in the scene graph, reusing shaders wherever possible. While this means that you don't have to think about GLSL, you can customise the shaders by injecting custom GLSL functions.
+### GPU State Change Minimisation
+SceneJS sorts its internal draw list to minimise the work done by the GPU. By ordering the objects by shader, texture, VBOs etc. it can avoid redundantly re-binding state to the GPU. Though SceneJS does a pretty good job of sorting, if you program your scene to share plenty of state between your objects, you can achieve some very fast results.
 
-## GPU State Change Minimisation
-
-SceneJS will sort its internal draw list to minimise the amount of work done by the GPU to render each frame. By ordering the objects by shader, texture, VBOs etc. it can avoid redundantly re-binding state to the GPU. Though SceneJS does a pretty good job of sorting, if you program your scene to share plenty of state between your objects, you can achieve some very fast results.
-
-## Fast Picking
-
+### Fast Picking
 SceneJS optimises picking for fast mouseover effects such as highlight and tooltips, which are also
 common requirements in visualisation systems. It does this by retaining pick buffers for re-reading,
 rewriting them only when the view changes.
 
-SceneJS also has a fast GPU-based ray-intersect picking mode, which finds the 3D coordinates of
-each mouse-object intersection, useful for user annotation of models (work in progress).
+### Shared Node Cores
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/Node-Cores)
 
-## Shared Node Cores
+Traditionally, re-use within a scene graph is done by attaching nodes to multiple parents. For dynamically updated scenes this can have a performance impact when the engine must process multiple parent paths, so SceneJS takes an alternative approach with "node cores", a concept borrowed from OpenSG.
 
-Traditionally, re-use within a scene graph is done by attaching nodes to multiple parents. For dynamically updated scenes this can have a performance impact when the engine must process multiple parent paths, so SceneJS takes an alternative approach with "node cores", a concept borrowed from OpenSG in which we can define a node as having a "state core" that may be shared by other nodes of the same type. This also means that updates to any node will immediately take effect on other nodes that share the same core, which helps keeps JavaScript execution paths short.
+### Layer Bins
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/layer)
 
-## Layer Bins
+Scene nodes can be organised into ordered layer bins to control their rendering order. This is useful for doing transparency correctly; when we have multiple transparent objects in a scene, we can assign them to ordered layers to ensure that they are alpha-blended in the correct order, ensuring that the pixels of far objects exist in the framebuffer ready for near objects to blend with.
 
-Scene nodes can be organised into ordered layers to control the order in which they are rendered. This is useful for doing transparency correctly; when we have multiple transparent objects in a scene, we can assign them to ordered layers to ensure that they are alpha-blended in the correct order, ensuring that the pixels of far objects exist in the framebuffer ready for near objects to blend with.
-
-Layers can also be enabled/disabled, so are also useful for efficiently controlling the visibility of aspects of our scenes.
-
-## Geometry Morphing
+### Geometry Morphing
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/morphGeometry)
 
 SceneJS allows you to define key frames for morphing of positions, normals, colors, and/or UV coordinates of geometry. As many frames may be defined as your video RAM will contain.
 
-## Render-to-texture
+### Render-to-Texture
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/imageBuf)
 
 Scene subgraphs can be dynamically captured to an image buffer, which can be applied as textures within other parts of the scene. This is useful for approximating reflection and can also be used in conjunction with SceneJS extensible shaders to apply post-processing effects.
 
-## Multiple Scene Graphs
+### Multiple Scenes per Page
+[Read more >>](https://github.com/xeolabs/scenejs/wiki/)
 
-Multiple scene graphs can be created within the same JavaScript runtime environment, where the nodes within each scene can have the same IDs as nodes in the other scenes.
-
-This makes it easy to create/update/destroy nodes across multiple scenes in parallel. For example, we could have a different view of a model in each scene, then to animate parts of the model we can "broadcast" updates to target nodes (eg. transform nodes) that share the same ID across the different scenes.
+Multiple scene graphs can be created within the same JavaScript runtime environment, allowing us to update them concurrently and share JSON content between them.
 
 # Building
 
