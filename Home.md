@@ -2,7 +2,7 @@
 
 ![Tron Tank Demo](http://scenejs.org/images/tron-tank.jpg)
 
-For examples of what SceneJS can do, take a look at:
+## Who's using SceneJS
 
  * http://biodigitalhuman.com 
  * http://mybimshare.com 
@@ -10,7 +10,8 @@ For examples of what SceneJS can do, take a look at:
 ## Links
 
  * [SceneJS.org](http://scenejs.org)
- * [Source](https://github.com/xeolabs/scenejs)
+ * [Sourcecode](https://github.com/xeolabs/scenejs)
+ * [License](http://scenejs.org/license/index.html)
  * [Wiki - V0.8](http://scenejs.wikispaces.com/)
  * [Wiki - V2.0](https://github.com/xeolabs/scenejs/wiki/Home)
  * [Facebook](http://www.facebook.com/group.php?gid=350488973712)
