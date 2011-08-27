@@ -1,4 +1,8 @@
-A SceneJS [[scene]] is a tree of nodes defined in JSON as shown below. In classic scene graph style, SceneJS traverses it in depth-first order, applying the effect of each node on visit and (in most cases) removing the affect on departure. Child nodes therefore inherit the affects created by their parent nodes.
+A SceneJS [[scene]] is a tree of nodes defined in JSON, as shown below. In classic scene graph style, SceneJS traverses the graph in depth-first order, pushing some state as it visits each node, then (in most cases) popping that state on departure. 
+
+Geometry nodes are the leaf nodes, and they each inherit all the state pushed for the nodes on the path up to the root.
+
+When the graph has been traversed, SceneJS will have generated an internal draw list of objects, sorted on those states so as to incur a minimal number of state transitions on the GPU. When we then update the state of any scene nodes, SceneJS will retain the draw list, rebuilding only the objects affected by the node update(s). 
 
 Our example renders a Newell [[teapot]], showing the basic nodes required for an interactive scene. At the root is the [[scene]] node itself, which contains a [[lookAt]] to define the viewing transform, which contains a [[camera]] to define the projection, a couple of [[light]], two [[rotate]] nodes, a [[material]], then finally a [[teapot]].
 
