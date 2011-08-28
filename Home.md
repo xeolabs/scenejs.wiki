@@ -11,23 +11,6 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
  * http://biodigitalhuman.com
  * http://mybimshare.com
 
-## Links
-
- * [SceneJS.org](http://scenejs.org)
- * [Sourcecode](https://github.com/xeolabs/scenejs)
- * [License](http://scenejs.org/license/index.html)
- * [Wiki - V0.8](http://scenejs.wikispaces.com/)
- * [Wiki - V2.0](https://github.com/xeolabs/scenejs/wiki/Home)
- * [Facebook](http://www.facebook.com/group.php?gid=350488973712)
- * [YouTube](http://www.youtube.com/user/xeolabs)
- * [Twitter](http://twitter.com/xeolabs)
- * [Google Group](http://groups.google.co.nz/group/scenejs?lnk=gcimh)
- * [Issues](https://github.com/xeolabs/scenejs/issues?sort=created&direction=desc&state=open)
-
-## Tools
-
-* **[scenejs-pycollada](https://github.com/xeolabs/scenejs-pycollada)** - a Python-based COLLADA importer
-
 ## Features
 (Not a complete list)
 
@@ -59,6 +42,22 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
 
 * **[Messaging System](https://github.com/xeolabs/scenejs/wiki/Messaging System)** - Create and update your scene graphs remotely using the Messaging System
 
+## Links
+
+ * [SceneJS.org](http://scenejs.org)
+ * [Sourcecode](https://github.com/xeolabs/scenejs)
+ * [License](http://scenejs.org/license/index.html)
+ * [Wiki - V0.8](http://scenejs.wikispaces.com/)
+ * [Wiki - V2.0](https://github.com/xeolabs/scenejs/wiki/Home)
+ * [Facebook](http://www.facebook.com/group.php?gid=350488973712)
+ * [YouTube](http://www.youtube.com/user/xeolabs)
+ * [Twitter](http://twitter.com/xeolabs)
+ * [Google Group](http://groups.google.co.nz/group/scenejs?lnk=gcimh)
+ * [Issues](https://github.com/xeolabs/scenejs/issues?sort=created&direction=desc&state=open)
+
+## Tools
+
+* **[scenejs-pycollada](https://github.com/xeolabs/scenejs-pycollada)** - a Python-based COLLADA importer
 ## Building
 
 To build SceneJS, you'll need Java and ANT. Then at the same level as build.xml, type:
