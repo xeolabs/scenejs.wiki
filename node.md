@@ -4,8 +4,8 @@ The `node` type is the base class for all scene node types, providing:
  * scene connectivity
  * node iteration
  * getters/setters for attributes of `node` or its subclasses 
- * tagging with user-defined [[node data]]
- * access to [Node Cores](node cores) 
+ * tagging with user-defined [node data](node---data)
+ * access to [node cores](Node Cores) 
  
 ## Node Identity
 
