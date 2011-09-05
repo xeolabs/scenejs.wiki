@@ -7,11 +7,11 @@ The following example defines a cube, with positions, normals, UV coordinates an
 
      type: "geometry",
 
-     // Optional geometry resource ID. If some other geometry node with this resource
-     // has previously been rendered in the scene graph then this geometry will just
-     // re-use the geometry buffers (IE. vertex buffers etc.) that were created for it.
+     // Optional geometry core ID. If some other geometry node with this core
+     // has previously been defined in the scene graph then this geometry will just
+     // re-use the geometry buffers (IE. vertex buffers etc.) that were created for that.
 
-     resource: "cube_5_5_5",   // Optional
+     coreId: "cube_5_5_5",   // Optional
 
      // Primitive type - "points", "lines", "line-loop", "line-strip", "triangles",
      // "triangle-strip" or "triangle-fan".
