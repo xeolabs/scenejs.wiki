@@ -66,7 +66,7 @@ myScene.pause(true);
 Unpausing will render a new frame reflecting any updates that were made while the scene was paused. 
 
 ````javascript
-myScene.pause(true);
+myScene.pause(false);
 ````
 
 ##Stopping 
