@@ -1,6 +1,7 @@
 We can annotate a [[node]] or any of its subtypes with a map of arbitrary data - this is useful for pinning application-layer semantics or state onto our scene graph:  
 
 Define a node with data:
+
 ````javascript
 someNode.add("node", {
     type: "rotate",
@@ -20,7 +21,7 @@ Set data on a node:
 ````javascript
 myRotate = myScene.findNode("my-rotate");
 
-myROtate.data({
+myRotate.data({
         name: "Cookie Monster",
         food: "cookies"
     });
