@@ -16,22 +16,41 @@ The `node` type provides accessor methods through which attributes and adjacent 
 
 Each of these will generally take a key and value. The key will correspond with the key used in JSON representations.
 
-For example, if we define a [[lookAt]] like so:
+For example, if we define a [[rotate]] and [[scale]] like this:
  
 ````javascript
-myLookat = myScene.add(
+myRotate = myScene.add(
     "node", 
     { 
-        type: "lookAt",
-        id: "my-lookat",
+        type: "rotate",
+        id: "my-rotate",
+        angle: 45,
+        y: 1.0,
+
         //...
+        nodes: [
+            {
+                type: "scale",
+                id: "my-scale",
+                x: 2.0,
+
+                //...
+            }
+        ]
     });
 ````
-then we can access the `type` and `id` attributes like this:
+then we can access the `rotate`'s attributes like this:
 
 ````javascript
-var type = myLookat.get("type");  // Will be "lookAt"
-var id = myLookat.get("id");  // Will be "my-lookAt"
+var type = myRotate.get("type");  // Will be "rotate"
+var id = myRotate.get("id");  // Will be "my-rotate"
+var angle = myRotate.get("angle");
+
+myRotate.set("angle", 35);
+
+var myScale = myRotate.get("node", 0);
+
+//...
 ````
 
 ## Node Subtypes
