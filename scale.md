@@ -1,5 +1,4 @@
-
-A *scale* node defines a translation transform that is applied to nodes in its subgraph.
+A **scale** node is a [[node]] subtype that defines a translation transform that is applied to nodes in its subtree.
 
 This example defines scale offsets for X, Y and Z axis:
 
