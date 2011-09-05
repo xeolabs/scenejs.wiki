@@ -1,10 +1,8 @@
 The **scene** node defines the root of a scene graph, as shown in the example below.
 
-See how we specify the ID of a WebGL canvas to bind our scene to, along with an optional ID of a DIV element for it to write logging output to. If we omit that ID, our scene will log to the console instead.
-
-What is actually written to the log will be determined by the logging configurations for various SceneJS systems.
-
 ##Creating a Scene 
+
+Define a scene as shown below, specifying the scene ID, plus the ID of a WebGL canvas to bind it to. You can also create some scene nodes at the same time, or attach them later. We'll just create a [[lookAt]] to start with:
 
 ````javascript
 SceneJS.createScene({
@@ -18,8 +16,20 @@ SceneJS.createScene({
     },
 
     nodes: [
+        
+        // Define scene nodes here, or attach them later
+ 
+        {
+            type: "lookAt",
+            id: "my-lookat",
 
-        // ... scene nodes ...
+            eye: { z: 100 },
+            look: { z: 0 },
+
+            nodes: [
+
+                // ... more scene nodes ...
+            ]
     ]
 });
 ````
@@ -35,8 +45,8 @@ The attributes available are described in the [WebGL Specification](http://www.k
 ````javascript
 var myScene = SceneJS.scene("my-scene");
 ````
-
-##Starting a Scene
+##Controlling Scene Execution
+###Starting
 
 Now we can start our scene's render loop, specifying
 
@@ -55,7 +65,7 @@ myScene.start({
 });
 ````
 
-##Pausing a Scene
+###Pausing
 
 Pausing a scene will stop it from rendering. Any updates made on the scene while paused will be buffered until it is next unpaused. The `idleFunc` and `sleepFunc` callbacks will not be called while paused.
 
@@ -69,10 +79,17 @@ Unpausing will render a new frame reflecting any updates that were made while th
 myScene.pause(false);
 ````
 
-##Stopping a Scene
+###Stopping
 
 When we want to stop the scene:
 
 ````javascript
 myScene.stop();
 ````
+
+## Finding a Node in a Scene
+Let's find that [[lookAt]] we created on our scene definition:
+````javascript
+var myLookatNode = myScene.findNode("my-lookat");
+````
+
