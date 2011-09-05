@@ -30,6 +30,7 @@ myLookat.set("id", "my-lookat-renamed");
 
 ### Create node in two scenes
 
+````javascript
 var nodeJSON = {
         type: "lookAt",
         id: "my-lookat",
@@ -42,5 +43,5 @@ myScene.add("node", nodeJSON);
 
 var myOtherScene = SceneJS.scene("my-other-scene");
 myOtherScene.add("node", nodeJSON); 
-
+````
 
