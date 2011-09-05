@@ -1,4 +1,4 @@
-A *translate* node defines a translation transform that is applied to nodes in its subgraph.
+A **translate** node is a [[node]] subtype that defines a translation transform that is applied to nodes in its subtree.
 
 This example defines translate offsets for X, Y and Z axis:
 
