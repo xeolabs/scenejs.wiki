@@ -1,30 +1,34 @@
 The `node` type is the base class for all scene node types, providing: 
 
- * node ID
+ * node identity
  * scene connectivity
+ * node iteration
  * getters/setters for attributes of `node` or its subclasses 
  * tagging with user-defined data
  * access to node cores 
  
-## Find a node by ID
+## Node Identity
+
+### Find a node by ID
 ````javascript
 var myScene = SceneJS.scene("my-scene");
 var myLookat = myScene.findNode("my-lookat");
 ````
-## 
 
-## Get and set node ID
+### Get and set node ID
 ````javascript
 var id = myLookat.get("id");
 myLookat.set("id", "my-lookat-renamed");
 ````
 
-## Get node type
+### Get node type
 ````javascript
 var type = myLookat.get("type");  // Will be "lookAt"
 ````
 
-## Add child nodes
+## Scene Connecivity
+
+### Add child node
 Let's add a [[camera]] node to our [[lookAt]]. See how we can define further child nodes of the [[camera]] while we're at it:
 
 ````javascript
@@ -64,7 +68,7 @@ myLookat.add(
 });
 ````
 
-## Get child nodes
+### Get child nodes
 Get child by ID:
 ````javascript
 var myCamera = myLookatNode.node("my-camera");
@@ -75,7 +79,7 @@ Get child by index:
 var myCamera = myLookatNode.node(0);
 ````
 
-## Remove child nodes
+### Remove child nodes
 Remove child by ID:
 ````javascript
 myLookatNode.remove("node", "my-camera");
@@ -86,7 +90,8 @@ Remove child by index:
 myLookatNode.remove("nodeAt", 0);
 ````
 
-## Iterate over child nodes
+## Iteration
+###Iterate over child nodes
 
 **Options**
 
@@ -112,8 +117,8 @@ myLookat.eachNode(
 );
 ````
 
-## Iterating parent nodes
-
+### Iterating parent nodes
+Visit each parent on path to [[scene]] at root:
 ````javascript
 myCamera.eachParent(
     function() {
