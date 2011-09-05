@@ -89,6 +89,7 @@ myScene.stop();
 
 ## Finding Nodes
 Let's find that [[lookAt]] we created on our scene definition:
+
 ````javascript
 var myLookatNode = myScene.findNode("my-lookat");
 ````
