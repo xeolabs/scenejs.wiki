@@ -2,7 +2,7 @@ The `node` type is the base class for all scene node types, providing identity, 
 
 See also:
 
- * the [scene] node
+ * the [[scene]] node
  * [node identity](Node Identity)
  * [node connectivity](Node Connectivity)
  * [node iteration](Node Iteration)
