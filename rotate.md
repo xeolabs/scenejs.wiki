@@ -1,4 +1,4 @@
-A **rotate** node defines a rotation transform that is applied to nodes in its subgraph.
+A **rotate** node is a [[node]] subtype that defines a rotation transform that is applied to nodes in its subgraph.
 
 This example defines a rotation of 45 degrees about the Y-axis:
 
