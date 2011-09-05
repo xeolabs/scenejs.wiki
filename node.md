@@ -1,4 +1,4 @@
-The `node` type is the base class for all node types, providing identity, connectivity and generic accessor methods. The `node` type can be instantiated directly, to provide general structure in a scene graph.
+The `node` type is the base class for all scene node types, providing identity, connectivity and generic accessor methods. The `node` type can be instantiated directly, to provide general structure in a scene graph.
 
 See also:
 
