@@ -3,7 +3,7 @@ The [[node]] base type allows us to connect all node types into parent-child rel
 SceneJS does not enforce constraints on what types may be connected to each other. You may however get unexpected results if you connect a [[lookAt]] node as child of a [[texture]], for example. 
 
 See also: 
-* [node iteration](Node Iteration)
+ * [node iteration](Node Iteration)
 
 ### Add child node
 Let's add a [[camera]] node to our [[lookAt]]. See how we can define further child nodes of the [[camera]] while we're at it:
