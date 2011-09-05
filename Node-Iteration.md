@@ -1,6 +1,6 @@
 ### Iterate over subnodes
 
-Iterate over nodes in the subtree of a given node
+Iterate over [[node]]s in the subtree of a given [[node]]
 
 **Options**
 
@@ -30,7 +30,7 @@ myNode.eachNode(
 
 ### Iterate over parent nodes
 
-Iterate over nodes on path to [[scene]] at root
+Iterate over [[node]]s on path to [[scene]] at root
 
 ````javascript
 myNode.eachParent(
