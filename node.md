@@ -6,6 +6,7 @@ The `node` type is the base class for all scene node types, providing the follow
  * tagging with user-defined [node data](Node---Data)
  * access to [node cores](Node Cores) 
  
+## Attribute accessors
 The `node` type provides accessor methods through which attributes and adjacent nodes may be created, queried or destroyed on the `node`, where applicable:
 
 * `add` to attach child nodes and addable attributes, 
@@ -75,7 +76,5 @@ var myScale = myRotate.get("node", 0);
 * [teapot](Teapot)
 * [[texture]]
 * [[translate]]
-
-### Get node type
 
 
