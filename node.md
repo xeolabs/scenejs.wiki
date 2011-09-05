@@ -65,23 +65,23 @@ myLookat.add(
 ````
 
 ## Get child nodes
-### Get child by ID
+Get child by ID:
 ````javascript
 var myCamera = myLookatNode.node("my-camera");
 ````
 
-### Get child by index
+Get child by index:
 ````javascript
 var myCamera = myLookatNode.node(0);
 ````
 
 ## Remove child nodes
-### Remove child by ID
+Remove child by ID:
 ````javascript
 myLookatNode.remove("node", "my-camera");
 ````
 
-### Remove child by index
+Remove child by index:
 ````javascript
 myLookatNode.remove("nodeAt", 0);
 ````
