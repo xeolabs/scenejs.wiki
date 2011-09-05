@@ -1,4 +1,4 @@
-A **texture** node textures the [[geometry]] nodes contained within its subgraph.
+A **texture** node is a [[node]] subtype that applies textures to [[geometry]] nodes within its subtree.
 
 ![Colour, specular, alpha and emission mapping layers](http://scenejs.org/images/earth2.jpg)
 
