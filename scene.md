@@ -24,7 +24,7 @@ SceneJS.createScene({
 });
 ````
 
-##contextAttr 
+###contextAttr 
 
 SceneJS allows us to optionally specify in **contextAttr** any attributes that we want it pass into the HTML canvas' getContext. Internally, SceneJS calls getContext on the HTML canvas in order to acquire a WebGL context our scene.
 
