@@ -1,4 +1,4 @@
-The `imageBuf' node is a [[node]] subtype that renders its subtree to an image buffer.
+An `imageBuf` is a [[node]] subtype that renders its subtree to an image buffer.
 
 To render a portion of your scene to a texture, wrap it in an `imageBuf` node, then subscribe to that `imageBuf` with a [[texture]] node. 
 
