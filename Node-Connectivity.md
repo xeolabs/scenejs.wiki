@@ -81,12 +81,12 @@ myLookat = myCamera.parent();
 Remove child by ID:
 
 ````javascript
-myLookatNode.remove("node", "my-camera");
+myLookat.remove("node", "my-camera");
 ````
 
 Remove child by index:
 
 ````javascript
-myLookatNode.remove("nodeAt", 0);
+myLookat.remove("nodeAt", 0);
 ````
 
