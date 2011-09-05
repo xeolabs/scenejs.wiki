@@ -1,4 +1,4 @@
-The `camera` node defines a projection transform for its subgraph.
+A [[node]] subtype that defines a projection transform for its subgraph.
 
 ##Position and Orientation
 
