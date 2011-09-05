@@ -87,7 +87,7 @@ When we want to stop the scene:
 myScene.stop();
 ````
 
-## Finding a Node in a Scene
+## Finding Nodes
 Let's find that [[lookAt]] we created on our scene definition:
 ````javascript
 var myLookatNode = myScene.findNode("my-lookat");
