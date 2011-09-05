@@ -131,4 +131,3 @@ myCamera.eachParent(
     }
 );
 ````
-
