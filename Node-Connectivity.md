@@ -70,6 +70,12 @@ Get child by index:
 var myCamera = myLookatNode.node(0);
 ````
 
+### Get parent node
+
+````javascript
+myLookat = myCamera.parent();
+````
+
 ### Remove child nodes
 
 Remove child by ID:
