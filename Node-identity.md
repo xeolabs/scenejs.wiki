@@ -1,6 +1,6 @@
 The [[node]] base class provides an ID attribute by which the node may be uniquely identified within its [[scene]]. 
 
- * The ID only needs to be unique within its scene - we can therefore share the same JSON node definitions across many scenes.
+* The ID only needs to be unique within its scene - we can therefore share the same JSON node definitions across many scenes.
 * The ID is optional - when we create a node without an ID SceneJS will assign a random one.
 
 ### Create node with ID
