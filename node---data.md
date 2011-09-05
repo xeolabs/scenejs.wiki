@@ -42,5 +42,5 @@ Get and set individual fields of data:
 
 ````javascript
 var name = myRotate.data("name");
-myRotate.data(name, "CheezleMonster");
+myRotate.data("name", "CheezleMonster");
 ````
