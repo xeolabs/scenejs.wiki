@@ -1,3 +1,5 @@
+In this page: **connecting and traversing nodes**
+
 The [[node]] base type allows us to connect all node types into parent-child relationships as shown below. 
 
 SceneJS does not enforce constraints on what types may be connected to each other. You may however get unexpected results if you connect a [[lookAt]] node as child of a [[texture]], for example. 
