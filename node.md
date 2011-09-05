@@ -59,14 +59,40 @@ myLookat.add(
 });
 ````
 
-## Get a child node
-### Get by ID
+## Get child nodes
+### Get child by ID
 ````javascript
 var myCamera = myLookatNode.node("my-camera");
 ````
 
-### Get by index
+### Get child by index
 ````javascript
 var myCamera = myLookatNode.node(0);
+````
+
+## Iterate over child nodes
+
+**Options**
+
+ * `andSelf` - include selected node in iteration
+ * `depthFirst` - depth-first iteration of all sub-nodes
+ * `breadthFirst` - breadth-first iteration of all sub-nodes
+
+If neither `depthFirst` nor `breadthFirst` are selected then only the immediate children of the target node are visited.
+
+The following example iterates depth-first over all sub-nodes of our [[lookAt]] node, changing the `baseColor` attribute of each [[material]] encountered:
+
+````javascript
+myLookat.eachNode(
+    function() {
+        if (this.get("type") == "material") {
+            this.set({ baseColor: { r: 1, g: 0, b: 0}});
+        }
+    },
+    {
+        andSelf: true,     // Visit our myLookat node as well
+        depthFirst: true   // Descend depth-first into tree
+    }
+);
 ````
 
