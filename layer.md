@@ -1,4 +1,6 @@
-Wrap your subgraphs in **layer** nodes to make SceneJS render them in a particular order:
+A [[node]] subtype which assigns its subtree to a prioritised render bin. 
+
+Wrap your subgraphs in `layer` nodes to make SceneJS render them in a particular order:
 
 ````javascript
 {
