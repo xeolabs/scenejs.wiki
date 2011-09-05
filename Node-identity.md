@@ -5,6 +5,7 @@ The [[node]] base class provides an ID attribute by which the node may be unique
 
 ### Create node with ID
 
+````javascript
 var myScene = SceneJS.scene("my-scene");
 myScene.add(
     "node", 
