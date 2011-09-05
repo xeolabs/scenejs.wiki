@@ -1,5 +1,7 @@
 The **scene** node defines the root of a scene graph, as shown in the example below.
 
+See also: [[Picking]]
+
 ##Creating a Scene 
 
 Define a scene as shown below, specifying the scene ID, plus the ID of a WebGL canvas to bind it to. You can also create some scene nodes at the same time, or attach them later. We'll just create a [[lookAt]] to start with:
