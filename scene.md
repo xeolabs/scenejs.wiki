@@ -1,4 +1,4 @@
-A [[node]] subtype which defines the root of a scene graph, as shown in the example below.
+The **scene** node is a [[node]] subtype which defines the root of a scene graph, as shown in the example below.
 
 See also: [[Picking]]
 
