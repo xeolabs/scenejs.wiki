@@ -1,5 +1,7 @@
 ### Iterate over subnodes
 
+Iterate over nodes in the subtree of a given node
+
 **Options**
 
  * `andSelf` - include selected node in iteration
@@ -27,7 +29,8 @@ myNode.eachNode(
 ````
 
 ### Iterate over parent nodes
-Visit each parent on path to [[scene]] at root:
+
+Iterate over nodes on path to [[scene]] at root
 
 ````javascript
 myNode.eachParent(
