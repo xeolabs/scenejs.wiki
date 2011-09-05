@@ -75,6 +75,17 @@ var myCamera = myLookatNode.node("my-camera");
 var myCamera = myLookatNode.node(0);
 ````
 
+## Remove child nodes
+### Remove child by ID
+````javascript
+myLookatNode.remove("node", "my-camera");
+````
+
+### Remove child by index
+````javascript
+myLookatNode.remove("nodeAt", 0);
+````
+
 ## Iterate over child nodes
 
 **Options**
@@ -101,13 +112,13 @@ myLookat.eachNode(
 );
 ````
 
-## Remove child nodes
-### Remove child by ID
+## Iterating parent nodes
+
 ````javascript
-myLookatNode.remove("node", "my-camera");
+myCamera.eachParent(
+    function() {
+        alert("At parent node: " + this.get("ID"));
+    }
+);
 ````
 
-### Remove child by index
-````javascript
-myLookatNode.remove("node", 0);
-````
