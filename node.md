@@ -7,8 +7,6 @@ The `node` type is the base class for all scene node types, providing:
  * tagging with user-defined [node data](node---data)
  * access to [node cores](Node Cores) 
  
-## Node Identity
-
 ### Find a node by ID
 
 ````javascript
@@ -28,8 +26,6 @@ myLookat.set("id", "my-lookat-renamed");
 ````javascript
 var type = myLookat.get("type");  // Will be "lookAt"
 ````
-
-## Node Connectivity
 
 ### Add child node
 Let's add a [[camera]] node to our [[lookAt]]. See how we can define further child nodes of the [[camera]] while we're at it:
@@ -99,7 +95,6 @@ Remove child by index:
 myLookatNode.remove("nodeAt", 0);
 ````
 
-## Node Iteration
 ###Iterate over child nodes
 
 **Options**
@@ -126,7 +121,7 @@ myLookat.eachNode(
 );
 ````
 
-### Iterating parent nodes
+### Iterate over parent nodes
 Visit each parent on path to [[scene]] at root:
 
 ````javascript
