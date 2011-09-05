@@ -1,4 +1,4 @@
-The **morphGeometry** node is a [[node]] subtype that defines keyframes to interpolate the positions, normals, and UV cordinates of [[geometry]] nodes in its subtree.
+The `morphGeometry` node is a [[node]] subtype that defines keyframes to interpolate the positions, normals, and UV cordinates of [[geometry]] nodes in its subtree.
 
 The example below morphs a [[geometry]]'s positions and normals. We'll not define those arrays on the [[geometry]] itself because the `morphGeometry` will supply them, but we will provide UV coordinates on the [[geometry]] since those are not being morphed.
 
