@@ -1,3 +1,5 @@
+A [[node]] subtype that renders its subtree to an image buffer.
+
 To render a portion of your scene to a texture, wrap it in an `imageBuf` node, then subscribe to that `imageBuf` with a [[texture]] node. 
 
 The `imageBuf` will continuously refresh its subscriber [[texture]]s with each frame, in effect working as a sort of live video feed of its subgraph.
