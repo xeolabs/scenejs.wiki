@@ -1,4 +1,4 @@
-The **quaternion** node provides a convenient way to define a 3D rotation that can be rotated continually on any axis without gimbal lock or significant numeric instability.
+The **quaternion** node is a [[node]] subtype that provides a convenient way to define a 3D rotation that can be rotated continually on any axis without gimbal lock or significant numeric instability.
 
 Below is a quaternion that defines a rotation for the nodes in its subgraph. Since these are used for rotation in SceneJS, we'll think of a quaternion in the same terms as the parameters of a [[rotate]] node. This example's **x, y, z** and **angle** parameters define the base rotation that this quaternion starts off at, in this case none, then the optional **rotations** array defines a sequence of rotations to apply on top of that. Finally, we apply one more rotation to the Quaternion node instance through its **rotate** method.
 
