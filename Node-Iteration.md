@@ -1,4 +1,4 @@
-### Iterate over subtree of selected node
+### Iterate over subnodes
 
 **Options**
 
