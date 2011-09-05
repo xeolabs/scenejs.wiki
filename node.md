@@ -128,6 +128,7 @@ myLookat.eachNode(
 
 ### Iterating parent nodes
 Visit each parent on path to [[scene]] at root:
+
 ````javascript
 myCamera.eachParent(
     function() {
