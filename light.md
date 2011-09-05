@@ -1,4 +1,4 @@
-The **light** node defines a light source which works in combination with [[material]] nodes within the scene to illuminate [[geometry]] nodes.
+The `light` node is a [[node]] subtype that defines a light source which works in combination with [[material]] nodes within the scene to illuminate [[geometry]] nodes.
 
 ![Light source](http://scenejs.wikispaces.com/file/view/pos-light.jpg)
 
