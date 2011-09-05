@@ -16,7 +16,7 @@ The `node` type provides accessor methods through which attributes and adjacent 
 
 Each of these will generally take a key and value. The key will correspond with the key used in JSON representations.
 
-For example, if we define a [[lookAt] like so:
+For example, if we define a [[lookAt]] like so:
  
 ````javascript
 myLookat = myScene.add(
