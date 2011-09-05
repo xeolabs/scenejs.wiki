@@ -30,13 +30,13 @@ SceneJS allows us to optionally specify in **contextAttr** any attributes that w
 
 The attributes available are described in the [WebGL Specification](http://www.khronos.org/registry/webgl/specs/latest/).
 
-##Selecting
+##Selecting a Scene
 
 ````javascript
 var myScene = SceneJS.scene("my-scene");
 ````
 
-##Starting
+##Starting a Scene
 
 Now we can start our scene's render loop, specifying
 
@@ -55,7 +55,7 @@ myScene.start({
 });
 ````
 
-##Pausing 
+##Pausing a Scene
 
 Pausing a scene will stop it from rendering. Any updates made on the scene while paused will be buffered until it is next unpaused. The `idleFunc` and `sleepFunc` callbacks will not be called while paused.
 
@@ -69,7 +69,7 @@ Unpausing will render a new frame reflecting any updates that were made while th
 myScene.pause(false);
 ````
 
-##Stopping 
+##Stopping a Scene
 
 When we want to stop the scene:
 
