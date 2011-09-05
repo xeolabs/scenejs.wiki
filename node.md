@@ -6,20 +6,25 @@ The `node` type is the base class for all scene node types, providing:
  * tagging with user-defined data
  * access to node cores 
  
-## Find a node
+## Find a node by ID
 ````javascript
 var myScene = SceneJS.scene("my-scene");
 var myLookat = myScene.findNode("my-lookat");
 ````
 ## 
 
-## Get and set ID
+## Get and set node ID
 ````javascript
 var id = myLookat.get("id");
 myLookat.set("id", "my-lookat-renamed");
 ````
 
-## Add a child node
+## Get node type
+````javascript
+var type = myLookat.get("type");  // Will be "lookAt"
+````
+
+## Add child nodes
 Let's add a [[camera]] node to our [[lookAt]]. See how we can define further child nodes of the [[camera]] while we're at it:
 
 ````javascript
@@ -96,3 +101,13 @@ myLookat.eachNode(
 );
 ````
 
+## Remove child nodes
+### Remove child by ID
+````javascript
+myLookatNode.remove("node", "my-camera");
+````
+
+### Remove child by index
+````javascript
+myLookatNode.remove("node", 0);
+````
