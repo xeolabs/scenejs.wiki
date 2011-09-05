@@ -1,4 +1,4 @@
-What is the matrix? In SceneJS it's a [[node]] subtype that applies a model space transformation to its subtree.
+What is the **matrix**? In SceneJS, Mr Andersen, it's a [[node]] subtype that applies a model space transformation to its subtree.
 
 For example, a cube translated along the X, Y and Z axis:
 
