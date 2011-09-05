@@ -58,11 +58,13 @@ myScene.start({
 ##Pausing 
 
 Pausing a scene will stop it from rendering. Any updates made on the scene while paused will be buffered until it is next unpaused. The `idleFunc` and `sleepFunc` callbacks will not be called while paused.
+
 ````javascript
 myScene.pause(true);
 ````
 
 Unpausing will render a new frame reflecting any updates that were made while the scene was paused. 
+
 ````javascript
 myScene.pause(true);
 ````
@@ -70,6 +72,7 @@ myScene.pause(true);
 ##Stopping 
 
 When we want to stop the scene:
+
 ````javascript
 myScene.stop();
 ````
