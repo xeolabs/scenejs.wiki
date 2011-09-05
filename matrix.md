@@ -1,6 +1,8 @@
 What is the **matrix**? In SceneJS, Mr Andersen, it's a [[node]] subtype that applies a model space transformation to its subtree.
 
-For example, a cube translated along the X, Y and Z axis:
+See also: [[rotate]], [[scale]], [[translate]] and [[quaternion]]
+
+Example - a cube translated along the X, Y and Z axis:
 
 ````javascript
 {
