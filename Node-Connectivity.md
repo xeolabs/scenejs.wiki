@@ -47,12 +47,14 @@ myLookat.add(
 
 ### Insert a node above child nodes
 
+````javascript
 myNode.insert("node", {
                  type: "rotate",
                  id: "my-rotate",
                  x: 1.0,
                  angle: 45
              });
+````
 
 ### Get child nodes
 
