@@ -1,4 +1,4 @@
-The **`material`** node is a [[node]] subtype that defines how light is reflected by the [[geometry]] within its subtree. These may be defined anywhere within our scene graphs, and may be nested. When nested, the inner material nodes will completely override those on outer material nodes. They may be defined either above or below [[lights]] nodes, which provide the light for the geometry to reflect.
+The **material** node is a [[node]] subtype that defines how light is reflected by the [[geometry]] within its subtree. These may be defined anywhere within our scene graphs, and may be nested. When nested, the inner material nodes will completely override those on outer material nodes. They may be defined either above or below [[lights]] nodes, which provide the light for the geometry to reflect.
 
 When we do not specify material nodes, SceneJS provides an implicit material with the following attributes:
 
