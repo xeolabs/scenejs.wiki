@@ -1,4 +1,4 @@
-Methods for iteration over adjacent [[nodes]] to a given target [[node]]
+Methods for traversing the [[node]]s in a [[scene]]
 
 ## eachNode
 
