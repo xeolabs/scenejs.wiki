@@ -8,8 +8,8 @@ This has the added bonus that updates to any [[node]] will immediately take effe
 
 So a SceneJS node has two parts:
 
-- generic [[node]] information such as children, parent, type, ID etc, and
-- attributes specific to the node type - ie. the shareable core
+- generic [[node]] information such as scene connectivity, identity etc, and
+- attributes specific to the [[node]] subtype - ie. the shareable core
 
 Node cores replace the **instance** node that exists in earlier versions of SceneJS.
 
