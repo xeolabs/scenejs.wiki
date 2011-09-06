@@ -1,13 +1,13 @@
 The `node` type is the base class for all scene node types, providing identity, connectivity and generic accessor methods. The `node` type can be instantiated directly to create a scene branch node.
 
-See also:
+Related pages:
 
  * the [[scene]] node
- * [node identity](Node Identity)
- * [node connectivity](Node Connectivity)
- * [node iteration](Node Iteration)
- * tagging with user-defined [node data](Node---Data)
- * access to [node cores](Node Cores) 
+ * [[Node Identity]]
+ * [[Node Connectivity]]
+ * [[Node Iteration]]
+ * [Node Data](Node---Data)
+ * [[Node Cores]] 
 
 ## Node Subtypes
 
