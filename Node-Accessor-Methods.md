@@ -1,4 +1,4 @@
-The [[node]] type provides accessor methods through which attributes and adjacent nodes may be created, queried or destroyed on the `node`, where applicable:
+The [[node]] type provides the following accessor methods for attributes and adjacent nodes: 
 
 * `add` to attach child nodes and addable attributes, 
 * `get` to query adjacent nodes and readable attributes,
@@ -8,7 +8,13 @@ The [[node]] type provides accessor methods through which attributes and adjacen
 * `insert` to insert child nodes and insertable attributes, 
 * `remove` to remove child nodes and removeable attributes, 
 
-Each of these methods will generally take a key and value, where the key will correspond with the key used in JSON representations.
+Each of these methods will generally take the form
+````
+someNode.<method>(<key>, <value>);
+````
+
+* `key` and 'value' correspond to keys and values in JSON node representations.
+* The methods available for each attribute will depend on the attribute itself. For example, `add` is not available for a node's `id` attribute.   
 
 ## add
 
