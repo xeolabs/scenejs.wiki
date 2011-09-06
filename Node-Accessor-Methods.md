@@ -1,4 +1,4 @@
-The `node` type provides accessor methods through which attributes and adjacent nodes may be created, queried or destroyed on the `node`, where applicable:
+The [[node]] type provides accessor methods through which attributes and adjacent nodes may be created, queried or destroyed on the `node`, where applicable:
 
 * `add` to attach child nodes and addable attributes, 
 * `inc' to increment incremental attributes,
@@ -10,7 +10,9 @@ The `node` type provides accessor methods through which attributes and adjacent 
 
 Each of these methods will generally take a key and value. The key will correspond with the key used in JSON representations.
 
-For example, if we define a [[rotate]] and [[scale]] like this:
+### add
+
+Adding a subtree containing a [[rotate]] and [[scale]] to a [[scene]]:
  
 ````javascript
 myRotate = myScene.add(
@@ -33,16 +35,50 @@ myRotate = myScene.add(
         ]
     });
 ````
-then we can access the `rotate`'s attributes like this:
+
+### get
+
+Getting the [[rotate]] node's child nodes and attributes:
 
 ````javascript
 var type = myRotate.get("type");  // Will be "rotate"
 var id = myRotate.get("id");  // Will be "my-rotate"
 var angle = myRotate.get("angle");
-
-myRotate.set("angle", 35);
-
 var myScale = myRotate.get("node", 0);
 
 //...
+````
+
+### set
+
+Setting the [[rotate]] node's `angle` attribute:
+
+````javascript
+myRotate.set("angle", 35);
+````
+
+Setting multiple attributes on the [[rotate]] node:
+
+````javascript
+myRotate.set({
+    angle: 75,
+    x: 0.0,
+    z: 1.0
+});
+````
+
+### inc 
+
+Incrementing the [[rotate]] node's `angle` attribute by 5 degrees:
+
+````javascript
+myRotate.inc("angle", 5);
+````
+
+### dec 
+
+Decrementing the [[rotate]] node's `angle` attribute by 5 degrees:
+
+````javascript
+myRotate.dec("angle", 5);
 ````
