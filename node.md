@@ -6,7 +6,7 @@ Related pages:
  * [[Node Identity]]
  * [[Node Connectivity]]
  * [[Node Iteration]]
- * [Node Data](Node---Data)
+ * [[Node Data]]
  * [[Node Cores]] 
 
 ## Node Subtypes
