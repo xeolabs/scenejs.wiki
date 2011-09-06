@@ -1,14 +1,14 @@
 The [[node]] type provides accessor methods through which attributes and adjacent nodes may be created, queried or destroyed on the `node`, where applicable:
 
 * `add` to attach child nodes and addable attributes, 
+* `get` to query adjacent nodes and readable attributes,
+* `set` to update writeable attributes.
 * `inc' to increment incremental attributes,
 * `dec` to decrement decremental attributes,
 * `insert` to insert child nodes and insertable attributes, 
 * `remove` to remove child nodes and removeable attributes, 
-* `get` to query adjacent nodes and readable attributes,
-* `set` to update writeable attributes.
 
-Each of these methods will generally take a key and value. The key will correspond with the key used in JSON representations.
+Each of these methods will generally take a key and value, where the key will correspond with the key used in JSON representations.
 
 ## add
 
@@ -35,6 +35,8 @@ myRotate = myScene.add(
         ]
     });
 ````
+
+See [[Node Connectivity]]
 
 ## get
 
@@ -82,3 +84,29 @@ Decrementing the [[rotate]] node's `angle` attribute by 5 degrees:
 ````javascript
 myRotate.dec("angle", 5);
 ````
+
+## insert
+
+Insert a node above child nodes:
+
+````javascript
+myRotate.insert(
+    "node", {
+         type: "rotate",
+         id: "my-other-rotate",
+         y: 1.0,
+         angle: 45
+ });
+````
+
+See [[Node Connectivity]]
+
+## insert
+
+Remove the [[scale]] from the [rotate]]:
+
+````javascript
+myRotate.remove("node", "my-scale");
+````
+
+See [[Node Connectivity]]
