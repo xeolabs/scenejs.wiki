@@ -25,6 +25,7 @@ See also:
 * [[morphGeometry]]
 * [[name]]
 * [[quaternion]]
+* [[renderer]]
 * [[rotate]]
 * [[scale]]
 * [[scene]]
