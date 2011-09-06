@@ -1,12 +1,12 @@
 The [[node]] type provides the following accessor methods for attributes and adjacent nodes: 
 
-* `add` to attach child nodes and addable attributes, 
-* `get` to query adjacent nodes and readable attributes,
-* `set` to update writeable attributes.
-* `inc' to increment incremental attributes,
-* `dec` to decrement decremental attributes,
-* `insert` to insert child nodes and insertable attributes, 
-* `remove` to remove child nodes and removeable attributes, 
+* **add** to attach child nodes and addable attributes, 
+* **get** to query adjacent nodes and readable attributes,
+* **set** to update writeable attributes.
+* **inc** to increment incremental attributes,
+* **dec** to decrement decremental attributes,
+* **insert** to insert child nodes and insertable attributes, 
+* **remove** to remove child nodes and removeable attributes, 
 
 Each of these methods will generally take the form
 
@@ -14,8 +14,8 @@ Each of these methods will generally take the form
 someNode.<method>(<key>, <value>)
 ````
 
-* `key` and `value` correspond to keys and values in JSON node representations.
-* The methods available for each attribute will depend on the attribute itself. For example, `add` is not available for a node's `id` attribute.   
+* **key** and **value** correspond to keys and values in JSON node representations.
+* The methods available for each attribute will depend on the attribute itself. For example, **add** is not available for a node's `id` attribute.   
 
 ## add
 
