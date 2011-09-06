@@ -14,7 +14,7 @@ Each of these methods will generally take the form
 someNode.<method>(<key>, <value>)
 ````
 
-* `key` and 'value' correspond to keys and values in JSON node representations.
+* `key` and `value` correspond to keys and values in JSON node representations.
 * The methods available for each attribute will depend on the attribute itself. For example, `add` is not available for a node's `id` attribute.   
 
 ## add
