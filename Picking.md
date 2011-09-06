@@ -1,4 +1,4 @@
-Wrap your subgraphs in **name** nodes to make them pickable:
+The **name** node is a subtype of [[name]] that makes its subtree pickable. When we pick any [[geometry]] nodes in the subtree we will in effect pick the **name** node.
 
 ````javascript
 {
