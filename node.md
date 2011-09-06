@@ -22,6 +22,7 @@ See also:
 * [material](Material)
 * [[matrix]]
 * [[morphGeometry]]
+* [name](Picking)
 * [[quaternion]]
 * [[rotate]]
 * [[scale]]
