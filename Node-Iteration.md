@@ -12,6 +12,8 @@ A method on [[node]] which iterates over the [[node]]s in its subtree.
 
 If neither `depthFirst` nor `breadthFirst` are selected then only the immediate children of the target node are visited.
 
+### Example
+
 The following example iterates depth-first over all sub-nodes of a given scene node, changing the `baseColor` attribute of each [[material]] encountered:
 
 ````javascript
@@ -33,6 +35,8 @@ myNode.eachNode(
 ## eachParent
 
 A method on [[node]] which iterates over [[node]]s on the path up to the [[scene]] at the root
+
+### Example
 
 ````javascript
 myNode.eachParent(
