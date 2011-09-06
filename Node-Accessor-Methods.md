@@ -9,8 +9,9 @@ The [[node]] type provides the following accessor methods for attributes and adj
 * `remove` to remove child nodes and removeable attributes, 
 
 Each of these methods will generally take the form
+
 ````
-someNode.<method>(<key>, <value>);
+someNode.<method>(<key>, <value>)
 ````
 
 * `key` and 'value' correspond to keys and values in JSON node representations.
