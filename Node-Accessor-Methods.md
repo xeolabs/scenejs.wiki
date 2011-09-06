@@ -10,7 +10,7 @@ The [[node]] type provides accessor methods through which attributes and adjacen
 
 Each of these methods will generally take a key and value. The key will correspond with the key used in JSON representations.
 
-### add
+## add
 
 Adding a subtree containing a [[rotate]] and [[scale]] to a [[scene]]:
  
@@ -36,7 +36,7 @@ myRotate = myScene.add(
     });
 ````
 
-### get
+## get
 
 Getting the [[rotate]] node's child nodes and attributes:
 
@@ -49,7 +49,7 @@ var myScale = myRotate.get("node", 0);
 //...
 ````
 
-### set
+## set
 
 Setting the [[rotate]] node's `angle` attribute:
 
@@ -67,7 +67,7 @@ myRotate.set({
 });
 ````
 
-### inc 
+## inc 
 
 Incrementing the [[rotate]] node's `angle` attribute by 5 degrees:
 
@@ -75,7 +75,7 @@ Incrementing the [[rotate]] node's `angle` attribute by 5 degrees:
 myRotate.inc("angle", 5);
 ````
 
-### dec 
+## dec 
 
 Decrementing the [[rotate]] node's `angle` attribute by 5 degrees:
 
