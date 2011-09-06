@@ -1,3 +1,5 @@
+Enables state sharing among nodes in a scene graph 
+## Concept
 Traditionally, reuse within a scene graph is done by attaching [[node]]s to multiple parents, which can have a  performance impact when the engine must process multiple parent paths.
 
 SceneJS takes an alternative approach with "node cores", a [concept borrowed from OpenSG](http://www.opensg.org/htdocs/doc-1.8/PageSystemNodesNCores.html) in which we may define a [[node]] as having a named "state core" that may be shared by other nodes of the same type. 
