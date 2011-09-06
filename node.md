@@ -13,6 +13,7 @@ See also:
 
 * [[camera]]
 * [[flags]]
+* [[fog]]
 * [[geometry]]
 * [[imageBuf]]
 * [[layer]]
@@ -27,6 +28,7 @@ See also:
 * [[rotate]]
 * [[scale]]
 * [[scene]]
+* [[shader]]
 * [[tag]]
 * [teapot](Teapot)
 * [[texture]]
