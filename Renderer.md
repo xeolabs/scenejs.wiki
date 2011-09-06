@@ -1,1 +1,1 @@
-The **renderer* node is a subtype of [[node]] that sets configurations on WebGL for its subtree.
+The **renderer* node is a subtype of [[node]] that sets configurations on WebGL for the nodes in its subtree.
