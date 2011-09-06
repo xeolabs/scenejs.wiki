@@ -1,4 +1,4 @@
-The [[node]] type provides the following accessor methods for attributes and adjacent nodes: 
+The [[node]] type provides the following generic accessor methods for attributes and adjacent nodes: 
 
 * **add** to attach child nodes and addable attributes, 
 * **get** to query adjacent nodes and readable attributes,
