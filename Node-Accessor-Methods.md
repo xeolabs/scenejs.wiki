@@ -8,6 +8,8 @@ The [[node]] type provides the following generic accessor methods for attributes
 * **insert** to insert child nodes and insertable attributes, 
 * **remove** to remove child nodes and removeable attributes, 
 
+### Signature
+
 Each of these methods will generally take the form
 
 ````
