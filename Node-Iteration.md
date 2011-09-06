@@ -1,6 +1,6 @@
-### Iterate over subnodes
+### Iteration over a subtree
 
-Iterate over [[node]]s in the subtree of a given [[node]]
+The [[node]] base type defines an `eachNode` method with which we may iterate over the [[node]]s in its subtree.
 
 **Options**
 
@@ -30,7 +30,7 @@ myNode.eachNode(
 
 ### Iterate over parent nodes
 
-Iterate over [[node]]s on path to [[scene]] at root
+The [[node]] base type also defines an `eachParent` method with which we may iterate over [[node]]s on path up to the [[scene]] at the root
 
 ````javascript
 myNode.eachParent(
