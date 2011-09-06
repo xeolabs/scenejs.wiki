@@ -1,3 +1,5 @@
+Methods for iteration over adjacent [[nodes]] to a given target [[node]]
+
 ## eachNode
 
 A method on [[node]] which iterates over the [[node]]s in its subtree.
