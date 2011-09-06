@@ -16,8 +16,8 @@ Each of these methods will generally take the form
 someNode.<method>(<key>, <value>)
 ````
 
-* **key** and **value** correspond to keys and values in JSON node representations.
-* The methods available for each attribute will depend on the attribute itself. For example, **add** is not available for a node's `id` attribute.   
+* Values of **key** and **value** will generally correspond to keys and values within the JSON representation for the target node. Consult examples and documentation for those nodes for more info.
+* The actual methods available for each attribute will depend on the attribute itself. For example, only **get** and **set** are available for a node's `id` attribute.   
 
 ## add
 
