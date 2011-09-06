@@ -1,4 +1,4 @@
-Enables state sharing among nodes in a scene graph 
+Enables state sharing among nodes in a scene graph for memory and execution efficiency
 ## Concept
 Traditionally, reuse within a scene graph is done by attaching [[node]]s to multiple parents, which can have a  performance impact when the engine must process multiple parent paths.
 
