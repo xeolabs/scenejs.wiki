@@ -12,6 +12,7 @@ See also:
 ## Node Subtypes
 
 * [[camera]]
+* [[flags]]
 * [[geometry]]
 * [[imageBuf]]
 * [[layer]]
