@@ -34,7 +34,7 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
 
 * **[Texture Animation](https://github.com/xeolabs/scenejs/wiki/texture)** - Rotate, scale, translate, blending
 
-* **[Texture Layers](https://github.com/xeolabs/scenejs/wiki/imageBuf)** - Multi-layer textures with color, specular, glow transparency and bump mapping layers
+* **[Multitexturing](https://github.com/xeolabs/scenejs/wiki/texture)** - Layer multiple textures to combine colour, specular, glow, transparency and bump maps.
 
 * **[IoC Container](https://github.com/xeolabs/scenejs/wiki/Service-Container)** - Customise key functionality by plugging your own strategies into the Inversion-of-Control container. Great for implementing your own compressed/obfuscated content loading strategies.
 
