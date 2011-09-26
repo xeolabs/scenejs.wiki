@@ -89,6 +89,20 @@ When we want to stop the scene:
 myScene.stop();
 ````
 
+###Rendering one frame
+
+When updates were made to the scene graph since the last frame rendered, we can get SceneJS to do the pending scene compilations and render a new frame:
+````javascript
+// Returns true if updates existed and a new frame was actually rendered:
+var wasRendered = SceneJS.scene("my-scene").renderFrame() 
+````
+
+Pass in a ````force```` flag to force SceneJS to render a new frame regardless of whether updates exist on the scene:
+````javascript
+// Always returns true:
+SceneJS.scene("my-scene").renderFrame({ force: true }) 
+````
+
 ## Finding Nodes
 Let's find that [[lookAt]] we created on our scene definition:
 
