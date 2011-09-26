@@ -93,7 +93,7 @@ myScene.stop();
 
 When updates were made to the scene graph since the last frame rendered, we can get SceneJS to immediately perform any pending scene compilations and render a new frame, as shown below. 
 
-**Note that the ````start``` method is the recommended way to create a rendering loop since it uses the HTML ````requestAnimationFrame```` function.**
+**Note that the ````start```` method is the recommended way to create a rendering loop since it uses the HTML ````requestAnimationFrame```` function.**
 
 ````javascript
 // Returns true if updates existed and a new frame was actually rendered:
