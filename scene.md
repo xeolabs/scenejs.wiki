@@ -91,15 +91,15 @@ myScene.stop();
 
 ###Rendering one frame
 
-When updates were made to the scene graph since the last frame rendered, we can get SceneJS to immediately perform any pending scene compilations and render a new frame, as shown below. 
+The ````start```` method is the efficient and recommended way to set up a rendering loop, however if for some reason you want to render each frame explicitly you can use the ````renderFrame```` method.
 
-**Note that the ````start```` method is the recommended way to create a rendering loop since it uses the HTML ````requestAnimationFrame```` function.**
+The first usage will request that SceneJS process any pending scene updates then render a frame if any updates were processed, returning ````true```` if a frame was rendered:
 
 ````javascript
-// Returns true if updates existed and a new frame was actually rendered:
 var wasRendered = SceneJS.scene("my-scene").renderFrame() 
 ````
-Pass in a ````force```` flag to force SceneJS to render a new frame regardless of whether updates exist on the scene:
+
+The second usage will force a new frame regardless of whether updates were processed or not, and will always return ````true````:
 
 ````javascript
 // Always returns true:
