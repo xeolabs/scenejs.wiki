@@ -12,6 +12,7 @@ Related pages:
 ## Node Subtypes
 
 * [[camera]]
+* [[colortrans]]
 * [[flags]]
 * [[fog]]
 * [[geometry]]
