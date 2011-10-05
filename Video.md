@@ -6,7 +6,7 @@ The `video` node is a [[node]] subtype which defines a video asset from which a 
 
 ### Example
 
-The example below defines a `video` and a [[texture]] that samples from it. 
+The example below defines a `video` and a [[texture]] that samples from it: 
 
 ![Video Texture](http://scenejs.wikispaces.com/file/view/video-texture.jpg)
 
