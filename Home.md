@@ -13,7 +13,7 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
 
 ## Features
 
-### Powerful API
+### API
 
 SceneJS provides a compact declarative API that play's well with humans and application stacks alike
 
