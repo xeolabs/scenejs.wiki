@@ -31,9 +31,11 @@ Related pages:
 * [[scale]]
 * [[scene]]
 * [[shader]]
+* [[shaderParams]]
 * [[tag]]
 * [teapot](Teapot)
 * [[texture]]
 * [[translate]]
+* [video](Video)
 
 
