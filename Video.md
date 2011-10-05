@@ -6,9 +6,11 @@ The `video` node is a [[node]] subtype which defines a video asset from which a 
 
 ### Example
 
-The example below defines a `video` and a [[texture]] that samples from it. The video is "Big Buck Bunny", (c) copyright Blender Foundation, [www.bigbuckbunny.org](www.bigbuckbunny.org). 
+The example below defines a `video` and a [[texture]] that samples from it. 
 
-![Vide Texture](http://scenejs.wikispaces.com/file/view/video-texture.jpg)
+![Video Texture](http://scenejs.wikispaces.com/file/view/video-texture.jpg)
+
+_"Big Buck Bunny", (c) copyright Blender Foundation, [www.bigbuckbunny.org](www.bigbuckbunny.org)_
 
 ````javascript
 //...
