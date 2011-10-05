@@ -28,7 +28,7 @@ SceneJS provides a compact declarative API that play's well with humans and appl
 
 ### Effects
 
-* **Custom Shaders** - For custom effects, define your own GLSL shader nodes within your scene graph, or hook custom functions into SceneJS' automatically generated shaders. All parameterisable via the JSON API.
+* **[Custom Shaders](https://github.com/xeolabs/scenejs/wiki/shader)** - For custom effects, define your own GLSL shader nodes within your scene graph, or hook custom functions into SceneJS' automatically generated shaders. All parameterisable via the JSON API.
 
 * **[Geometry Morphing](https://github.com/xeolabs/scenejs/wiki/morphGeometry)** - SceneJS allows you to define key frames for morphing of positions, normals, colors, and/or UV coordinates of geometry. As many frames may be defined as your video RAM will contain.
 
