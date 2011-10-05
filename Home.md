@@ -15,6 +15,8 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
 
 ### Powerful API
 
+SceneJS provides a compact declarative API that play's well with humans and application stacks alike
+
 * **[Logical JSON API](https://github.com/xeolabs/scenejs/wiki/JSON-API)** - SceneJS provides an almost pure JSON-based API that plays well with the rest of the application stack. JSON content is nice to export, store in a database (like CouchDB), transport across a network, transform, and read by humans.
 
 * **[Multiple Scenes](https://github.com/xeolabs/scenejs/wiki/)** - Multiple scene graphs can be created within the same JavaScript runtime environment, allowing us to update them concurrently and share JSON content between them.
