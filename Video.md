@@ -3,7 +3,9 @@ The `video` node is a [[node]] subtype which defines a video asset from which a 
 * define the video node anywhere in the scene as long as it comes before the [[texture]] - within a [[library]] node is ideal
 * scenes containing `video` nodes will continuously redraw - SceneJS does a lazy redraw whenever any node state updates occur, which happens continuously on video nodes - something to be aware of when creating scenes for mobile devices with limited battery life.
 
-The example below defines a `video` and a [[texture]] that samples from it:
+The example below defines a `video` and a [[texture]] that samples from it. The video is "Big Buck Bunny", (c) copyright Blender Foundation, [www.bigbuckbunny.org](www.bigbuckbunny.org). 
+
+![Vide Texture](http://scenejs.wikispaces.com/file/view/video-texture.jpg)
 
 ````javascript
 //...
