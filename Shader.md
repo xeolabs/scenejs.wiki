@@ -19,11 +19,13 @@ In the fragment shader we have hooks to intercept the fragment position in each 
 
 * `void worldPos(vec4)`
 * `void viewPos(vec4)`
-* `void worldEyeVec(vce4)`
-* `void worldNormal(vec3)`
-* `void viewNormal(vec3)`
 
-We also have hooks for intercepting and modifying the state set by [[material]] nodes:
+Hooks for intercepting vectors used for lighting calculations:
+* `void worldEyeVec(vce4)` - world-space vector from fragment to eye position
+* `void worldNormal(vec3)` - world-space vertex normal
+* `void viewNormal(vec3)`  - view-space vertex normal
+
+Hooks for intercepting and modifying state set by [[material]] nodes:
 
 * `vec3 materialBaseColor(vec3)`
 * `float materialAlpha(float)`
