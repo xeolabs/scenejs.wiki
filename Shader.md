@@ -2,8 +2,8 @@ The **shader** node is a subtype of [[node]] that allows us to define custom GLS
 
 The node has two modes of use:
 
-1. **Function Injection** - where we hook custom GLSL functions into the shaders that SceneJS generates
-2. **Shader Replacement** - where we completely replace the SceneJS shaders
+1. **Function Injection** - hook custom GLSL functions into the shaders that SceneJS generates
+2. **Shader Replacement** - completely replace the SceneJS shaders
 
 SceneJS shader customisation takes a similar approach to the [COLLADA 1.4 Specification](http://bit.ly/qlA5k3) .
 
@@ -17,16 +17,18 @@ In the vertex shader we have hooks to intercept and return the vertex position i
 * `vec4 viewPos(vec4)`  
 
 ### Fragment Shader Hooks
-In the fragment shader we have hooks to intercept the fragment position in each coordinate space - note that we are not allowed to modify the positions in this shader, so they don't return anything. We can however `discard` the fragment within these functions for clipping effects.
+In the fragment shader we have hooks to intercept aspects of the fragment in each coordinate space:
 
 * `void worldPos(vec4)`
 * `void viewPos(vec4)`
+* `vec3 worldNormal(vec3)` 
+* `vec3 viewNormal(vec3)`  
 
-Hooks for intercepting vectors used for lighting calculations:
+_Note that we are not allowed to modify the positions in this shader, so they don't return anything. We can however `discard` the fragment within these functions for clipping effects._
 
-* `void worldEyeVec(vce4)` - world-space vector from fragment to eye position
-* `void worldNormal(vec3)` - world-space vertex normal
-* `void viewNormal(vec3)`  - view-space vertex normal
+Hook for intercepting the world-space vector from fragment to eye position:
+
+* `void worldEyeVec(vce4)` 
 
 Hooks for intercepting and modifying state set by [[material]] nodes:
 
