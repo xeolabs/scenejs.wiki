@@ -48,4 +48,4 @@ And finally a hook for intercepting and possibly modifying the final fragment co
 
 TODO
 
-## Hierarchies of `shader`s
+## Composed Shaders
