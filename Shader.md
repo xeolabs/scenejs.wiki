@@ -1,15 +1,12 @@
 The **shader** node is a subtype of [[node]] that allows us to define custom GLSL-based shaders within our scene graphs. Ordinarily SceneJS takes care of all shader generation for us, but when we need custom effects like wobbling, glow, post-processing etc that's when this node is useful.
 
-The node has two modes of use:
+* The node has two modes of use: **function injection**, in which we hook custom GLSL functions into the shaders that SceneJS generates, and **Shader Replacement**, where we completely replace the SceneJS shaders
 
-1. **Function Injection** - hook custom GLSL functions into the shaders that SceneJS generates
-2. **Shader Replacement** - completely replace the SceneJS shaders
+* We can also compose our shader programs from multiple `shader` nodes arranged in hierarchies, which allows us to reuse portions of custom GLSL across many different custom shader programs.
 
-We can also compose our shader programs from multiple `shader` nodes arranged in hierarchies, which allows us to reuse portions of custom GLSL across many different custom shader programs.
+* The `shader` node allows us to set values at any time for `uniform` variables within our GLSL, which we can also do via additional [[shaderParams]] nodes.
 
-The `shader` node allows us to set values at any time for `uniform` variables within our GLSL, which we can also do via additional [[shaderParams]] nodes.
-
-SceneJS shader customisation takes a similar approach to the [COLLADA 1.4 Specification](http://bit.ly/qlA5k3).
+* SceneJS shader customisation takes a similar approach to the [COLLADA 1.4 Specification](http://bit.ly/qlA5k3).
 
 
 ## Function Injection
