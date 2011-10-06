@@ -6,7 +6,7 @@ The **shader** node is a subtype of [[node]] that allows us to define custom GLS
 
 * The `shader` node allows us to set values at any time for `uniform` variables within our GLSL, which we can also do via additional [[shaderParams]] nodes.
 
-* SceneJS shader customisation takes a similar approach to the [COLLADA 1.4 Specification](http://bit.ly/qlA5k3).
+* The `shader` node takes a similar approach to the [COLLADA 1.4 Specification](http://bit.ly/qlA5k3).
 
 
 ## Function Injection
