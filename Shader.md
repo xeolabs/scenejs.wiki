@@ -5,7 +5,7 @@ The node has two modes of use:
 1. **Function Injection** - where we hook custom GLSL functions into the shaders that SceneJS generates
 2. **Shader Replacement** - where we completely replace the SceneJS shaders
 
-SceneJS shader customisation took some cues from the [COLLADA 1.4 Specification](http://www.collada.org/mediawiki/index.php/GLSL_Example_Effect_(COLLADA_1.4.1).
+SceneJS shader customisation took some cues from the [COLLADA 1.4 Specification](http://bit.ly/qlA5k3).
 
 ## Function Injection
 
