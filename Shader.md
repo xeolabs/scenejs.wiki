@@ -17,14 +17,12 @@ In the vertex shader we have hooks to intercept and return the vertex position i
 * `vec4 viewPos(vec4)`  
 
 ### Fragment Shader Hooks
-In the fragment shader we have hooks to intercept aspects of the fragment in each coordinate space:
+In the fragment shader we have hooks to intercept fragment positions and normals in each coordinate space:
 
-* `void worldPos(vec4)`
-* `void viewPos(vec4)`
+* `void worldPos(vec4)`      - Fragment orld position not modifiable
+* `void viewPos(vec4)`       - Fragment view position not modifiable
 * `vec3 worldNormal(vec3)` 
 * `vec3 viewNormal(vec3)`  
-
-_Note that we are not allowed to modify the positions in this shader, so they don't return anything. We can however `discard` the fragment within these functions for clipping effects._
 
 Hook for intercepting the world-space vector from fragment to eye position:
 
