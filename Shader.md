@@ -7,14 +7,14 @@ The node has two modes of use:
 
 ## Function Injection
 
-### Vertex Shader
+### Vertex Shader Hooks
 In the vertex shader we have three hooks for functions to intercept and return the vertex position - we can use these to return modified positions:
 
 * `vec4 modelPos(vec4)` - intercepts the model-space vertex position
 * `vec4 worldPos(vec4)` - intercepts the world-space vertex position
 * `vec4 viewPos(vec4)`  - intercepts the view-space vertex position
 
-### Fragment Shader
+### Fragment Shader Hooks
 In the fragment shader we have hooks to intercept the fragment position in each coordinate space - note that we are not allowed to modify the positions in this shader, so they don't return anything. We can however `discard` the fragment within these functions for clipping effects.
 
 * `void worldPos(vec4)`
@@ -38,5 +38,4 @@ And finally a hook for intercepting and possibly modifying the final fragment co
 
 ## Shader Replacement 
 
-We may replace either or both of the vertexfragment but may optionally use various `uniform` and/or `var` values that SceneJS writes
-
+TODO
