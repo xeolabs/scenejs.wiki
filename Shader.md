@@ -21,6 +21,7 @@ In the fragment shader we have hooks to intercept the fragment position in each 
 * `void viewPos(vec4)`
 
 Hooks for intercepting vectors used for lighting calculations:
+
 * `void worldEyeVec(vce4)` - world-space vector from fragment to eye position
 * `void worldNormal(vec3)` - world-space vertex normal
 * `void viewNormal(vec3)`  - view-space vertex normal
