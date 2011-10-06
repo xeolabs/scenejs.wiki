@@ -2,8 +2,8 @@ The **shader** node is a subtype of [[node]] that allows us to define custom GLS
 
 The node has two modes of use:
 
-1. **function injection** - where we hook custom GLSL functions into the shaders that SceneJS generates
-2. **shader replacement** - where we completely replace the SceneJS shaders
+1. **Function Injection** - where we hook custom GLSL functions into the shaders that SceneJS generates
+2. **Shader Replacement** - where we completely replace the SceneJS shaders
 
 ## Function Injection
 
