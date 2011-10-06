@@ -19,8 +19,8 @@ In the vertex shader we have hooks to intercept and return the vertex position i
 ### Fragment Shader Hooks
 In the fragment shader we have hooks to intercept fragment positions and normals in each coordinate space:
 
-* `void worldPos(vec4)`      - Fragment orld position not modifiable
-* `void viewPos(vec4)`       - Fragment view position not modifiable
+* `void worldPos(vec4)`      - _Fragment orld position not modifiable_
+* `void viewPos(vec4)`       - _Fragment view position not modifiable_
 * `vec3 worldNormal(vec3)` 
 * `vec3 viewNormal(vec3)`  
 
