@@ -11,6 +11,82 @@ The **shader** node is a subtype of [[node]] that allows us to define custom GLS
 
 ## Function Injection
 
+````javascript
+//...
+
+{
+    type: "shader",
+    id: "myShader",
+
+    shaders: [
+
+        // Vertex shader:
+
+        {
+            stage:  "vertex",
+
+            // GLSL vertex shader fragment containing a custom function:
+
+            code: [
+                "uniform float time;",
+
+                "vec4 myModelPosFunc(vec4 pos){",
+                "   pos.x=pos.x+sin(pos.x*5.0+time+10.0)*0.1;",
+                "   pos.y=pos.y+sin(pos.y*5.0+time+10.0)*0.1;",
+                "   pos.z=pos.z+sin(pos.z*5.0+time+10.0)*0.1;",
+                "   return pos;",
+                "}"],
+
+            // Bind our custom function to a SceneJS vertex shader hook
+
+            hooks: {
+                modelPos: "myModelPosFunc"
+            }
+        },
+
+        // Fragment shader:
+
+        {
+            stage:  "fragment",
+
+           // GLSL fragment shader fragment containing a custom function:
+
+            code:  [
+                "uniform float time;",
+
+                "float myMaterialAlphaFunc(float alpha){",
+                "   return alpha+sin(time2);",
+                "}"
+            ],
+
+            // Bind our custom function to a SceneJS vertex shader hook:
+
+            hooks: {
+                materialAlpha:  "myMaterialAlphaFunc"
+            }
+        }
+    ],
+
+    // Optional values for uniforms within our vertex and fragment GLSL:
+
+    params: {
+        time: 0.0
+    },
+
+
+    nodes: [
+
+        // This teapot will enjoy our customised shaders:
+
+        {
+            type : "teapot"
+        }
+    ]
+}
+
+//...
+````
+
 ### Vertex Shader Hooks
 In the vertex shader we have hooks to intercept and return the vertex position in each coordinate space - we can use these to return modified positions:
 
@@ -39,7 +115,7 @@ Hooks for intercepting and modifying state set by [[material]] nodes:
 * `vec3 materialSpecularColor(vec3)`
 * `float materialShine(float)`
 
-And finally a hook for intercepting and possibly modifying the final fragment colour before it is output by the shader:
+And finally a hook for intercepting and returning the final fragment colour before it is output by the shader:
 
 * `vec4 pixelColor(vec4)`
 
@@ -48,3 +124,6 @@ And finally a hook for intercepting and possibly modifying the final fragment co
 TODO
 
 ## Composed Shaders
+
+Multiple `shader` nodes may be arranged in a hierarchy to compose shader programs from chunks. 
+
