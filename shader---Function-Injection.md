@@ -84,14 +84,14 @@ In the example below we'll use a [[shader]] to hook a couple of functions into S
 * We can define just the vertex or fragment shader if we wish
 * The `params` are optional
 
-### Vertex Shader Hooks
+## Vertex Shader Hooks
 In the vertex shader we have hooks to intercept and return the vertex position in each coordinate space - we can use these to return modified positions:
 
 * `vec4 modelPos(vec4)` 
 * `vec4 worldPos(vec4)` 
 * `vec4 viewPos(vec4)`  
 
-### Fragment Shader Hooks
+## Fragment Shader Hooks
 In the fragment shader we have hooks to intercept fragment positions and normals in each coordinate space:
 
 * `void worldPos(vec4)`      - _Fragment orld position not modifiable_
