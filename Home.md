@@ -8,20 +8,15 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
 
 ## Who's using SceneJS
 
-* **[BioDigital Human](http://biodigitalhuman.com)**
-* A 3D platform for visualisation of anatomy, disease and treatments. The Human provides interactive tools for exploring, dissecting, and sharing custom views, plus detailed medical descriptions. 
+* **[BioDigital Human](http://biodigitalhuman.com)** - a 3D platform for visualisation of anatomy, disease and treatments. The Human provides interactive tools for exploring, dissecting, and sharing custom views, plus detailed medical descriptions. 
 
-* **[BIMShare](http://mybimshare.com)**
-* An online viewing and sharing service for IFC 2x3 TC1 architectural models
+* **[BIMShare](http://mybimshare.com)** - an online viewing and sharing service for IFC 2x3 TC1 architectural models
 
-* **[BIMSurfer](http://bimsurfer.org)**
-* The first open source WebGL based IFC / BIMviewer
+* **[BIMSurfer](http://bimsurfer.org)** - the first open source WebGL based IFC / BIMviewer
 
-* **[ShapeSmith](http://shapesmith.net/)**
-* Shapesmith is a free and open source 3D modelling project. It's aim is to make designing 3D printable models accessible to anyone with a modern browser (that supports WebGL). Right now you can draw shapes using primitives, perform boolean operations, do transformations, and export your models to STL format.
+* **[ShapeSmith](http://shapesmith.net/)** - a free and open source 3D modelling project. It's aim is to make designing 3D printable models accessible to anyone with a modern browser (that supports WebGL). Right now you can draw shapes using primitives, perform boolean operations, do transformations, and export your models to STL format.
 
-* **[Ammo JS Demos](https://github.com/schteppe/ammo.js-demos)**
-* A collection of scenes demonstration SceneJS integration with the Ammo physics engine
+* **[Ammo JS Demos](https://github.com/schteppe/ammo.js-demos)** integration of SceneJS with the Ammo physics engine
 
 ## Features
 
