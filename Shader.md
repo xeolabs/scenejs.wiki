@@ -11,7 +11,7 @@ The **shader** node is a subtype of [[node]] that allows us to define custom GLS
 
 ## Function Injection
 
-In the example below we'll hook a couple of functions into SceneJS' internally-generated vertex and fragment shaders to animate the vertex position and material alpha. We'll also define a `time` uniform to drive the animations, which is then a parameter of our shader for which we'll configure an initial value.
+In the example below we'll hook a couple of functions into SceneJS' internally-generated vertex and fragment shaders to animate the vertex position and material alpha. We'll also define a `time` uniform to drive the animations, which is then a parameter of our shader for which we'll configure an initial value. The complete list of available hooks is listed next.
 
 ````javascript
 //...
@@ -133,3 +133,85 @@ TODO
 
 Multiple `shader` nodes may be arranged in a hierarchy to compose shader programs from chunks. 
 
+````javascript
+
+//----------------------------------------------------------------------
+// Our parent shader from the previous example, comments stripped out
+//----------------------------------------------------------------------
+
+{
+    type: "shader",
+    id: "myShader",
+
+    shaders: [
+        {
+            stage:  "vertex",            
+            code: [
+                "uniform float time;",
+                "vec4 myModelPosFunc(vec4 pos){",
+                "   pos.x=pos.x+sin(pos.x*5.0+time+10.0)*0.1;",
+                "   pos.y=pos.y+sin(pos.y*5.0+time+10.0)*0.1;",
+                "   pos.z=pos.z+sin(pos.z*5.0+time+10.0)*0.1;",
+                "   return pos;",
+                "}"
+            ],            
+            hooks: {
+                modelPos: "myModelPosFunc"
+            }
+        },
+        {
+            stage:  "fragment",
+            code:  [
+                "uniform float time;",
+                "float myMaterialAlphaFunc(float alpha){",
+                "   return alpha+sin(time2);",
+                "}"
+            ],
+            hooks: {
+                materialAlpha:  "myMaterialAlphaFunc"
+            }
+        }
+    ],
+    params: {
+        time: 0.0
+    },
+
+    nodes: [
+
+        //----------------------------------------------------------------------------------------
+        // A child shader node to hook in one more function to update the outgoing fragment colour
+        //----------------------------------------------------------------------------------------
+
+        {
+            type: "shader",
+            shaders: [
+                {
+                    stage:  "fragment",
+                    code:  [
+                        "vec4 myPixelColorFunc(vec4 color){",
+                        "   color.b = color.b + sin(time)*0.3;",
+                        "   return color;",
+                        "}"
+                    ],
+                    hooks: {
+                        pixelColor: "myPixelColorFunc"
+                    }
+                }
+            ],
+
+            nodes: [
+                {
+                    type: "translate",
+                    x: 5.0,
+                    nodes: [
+                        {
+                            type : "teapot"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+//...
+````
