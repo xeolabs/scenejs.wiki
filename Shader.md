@@ -11,7 +11,7 @@ The **shader** node is a subtype of [[node]] that allows us to define custom GLS
 
 ## Function Injection
 
-In the example below we hook a couple of functions into SceneJS' internally-generated vertex and fragment shaders to animate the vertex position and material alpha. We also define a `time` uniform to drive the animations, which is then a parameter of our shader for which we'll configure an initial value.
+In the example below we'll hook a couple of functions into SceneJS' internally-generated vertex and fragment shaders to animate the vertex position and material alpha. We'll also define a `time` uniform to drive the animations, which is then a parameter of our shader for which we'll configure an initial value.
 
 ````javascript
 //...
