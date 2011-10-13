@@ -110,7 +110,7 @@ myRotate.insert(
 
 See [[Node Connectivity]]
 
-## insert
+## remove
 
 Remove the [[scale]] from the [rotate]]:
 
