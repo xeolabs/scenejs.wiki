@@ -11,8 +11,12 @@ Related pages:
 
 ## Node Subtypes
 
+* [[billboard]]
+* [[box]]
 * [[camera]]
+* [[clip]]
 * [[colortrans]]
+* [[disk]]
 * [[flags]]
 * [[fog]]
 * [[geometry]]
@@ -25,6 +29,7 @@ Related pages:
 * [[matrix]]
 * [[morphGeometry]]
 * [[name]]
+* [[quad]]
 * [[quaternion]]
 * [[renderer]]
 * [[rotate]]
@@ -32,10 +37,14 @@ Related pages:
 * [[scene]]
 * [[shader]]
 * [[shaderParams]]
+* [[sphere]]
+* [[stationary]]
 * [[tag]]
 * [teapot](Teapot)
+* [[text]]
 * [[texture]]
 * [[translate]]
 * [video](Video)
+* [[xform]]
 
 
