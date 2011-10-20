@@ -14,8 +14,6 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
 
 * **[BIMSurfer](http://bimsurfer.org)** - the first open source WebGL based IFC / BIMviewer
 
-* **[ShapeSmith](http://shapesmith.net/)** - a free and open source 3D modelling project which aims to make designing 3D printable models accessible to anyone with a modern browser - draw shapes using primitives, perform boolean operations, do transformations, and export your models to STL format
-
 * **[scenejs-pycollada](https://github.com/xeolabs/scenejs-pycollada)** - Python-based COLLADA import library
 
 * **[obj2scenejs](http://www.sist.ac.jp/~iigura/en/obj2SceneJS.html)** - .NET-based Wavefront OBJ importer (for SceneJS V0.8)
