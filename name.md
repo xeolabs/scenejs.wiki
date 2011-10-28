@@ -44,7 +44,7 @@ Then you can do a pick on your scene to find the **name** that contains [[geomet
 var pickRecord = scene.pick(45, 150);  // Canvas coordinates
 
 if (pickRecord) {
-    alert("Picked 'name' node with id '" + pickRecord.nodeId + 
+    alert("Picked 'name' node(s) with name '" + pickRecord.name + 
              "' at canvasX=" + pickRecord.canvasX + ", canvasY=" + pickRecord.canvasY);
 } else {
     alert("Nothing picked");
@@ -53,5 +53,6 @@ if (pickRecord) {
 
 ## Notes
 
+* The pick result contains the **name** attribute of the picked ````name```` node (or nodes). This allows multiple ````name```` nodes to have the same name.
 * Child names override parent names
 * Picking is optimised for things like mouseover; the pickbuffer is retained and remains bound as long as a new frame is not rendered
