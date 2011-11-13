@@ -7,7 +7,7 @@ The `frameBuf` will continuously refresh its subscriber [[texture]]s with each f
 As we'll show in this example, we typically put an `frameBuf` and it's consumer [[texture]](s) in separate [[layer]]s, ordering the layers so that the `frameBuf` is rendered before the [[texture]](s). This ensures that the `frameBuf` has prepared the buffer in time for when the [[texture]](s) require it.
 
 
-![Texture captured from frameBuf and applied to cube](http://scenejs.wikispaces.com/file/view/frameBufTest1.jpg)
+![Texture captured from frameBuf and applied to cube](http://scenejs.wikispaces.com/file/view/imageBufTest1.jpg)
 
 
 In the example below, we'll define the [[cube]] shown above, which has a texture that shows an animated image of a rotating [[teapot]]. We'll start by defining the teapot, wrapped in an frameBuf node which will capture it as a texture:
