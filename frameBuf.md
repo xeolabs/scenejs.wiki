@@ -1,6 +1,6 @@
-An `frameBuf` is a [[node]] subtype that renders its subtree to an image buffer.
+An `frameBuf` is a [[node]] subtype that renders its subtree to an off-screen frame buffer.
 
-To render a portion of your scene to a texture, wrap it in an `frameBuf` node, then subscribe to that `frameBuf` with a [[texture]] node. 
+To render a portion of your scene to a texture, wrap it in an `frameBuf` node, then subscribe to that `frameBuf` with a [[texture]] node. Multiple [[texture]]s can subscribe to the same 'frameBuf'.
 
 The `frameBuf` will continuously refresh its subscriber [[texture]]s with each frame, in effect working as a sort of live video feed of its subgraph.
 
