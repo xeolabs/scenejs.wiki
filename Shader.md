@@ -2,9 +2,7 @@ The **shader** node is a subtype of [[node]] that allows us to define custom GLS
 
 ![Custom shader for fancy transparency](http://scenejs.org/images/xray-teapot.jpg)
 
-* The `shader` node has two modes of use: **Function Injection**, in which we hook custom GLSL functions into the shaders that SceneJS generates, and **Shader Replacement**, where we completely replace the SceneJS shaders
-
-* We can also compose our shader programs from multiple `shader` nodes arranged in hierarchies, which allows us to reuse portions of custom GLSL across many different custom shader programs.
+* The `shader` node allows us to hook custom GLSL functions into the shader programs that SceneJS generates.
 
 * The `shader` node allows us to set values at any time for `uniform` variables within our GLSL, which we can also do via additional [[shaderParams]] nodes.
 
@@ -127,6 +125,3 @@ And finally a hook for intercepting and returning the final fragment colour befo
 
 * `vec4 pixelColor(vec4)`
 
-## Shader Replacement 
-
-TODO
