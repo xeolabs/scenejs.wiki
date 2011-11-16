@@ -63,8 +63,8 @@ Now we can query the ID of the the nodes' cores like this:
 
 ````javascript
 var scene = SceneJS.scene("my-scene"); // Suppose this is our sceneId
-var materialCoreId = scene.findNode("my-material").getCoreId();
-var rotateCoreId = scene.findNode("my-rotate").getCoreId();
+var materialCoreId = scene.findNode("my-material").get("coreId");
+var rotateCoreId = scene.findNode("my-rotate").get("coreId");
 ````
 
 Since we did not specify a core ID for the [[rotate]] node, it will have created its own core instead of attempting to find one on some other rotate node. The core ID will therefore be a randomly generated UUID.
