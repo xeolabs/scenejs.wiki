@@ -35,6 +35,8 @@ SceneJS is a lean rendering kernel which omits functionality such as physics and
 
 * **[Custom Shaders](https://github.com/xeolabs/scenejs/wiki/shader)** - For custom effects, define your own GLSL shader nodes within your scene graph, or hook custom functions into SceneJS' automatically generated shaders. All parameterisable via the JSON API.
 
+* **[Customisable Geometry Loading](https://github.com/xeolabs/scenejs/wiki/GeoLoader-Service)** - Plug your own geometry loading strategies into the SceneJS IoC container. Great for mesh compression and obfuscation.
+
 * **[Geometry Morphing](https://github.com/xeolabs/scenejs/wiki/morphGeometry)** - SceneJS allows you to define key frames for morphing of positions, normals, colors, and/or UV coordinates of geometry. As many frames may be defined as your video RAM will contain.
 
 * **[Multitexturing](https://github.com/xeolabs/scenejs/wiki/texture)** - Layer multiple textures to combine colour, specular, glow, transparency and bump maps.
