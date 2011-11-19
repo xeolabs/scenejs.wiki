@@ -1,4 +1,4 @@
-The GeoLoader interface defines the API for an [[SceneJS.Service|IoC service]] which provides a means for [[geometry]] nodes to load data from sources such as [binary streams](https://developer.mozilla.org/en/using_xmlhttprequest#Handling_binary_data). The <span style="cursor: pointer;">[[morphGeometry]]</span> node relies on a similar interface defined by <span style="cursor: pointer;">[[MorphGeoLoader]]</span>.
+The GeoLoader interface defines the API for an [[SceneJS.Service|IoC service]] which provides a means for [[geometry]] nodes to load data from sources such as [binary streams](https://developer.mozilla.org/en/using_xmlhttprequest#Handling_binary_data). The <span style="cursor: pointer;">[[morphGeometry]]</span> node relies on a similar interface defined by <span style="cursor: pointer;">[[MorphGeoLoader Service]]</span>.
 
 There is only one method in the service's API:
 * **loadGeometry(** //streamId, callback// **)** - asynchronously loads geometry arrays associated with the given stream ID
