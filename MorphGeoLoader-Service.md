@@ -6,8 +6,8 @@ There is only one method in the service's API:
 
 The parameters are:
 
-* streamId - Logical ID of binary stream, or set of streams if there is to be an individual stream for each array. It's up to the service implementation to resolve ID to the stream(s).
-* callback - Callback function to consume the JavaScript typed arrays that will be provided by the service.
+* ````streamId```` - Logical ID of binary stream, or set of streams if there is to be an individual stream for each array. It's up to the service implementation to resolve ID to the stream(s).
+* ````callback```` - Callback function to consume the JavaScript typed arrays that will be provided by the service.
 
 ###Defining a Service
 
