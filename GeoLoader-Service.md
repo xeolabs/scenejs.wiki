@@ -12,6 +12,7 @@ The parameters are:
 ### Defining a Service
 
 Here we'll define a stub loader service that just provides a mock "stream" through which simple a cube geometry is available. We'll reference the stream with a [[geometry]] node within our scene graph, further below.
+
 ````javascript
 function MyGeoLoader() {
 
