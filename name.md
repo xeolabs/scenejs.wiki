@@ -38,19 +38,33 @@ The **name** node is a subtype of [[node]] that makes its subtree pickable. When
 }
 ````
 
-Then you can do a pick on your scene to find the **name** that contains [[geometry]] that intersects your mouse position:
+### Picking
+Then we can do a pick on our scene to find the **name** that contains [[geometry]] that intersects the mouse position:
 
 ````javascript
-var pickRecord = scene.pick(45, 150);  // Canvas coordinates
+var hit = scene.pick(45, 150); // Picking at canvas coordinates
 
-if (pickRecord) {
-    alert("Picked 'name' node(s) with name '" + pickRecord.name + 
-             "' at canvasX=" + pickRecord.canvasX + ", canvasY=" + pickRecord.canvasY);
+if (hit) {
+    alert("Picked 'name' node(s) with name '" + hit.name + 
+             "' at canvas coords " + hit.canvasPos[0] + ", " + hit.canvasPos[1]);
 } else {
     alert("Nothing picked");
 }
 ````
 
+### Ray Picking
+When we pass a ````rayPick```` option we will also obtain the world-space coordinates at which a ray cast from the eye position intersects with whatever [[geometry]] is picked:
+
+````javascript
+var hit = scene.pick(45, 150, { rayPick: true });  // Picking at canvas coordinates
+
+if (hit) {
+    alert("Picked 'name' node(s) with name '" + pickRecord.name + 
+             "' at world coords " + hit.worldPos[0] + ", " + hit.worldPos[1] + ", " + hit.worldPos[2]);
+} else {
+    alert("Nothing picked");
+}
+````
 ## Notes
 
 * The pick result contains the **name** attribute of the picked ````name```` node (or nodes). This allows multiple ````name```` nodes to have the same name.
