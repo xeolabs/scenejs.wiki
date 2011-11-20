@@ -1,4 +1,6 @@
-The ````name```` node is a subtype of [[node]] that makes its subtree pickable. Picking any [[geometry]] nodes in its subtree will obtain the name value of the ````name```` node that wraps it. As shown in the snippet below, multiple ````name```` nodes can have the same name values.
+The ````name```` node is a subtype of [[node]] that makes its subtree pickable. Picking any [[geometry]] nodes in its subtree will obtain the name value of the ````name```` node that wraps it. We also have the option to obtain the world-space ray intersection as well.
+
+As shown in the snippet below, multiple ````name```` nodes can have the same name values:
 
 ````javascript
 {
