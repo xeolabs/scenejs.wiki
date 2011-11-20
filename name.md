@@ -1,4 +1,4 @@
-The **name** node is a subtype of [[node]] that makes its subtree pickable. When we pick any [[geometry]] nodes in its subtree we will in effect pick the **name** node.
+The ````name```` node is a subtype of [[node]] that makes its subtree pickable. Picking any [[geometry]] nodes in its subtree will obtain the name value of the ````name```` node that wraps it. As shown in the snippet below, multiple ````name```` nodes can have the same name values.
 
 ````javascript
 {
@@ -16,7 +16,17 @@ The **name** node is a subtype of [[node]] that makes its subtree pickable. When
         },
         {
             type: "name",
-            id: "my-sphere",
+            id: "my-spheres",
+            
+            nodes: [
+                {
+                    type: "sphere"
+                }
+            ]
+        },
+        {
+            type: "name",
+            id: "my-spheres",
             
             nodes: [
                 {
@@ -39,7 +49,7 @@ The **name** node is a subtype of [[node]] that makes its subtree pickable. When
 ````
 
 ### Picking
-Then we can do a pick on our scene to find the **name** that contains [[geometry]] that intersects the mouse position:
+When we then do a pick on our scene, we'll get the name attribute of the ````name```` node that contains the [[geometry]] that intersects the mouse position. If we pick either of the spheres in our example scene, we'll get the "my-spheres" name in our hit result.
 
 ````javascript
 var hit = scene.pick(45, 150); // Picking at canvas coordinates
