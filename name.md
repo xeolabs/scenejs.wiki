@@ -59,8 +59,9 @@ When we pass a ````rayPick```` option we will also obtain the world-space coordi
 var hit = scene.pick(45, 150, { rayPick: true });  // Picking at canvas coordinates
 
 if (hit) {
-    alert("Picked 'name' node(s) with name '" + pickRecord.name + 
-             "' at world coords " + hit.worldPos[0] + ", " + hit.worldPos[1] + ", " + hit.worldPos[2]);
+    alert("Picked 'name' node(s) with name '" + hit.name + 
+             "' at canvas coords " + hit.canvasPos[0] + ", " + hit.canvasPos[1]
+             "' and world coords " + hit.worldPos[0] + ", " + hit.worldPos[1] + ", " + hit.worldPos[2]);
 } else {
     alert("Nothing picked");
 }
