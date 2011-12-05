@@ -16,25 +16,31 @@ The example below demonstrates the flags attribute in action. All the available 
 ````javascript
 {
     type: "node",
-    id: "my-node",
-
-    flags: {
-        enabled : true,     // Node not culled from traversal
-        fog: true,          // Fog enabled
-        colortrans : true,  // Effect of colortrans enabled
-        clipping : true,    // User-defined clipping enabled
-        picking : true,     // Picking enabled
-        visible : true,     // Node visible
-        transparent: false,
-        specular: true,      // Specular highlights enabled on geometry
-        backfaces: true,     // Do not cull backfaces
-        frontface: "cw"      // Front faces have counter-clockwise vertex winding
-                             //   (only relevant when backfaces is false)
-    },
 
     nodes: [
+        {
+            type: "flags",
+            id: "my-node",
 
-        // ... sub nodes ...
+            flags: {
+                enabled : true,     // Node not culled from traversal
+                fog: true,          // Fog enabled
+                colortrans : true,  // Effect of colortrans enabled
+                clipping : true,    // User-defined clipping enabled
+                picking : true,     // Picking enabled
+                visible : true,     // Node visible
+                transparent: false,
+                specular: true,      // Specular highlights enabled on geometry
+                backfaces: true,     // Do not cull backfaces
+                frontface: "cw"      // Front faces have counter-clockwise vertex winding
+                                     //   (only relevant when backfaces is false)
+            },
+
+            nodes: [
+
+                // ... sub nodes ...
+            ]
+        }
     ]
 }
 ````
@@ -61,7 +67,7 @@ Flags may be nested. In the next example, we'll define an outer [[material]] nod
 
     nodes: [
         {
-            type: "node",
+            type: "flags",
             flags: {
                 picking : false,
                 transparent: true,
@@ -73,24 +79,24 @@ Flags may be nested. In the next example, we'll define an outer [[material]] nod
                  */
 
                 {
-                    type: "teapot",
+                    type: "flags",
                     flags: {
                         picking : true,
                         transparent: false
-                    }
+                    },
+                    nodes: [{type: "teapot"}]
                 },
 
                 /* Second teapot - transparent and pickable
                  */
 
                 {
-                    type: "teapot",
-                    x: 10 0,
-
+                    type: "flags",
                     flags: {
                         picking : true,
                         transparent: false
                     }
+                    nodes: [{type: "teapot",x: 10 0}]
                 }
             ]
         }
