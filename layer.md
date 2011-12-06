@@ -1,6 +1,6 @@
 A [[node]] subtype which assigns its subtree to a prioritised render bin.
 
-Wrap your subgraphs in `layer` nodes to render them in a particular order, as shown in the example below. The `layer` node are usually used for controlling the order in which objects are blended for transparency, such as in this [live example](http://scenejs.org/dist/v2.0.0/extr/examples/transparency-sorting-using-layers/index.html).
+Wrap your subgraphs in `layer` nodes to render them in a particular order, as shown in the example below. The `layer` node is usually used to control the alpha blending order of objects for transparency effects such as in this [live example](http://scenejs.org/dist/v2.0.0/extr/examples/transparency-sorting-using-layers/index.html).
 
 ````javascript
 {
