@@ -4,7 +4,7 @@ The example below demonstrates the flags attribute in action. All the available 
 
 * **enabled** - enables traversal of the subtree. When this is false, the node will not be rendered.
 * **fog** - enables effect of [[fog]] nodes to be applied to the subtree.
-* **colortrans** - enables effect of [[colortrans]] nodes on subtree.
+* **colortrans** - enables effect of [[colortrans]] nodes on subtree. [deprecated, use custom shader node]
 * **clipping** - enables effect of [[clip]] nodes on the subtree.
 * **picking** - enables [[geometry]] nodes in the subtree to be [[SceneJS.withNode - pick|picked]]. When this is false, then picking geometry nodes among the nodes will have no effect.
 * **visible** - enables drawing of [[geometry]] nodes within the subtree. When this is false, the geometry's will not be drawn, however the subnodes will be processed during traversal to allow them to allocate buffers, load textures etc.
@@ -25,7 +25,7 @@ The example below demonstrates the flags attribute in action. All the available 
             flags: {
                 enabled : true,     // Node not culled from traversal
                 fog: true,          // Fog enabled
-                colortrans : true,  // Effect of colortrans enabled
+                colortrans : true,  // Effect of colortrans enabled [deprecated, use custom shader node]
                 clipping : true,    // User-defined clipping enabled
                 picking : true,     // Picking enabled
                 visible : true,     // Node visible
