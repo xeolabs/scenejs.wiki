@@ -8,7 +8,7 @@ As shown in the snippet below, multiple ````name```` nodes can have the same nam
     nodes: [
         {
             type: "name",
-            id: "my-cube",
+            name: "my-cube",
             
             nodes: [
                 {
@@ -18,7 +18,7 @@ As shown in the snippet below, multiple ````name```` nodes can have the same nam
         },
         {
             type: "name",
-            id: "my-spheres",
+            name: "my-spheres",
             
             nodes: [
                 {
@@ -28,7 +28,7 @@ As shown in the snippet below, multiple ````name```` nodes can have the same nam
         },
         {
             type: "name",
-            id: "my-spheres",
+            name: "my-spheres",
             
             nodes: [
                 {
@@ -38,7 +38,7 @@ As shown in the snippet below, multiple ````name```` nodes can have the same nam
         },
         {
             type: "name",
-            id: "my-teapot",
+            name: "my-teapot",
             
             nodes: [
                 {
