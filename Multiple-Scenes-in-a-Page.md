@@ -30,7 +30,7 @@ SceneJS.createScene({
 var scene = mySceneJS.scene("my-scene");
 ````
 
-###Adding a Node to a Scen
+###Adding a Node to a Scene
 
 ````javascript
 scene.add("node", {
