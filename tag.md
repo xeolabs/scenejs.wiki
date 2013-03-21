@@ -4,7 +4,7 @@ The **tag** node is a [[node]] subtype that attaches a name to its subtree for t
 
 Wrap your subgraphs in **tag** nodes when you want to be able to selectively render them:
 
-```json
+```javascript
 {
     type: "node",
     nodes: [
