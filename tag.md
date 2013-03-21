@@ -4,7 +4,7 @@ The **tag** node is a [[node]] subtype that attaches a name to its subtree for t
 
 Wrap your subgraphs in **tag** nodes when you want to be able to selectively render them:
 
-````javascript
+```json
 {
     type: "node",
     nodes: [
@@ -40,7 +40,7 @@ Wrap your subgraphs in **tag** nodes when you want to be able to selectively ren
         }
     ]
 }
-````
+```
 
 Then at any time we can specify a regular expression to select which subset of those three objects are rendered. In this example we'll select just the cube and teapot:
 
