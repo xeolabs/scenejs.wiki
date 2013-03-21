@@ -42,19 +42,19 @@ Wrap your subgraphs in **tag** nodes when you want to be able to selectively ren
 
 Then at any time we can specify a regular expression to select which subset of those three objects are rendered. In this example we'll select just the cube and teapot:
 
-````javascript
+```javascript
 myScene.set("tagMask", "(cubes|teapots)");
-````
+```
 The tagMask can also be an attribute of the root [[scene]] object:
 
-````javascript
+```javascript
 SceneJS.createScene({
     tagMask: "(cubes|teapots)",
     nodes: [ 
          //...
     ]
 });
-````
+```
 
 ## Notes
 
