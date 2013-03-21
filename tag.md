@@ -48,14 +48,12 @@ myScene.set("tagMask", "(cubes|teapots)");
 The tagMask can also be an attribute of the root [[scene]] object:
 
 ````javascript
-{
-    type: "scene",
-    id: "myScene",
+SceneJS.createScene({
     tagMask: "(cubes|teapots)",
     nodes: [ 
          //...
     ]
-}
+});
 ````
 
 ## Notes
