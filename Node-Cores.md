@@ -17,7 +17,7 @@ Node cores replace the **instance** node that exists in earlier versions of Scen
 
 In this example we define a [[geometry]] and a [[material]] within a [[library]], assigning our own core IDs to those nodes. Then further down we define a section of scene that has a [[geometry]] and a [[material]] that reuse the cores defined by those nodes. Recall that a library node simply prevents its sub-nodes from being independently traversed into. We just use one here to help illustrate how cores can be used to implement content reuse within a scene graph.
 
-````javascript
+```javascript
 {
     type: "library",  // Prevents traversal into children
     nodes: [
@@ -57,15 +57,15 @@ In this example we define a [[geometry]] and a [[material]] within a [[library]]
       }
    ]
 }
-````
+```
 
 Now we can query the ID of the the nodes' cores like this:
 
-````javascript
+```javascript
 var scene = SceneJS.scene("my-scene"); // Suppose this is our sceneId
 var materialCoreId = scene.findNode("my-material").get("coreId");
 var rotateCoreId = scene.findNode("my-rotate").get("coreId");
-````
+```
 
 Since we did not specify a core ID for the [[rotate]] node, it will have created its own core instead of attempting to find one on some other rotate node. The core ID will therefore be a randomly generated UUID.
 
@@ -73,9 +73,9 @@ Since we did not specify a core ID for the [[rotate]] node, it will have created
 
 Modifications to a core will instantly (ie. efficiently) apply to all nodes that use the core. For example, if we update the baseColor on the "my-material" node then any other [[material]] using the same core will instantly receive the same baseColor:
 
-````javascript
+```javascript
 scene.findNode("my-material").set("baseColor", { r: 1.0, g: 0.5 });
-````
+```
 
 ## Non-coreable nodes in V2.0
 All node types will be shareable eventually. Until then, the non-shareable nodes types are:
