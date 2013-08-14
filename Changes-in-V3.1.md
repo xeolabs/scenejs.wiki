@@ -9,4 +9,4 @@
 * Changed API for SceneJS.Node "rendered" event handling
 * Reorganised the plugins directory
 
-![](http://xeolabs.github.io/scenejs/examples/textures/heightmap.jpg)
+![](http://scenejs.org/images/heightMapWithFog.jpg)
