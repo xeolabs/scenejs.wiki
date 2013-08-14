@@ -6,6 +6,7 @@
 * Fog effect node - **[demo](http://scenejs.org/examples.html?page=customNodesFog)**
 * Load progress popups, enabled by default, which you can [disable via configs](http://scenejs.org/examples.html?page=statusPopupsConfig)
 * Removed SceneJS.OrbitControls from examples, replaced with custom [cameras/orbit](https://github.com/xeolabs/scenejs/blob/V3.1/api/latest/plugins/node/cameras/orbit.js) node type
+* Explicitly [set plugin path config](https://github.com/xeolabs/scenejs#serving-plugins-yourself) for all examples so they can be run offline
 * Changed API for SceneJS.Node "rendered" event handling
 * Reorganised the plugins directory
 
