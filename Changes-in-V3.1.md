@@ -1,9 +1,10 @@
-# Changes in V3.1
+SceneJS V3.1 adds more capabilities via custom node plugins, such as skyboxes, heightmaps and geometry prims.
 
-* Reorganised plugins directory for custom node types
-* Load progress popups
-* Node type plugins for primitive types - [example](http://scenejs.org/examples.html?page=torusNodePrim)
-* Added heightmap plugins - [example](http://scenejs.org/examples.html?page=customHeightmap)
-* Added skybox plugins - [example](http://scenejs.org/examples.html?page=cloudySeaSkybox)
+* Plugins for primitive node types - [example](http://scenejs.org/examples.html?page=torusNodePrim)
+* Heightmap plugins - [example](http://scenejs.org/examples.html?page=customHeightmap)
+* Skybox plugins - [example](http://scenejs.org/examples.html?page=cloudySeaSkybox)
+* Fog effect node - [example](http://scenejs.org/examples.html?page=fogShader) 
+* Load progress popups, enabled by default, which you can [disable via configs](http://scenejs.org/examples.html?page=statusPopupsConfig)
 * Removed SceneJS.OrbitControls from examples, replaced with custom 'cameras/orbit' node type
 * Changed API for SceneJS.Node "rendered" event handling
+* Reorganised the plugins directory
