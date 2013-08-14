@@ -1,4 +1,4 @@
-SceneJS V3.1 adds more capabilities via custom node plugins, such as skyboxes, heightmaps and geometry prims.
+SceneJS V3.1 adds more capabilities via [custom node plugins](https://github.com/xeolabs/scenejs#custom-node-types), such as skyboxes, heightmaps and geometry prims.
 
 * Plugins for primitive node types - [example](http://scenejs.org/examples.html?page=torusNodePrim)
 * Heightmap plugins - [example](http://scenejs.org/examples.html?page=customHeightmap)
