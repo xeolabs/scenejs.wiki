@@ -9,4 +9,8 @@
 * Changed API for SceneJS.Node "rendered" event handling
 * Reorganised the plugins directory
 
+Shouts to:
+* [aqiruse](https://github.com/aqiruse) for initial work on the heightmap
+* [hipshot](http://www.mapcore.org/user/13891-hipshot/) for the sweet skymap textures
+
 ![](http://scenejs.org/images/heightMapWithFog.jpg)
