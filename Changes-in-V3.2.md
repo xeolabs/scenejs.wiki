@@ -5,3 +5,4 @@
 * Custom node types can signal start and completion/failure of asynch tasks (eg. data loading) - **[demo](http://scenejs.org/examples.html?page=customNodeDefWithTasks)**
 * Custom node types can publish data for subscribers - **[demo](http://scenejs.org/examples.html?page=customNodeDefWithPublications)**
 * Import geometry from Wavefront .OBJ - **[demo](http://scenejs.org/examples.html?page=importObj)**
+* Custom node that captures and publishes images of the canvas - **[demo](http://scenejs.org/examples.html?page=screenshot)**
