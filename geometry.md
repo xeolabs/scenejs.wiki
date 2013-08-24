@@ -242,14 +242,3 @@ Next, we'll define the two child geometry's with their shared [[material]] and i
     ]
 }
 ````
-
-##Customised Geometry Loading 
-
-Definition of geometry that loads through a stream provided by a [[GeoLoader Service]] implementation:
-
-````javascript
-{
-     type: "geometry",
-     stream: "my-stream"
- }
-````
