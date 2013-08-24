@@ -13,7 +13,7 @@ Rigid body physics is set up for a scene subgraph using a ```physics/body``` nod
 ## Creating a Body within a Physics System
 
 A ```physics/body``` node creates a body in a physics system and causes its child nodes to translate and rotate  according to the body's movements and interactions with other bodies. 
-The ```shape``` parameter on this node specifies the shape of the region occupied by the body. We'll describe the different shapes available, starting with the ```box``` shape, with which we'll introduce the general parameters of the node. Then we'll describe the other shape types, describing only the parameters specific to each shape type.
+The ```shape``` parameter on this node specifies the shape of the region occupied by the body. We'll describe the different shapes available, starting with the ```box``` shape, with which we'll introduce the general parameters of the node. Then we'll describe the other shape types, describing only the parameters specific to each of those shape types.
 
 ### box
 ```javascript
