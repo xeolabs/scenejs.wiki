@@ -1,4 +1,3 @@
-
 ## Introduction
 Rigid body physics is set up for a scene subgraph using a ```physics/body``` node, which defines a body in a physics system and transforms its child nodes according to the body's behavior within the system. The physics systems themselves may be configured via optional ```physics/system``` nodes.
  
@@ -54,7 +53,7 @@ someNode.addNode({
 * Using an optional ```systemId``` property on the ```physics/body``` node, multiple physics systems may be created per scene
 * Note that vectors (size, pos, velocity) on the ```physics/body``` and ``prims/box``` are arrays - we're deprecating object formats for those sort of params.
 
-## Body extents must enclose child nodes
+### Body extents must enclose child nodes
 You must ensure that the extents of the ```physics/body``` enclose the space occupied by its child nodes. Ideally, we would do that automatically, expanding and contracting the extents as child nodes are added and removed. 
 
 However, the reasons we don't (re)calculated them automatically are:
