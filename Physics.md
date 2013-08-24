@@ -7,6 +7,7 @@ A ```physics/body``` node creates a body in a physics system and causes its chil
 #### Box
 
 ```javascript
+
 someNode.addNode({
    type: "physics/body",
 
