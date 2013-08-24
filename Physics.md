@@ -16,6 +16,7 @@ A ```physics/body``` node creates a body in a physics system and causes its chil
 The ```shape``` parameter on this node specifies the shape of the region occupied by the body. We'll describe the different shapes available, starting with the ```box``` shape, with which we'll introduce the general parameters of the node. Then we'll describe the other shape types, describing only the parameters specific to each of those shape types.
 
 ### box
+
 ```javascript
 someNode.addNode({
    type: "physics/body",
