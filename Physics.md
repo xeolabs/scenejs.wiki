@@ -12,10 +12,10 @@ Rigid body physics is set up for a scene subgraph using a ```physics/body``` nod
  
 ## Creating a Body within a Physics System
 
-A ```physics/body``` node creates a body in a physics system and causes its child nodes to translate and rotate  according to the body's movements and interactions with other bodies.
+A ```physics/body``` node creates a body in a physics system and causes its child nodes to translate and rotate  according to the body's movements and interactions with other bodies. 
+The ```shape``` parameter on this node specifies the shape of the region occupied by the body. We'll describe the different shapes available, starting with the ```box``` shape, with which we'll introduce the general parameters of the node. Then we'll describe the other shape types, describing only the parameters specific to each shape type.
 
-### Box
-
+### box
 ```javascript
 someNode.addNode({
    type: "physics/body",
@@ -61,6 +61,12 @@ someNode.addNode({
 * Each system has an physics engine (eg. JigLibJS) that runs in its own Web worker 
 * Using an optional ```systemId``` property on the ```physics/body``` node, multiple physics systems may be created per scene
 * Note that vectors (size, pos, velocity) on the ```physics/body``` and ``prims/box``` are arrays - we're deprecating object formats for those sort of params.
+
+### sphere
+TODO
+
+### plane
+TODO
 
 ### Body extents must enclose child nodes
 You must ensure that the extents of the ```physics/body``` enclose the space occupied by its child nodes. Ideally, we would do that automatically, expanding and contracting the extents as child nodes are added and removed. 
