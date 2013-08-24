@@ -2,6 +2,10 @@ Rigid body physics is set up for a scene subgraph using a ```physics/body``` nod
  
 ### Creating a Body within a Physics System
 
+ ```javascript
+ var s = "JavaScript syntax highlighting";
+ alert(s);
+ ```
 A ```physics/body``` node creates a body in a physics system and causes its child nodes to translate and rotate  according to the body's movements and interactions with other bodies.
 
 #### Box
