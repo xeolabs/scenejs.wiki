@@ -1,3 +1,14 @@
+* [Introduction]()
+* [Creating a Body within a Physics System]()
+ * [box]()
+ * [sphere]()
+ * [plane]()
+ * [Body extents must enclose child node]()
+* [Configuring a Physics System]()
+* [Convenience Body Nodes]()
+* [Switching Physics Engines]()
+* [Nice to Have]()
+
 ## Introduction
 Rigid body physics is set up for a scene subgraph using a ```physics/body``` node, which defines a body in a physics system and transforms its child nodes according to the body's behavior within the system. The physics systems themselves may be configured via optional ```physics/system``` nodes.
  
@@ -84,7 +95,7 @@ physicsSystem.setConfigs({
 * ```physics/system``` nodes are optional - if you create ```physics/body``` nodes for a ```systemId``` (or the scene's 
  default system) for which no ```physics/system``` node exists in the scene, then that system will just have its default configuration.
 
-## Convenience Wrapper Nodes
+## Convenience Body Nodes
 
 There will also be a bunch of convenience nodes, each of which will wrap a ```physics/body``` and provide a geometry primitive child, while configuring the body extents of the ```physics/body``` to enclose the primitive.  This allows you to just create, for example, a box with physics behaviours, in one node:
 
@@ -98,7 +109,7 @@ someNode.addNode({
     //...
 });
 ```
-## Selectable Physics Engines
+## Switching Physics Engines
 JigLibJS is the default physics engine, however other supported engines may be selected with a ```physicsEngine``` SceneJS global config. The config will be "jiglibjs" by default, but might also be "cannonjs" or "ammojs" if those are available:
 
 ```javascript
