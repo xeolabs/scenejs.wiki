@@ -1,0 +1,146 @@
+Rigid body physics is set up for a scene subgraph using a ```physics/body``` node, which defines a body in a physics system and transforms its child nodes according to the body's behavior within the system. The physics systems themselves may be configured via optional ```physics/system``` nodes.
+ 
+### Creating a Body within a Physics System
+
+A ```physics/body``` node creates a body in a physics system and causes its child nodes to translate and rotate  according to the body's movements and interactions with other bodies.
+
+#### Box
+
+``` javascript
+someNode.addNode({
+   type: "physics/body",
+
+   // This optional "systemId" param selects which system to create body in, 
+   // allowing multiple systems per scene.  The system is created if not yet 
+   // existing. The body is created in the nameless default system when this 
+   // param is omitted.
+   systemId: "mySystem",
+
+   // Available shapes are "box", "sphere", "plane" etc.
+   shape: "box",
+
+   // Center of body
+   pos: [-10, 2, 100],
+
+   // Dimension parameters will be shape-specific
+   size: [3,1, 2],
+
+   // Mass
+   mass: 0.4,
+
+   // Velocity vector
+   velocity: [0.2,0.3,-0.2],
+   
+   // ..more physics properties..
+
+   nodes: [
+
+      // Child nodes can be anything, but must fit within the dimensions 
+      // of the physics body. In this case, we have a child box primitive, 
+      // implemented by the plugin at 
+      // http://scenejs.org/api/latest/plugins/node/prims/box.js
+      {
+         type: "prims/box",
+         size: [3, 1, 2]
+      }
+   ]
+});
+```
+
+* There is one default physics system per scene
+* Each system has an physics engine (eg. JigLibJS) that runs in its own Web worker 
+* Using an optional ```systemId``` property on the ```physics/body``` node, multiple physics systems may be created per scene
+* Note that vectors (size, pos, velocity) on the ```physics/body``` and ``prims/box``` are arrays - we're deprecating object formats for those sort of params.
+
+### Body extents must enclose child nodes
+You must ensure that the extents of the ```physics/body``` enclose the space occupied by its child nodes. Ideally, we would do that automatically, expanding and contracting the extents as child nodes are added and removed. 
+
+However, the reasons we don't (re)calculated them automatically are:
+* It's complex, where there are too many cases to consider (at least at this stage), and we need to keep the JavaScript simple
+* The child nodes might be moving, and thus the boundary would be specified for the extents of their movement, (which again, could be hard to compute in advance, or synchronise the body extents with)
+* Whatever creates the ```physics/body``` node (eg. a loader, or another custom node type) is likely to be in a position of calculate the extents of child nodes anyway
+
+### Configuring a Physics System
+
+The ```physics/system``` node configures a physics system and may appear anywhere within the scene graph. 
+
+```javascript
+var physicsSystem = someNode.addNode({
+      type: "physics/system",
+      systemId: "mySystem",  // Optional - selects scene's default system when absent
+      gravity: [0, -9.8, 0, 0],
+      solver:"ACCUMULATED" // (default) or "FAST", "NORMAL"
+})
+```
+We can reconfigure the system any time:
+```javascript 
+physicsSystem.setConfigs({
+     gravity: [0, -4.0, 0, 0],
+     solver:"FAST"
+});
+```
+* When the ```systemId``` is given, the ```physics/system``` node will configure that system, creating it first if not existing yet. When ```systemId``` is absent, the node will configure the scene's default physics system.
+* ```physics/system``` nodes are optional - if you create ```physics/body``` nodes for a ```systemId``` (or the scene's 
+ default system) for which no ```physics/system``` node exists in the scene, then that system will just have its default configuration.
+
+### Convenience Wrapper Nodes
+
+There will also be a bunch of convenience nodes, each of which will wrap a ```physics/body``` and provide a geometry primitive child, while configuring the body extents of the ```physics/body``` to enclose the primitive.  This allows you to just create, for example, a box with physics behaviours, in one node:
+
+```javascript
+someNode.addNode({
+    type: "physics/box", 
+    pos: [-100.0, 30.4, 234.1],   
+    velocity: [0.2,0.3,-0.2],
+    size: [3.0, 4.0, 2.0],
+    mass: 5,  
+    //...
+});
+```
+### Selectable Physics Engines
+JigLibJS is the default physics engine, however other supported engines may be selected with a ```physicsEngine``` SceneJS global config. The config will be "jiglibjs" by default, but might also be "cannonjs" or "ammojs" if those are available:
+
+```javascript
+SceneJS,setConfigs({
+    physicsEngine: "jiglibjs"
+});
+```
+
+Each supported physics engine will be a RequireJS module  within the plugin support library directory, and will export this interface:
+
+```javascript
+{     
+
+     /** Configure the engine. This can be done at any time.
+      * @param configs Key-value map of configs
+      */
+     configure: function(params) {
+     },
+
+     /** Creates a body in the engine and returns an ID for it      
+      * @params params Body properties - possibly generic across all engines
+      * @params callback Callback which return an updated position and a rotation 
+      *                            matrix each the body is updated
+      * @return ID of the new body
+      */
+     createBody : function (params, callback) {
+     };
+
+     /** Removes a body from the engine
+      */
+     removeBody : function (bodyId) {
+     },
+
+      /**
+       * Integrates this physics system
+       */
+      this.integrate = function () {
+             worker.postMessage({ cmd:"integrate" });
+      }
+}
+```
+
+### Nice To Have
+
+* Ability to enable or disable physics systems so they don't keep running when their bodies are culled from the view (ie. by frustum culling etc)
+* An engine (pluggable as shown above) that proxies a high-performance server-side physics system (ie. written in C/C++, not JavaScript)
