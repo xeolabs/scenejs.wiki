@@ -1,3 +1,5 @@
+[ This page is work in progress - expect API changes! ]
+
 Rigid body physics is set up for a scene subgraph using a ```physics/body``` node, which defines a body in a physics system and transforms its child nodes according to the body's behavior within the system. The physics systems themselves may be configured via optional ```physics/system``` nodes.
 
 * [Creating a Body within a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-body-within-a-physics-system)
