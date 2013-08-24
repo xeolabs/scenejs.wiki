@@ -1,4 +1,4 @@
-**Note: This page is work in progress while the code settles - expect API changes!**
+**Note: Physics is ALPHA status and page is work in progress - expect API changes!**
 
 Rigid body physics may be set up for a scene subgraph using a ```physics/body``` node, which defines a body in a physics system and transforms its child nodes according to the body's behavior within the system. The physics systems themselves may be configured via optional ```physics/system``` nodes.
 
@@ -41,6 +41,14 @@ someNode.addNode({
 
    // Mass
    mass: 0.4,
+
+   // The coefficient of restitution (COR) of two colliding objects is a 
+   // fractional value representing the ratio of speeds after and before 
+   // an impact, taken along the line of the impact.
+   restitution: 0.9,
+
+   // Friction
+   friction: 0.3,
 
    // Velocity vector
    velocity: [0.2,0.3,-0.2],
