@@ -14,7 +14,7 @@ If neither `depthFirst` nor `breadthFirst` are selected then only the immediate 
 
 The following example iterates depth-first over all sub-nodes of a given scene node, changing the `baseColor` attribute of each [[material]] encountered:
 
-````javascript
+```javascript
 var myNode = myScene.findNode("my-node");
 
 myNode.eachNode(
@@ -28,16 +28,16 @@ myNode.eachNode(
         depthFirst: true   // Descend depth-first into tree
     }
 );
-````
+```
 
 ## eachParent
 
 A method on [[node]] which iterates over [[node]]s on the path up to the [[scene]] at the root
 
-````javascript
+```javascript
 myNode.eachParent(
     function() {
         alert("At parent node: " + this.get("ID"));
     }
 );
-````
+```
