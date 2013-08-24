@@ -98,7 +98,7 @@ physicsSystem.setConfigs({
 ```
 * When the ```systemId``` is given, the ```physics/system``` node will configure that system, creating it first if not existing yet. When ```systemId``` is absent, the node will configure the scene's default physics system.
 * ```physics/system``` nodes are optional - if you create ```physics/body``` nodes for a ```systemId``` (or the scene's 
- default system) for which no ```physics/system``` node exists in the scene, then that system will just have its default configuration.
+ default system) for which no ```physics/system``` node exists in the scene, then that system will just use its default configuration.
 
 ## Convenience Body Nodes
 
