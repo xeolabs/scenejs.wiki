@@ -6,7 +6,7 @@ A ```physics/body``` node creates a body in a physics system and causes its chil
 
 #### Box
 
-````javascript
+``` JavaScript
 someNode.addNode({
    type: "physics/body",
 
@@ -45,7 +45,7 @@ someNode.addNode({
       }
    ]
 });
-````
+```
 
 * There is one default physics system per scene
 * Each system has an physics engine (eg. JigLibJS) that runs in its own Web worker 
