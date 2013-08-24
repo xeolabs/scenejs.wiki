@@ -7,7 +7,7 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
  * [box](https://github.com/xeolabs/scenejs/wiki/Physics#box)
  * [sphere]()
  * [plane]()
- * [Body extents must enclose child node](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents-must-enclose-child-nodes)
+ * [Body extents must enclose child nodes](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents-must-enclose-child-nodes)
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
 * [Convenience Body Nodes](https://github.com/xeolabs/scenejs/wiki/Physics#convenience-wrapper-nodes)
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
