@@ -11,7 +11,7 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
 * [Convenience Body Nodes](https://github.com/xeolabs/scenejs/wiki/Physics#convenience-wrapper-nodes)
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
-* [Nice to Have](https://github.com/xeolabs/scenejs/wiki/Physics#nice-to-have)
+* [TODO](https://github.com/xeolabs/scenejs/wiki/Physics#todo)
  
 ## Creating a Body within a Physics System
 
