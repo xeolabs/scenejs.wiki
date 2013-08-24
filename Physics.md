@@ -145,7 +145,7 @@ Each supported physics engine will be a RequireJS module  within the plugin supp
      /** Configure the engine. This can be done at any time.
       * @param configs Key-value map of configs
       */
-     configure: function(params) {
+     setConfigs: function(params) {
      },
 
      /** Creates a body in the engine and returns an ID for it      
