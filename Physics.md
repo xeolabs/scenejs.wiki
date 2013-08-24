@@ -53,8 +53,11 @@ someNode.addNode({
    // Velocity vector
    velocity: [0.2,0.3,-0.2],
    
-   // ..more physics properties..
+   // Specify whether or not this body is able to move
+   // Unmoving bodies would be things like walls and floors
+   movable: true,
 
+   // Child nodes
    nodes: [
 
       // Child nodes can be anything, but must fit within the dimensions 
