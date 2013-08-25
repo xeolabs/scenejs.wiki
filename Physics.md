@@ -11,11 +11,6 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 * [Convenience Body Nodes](https://github.com/xeolabs/scenejs/wiki/Physics#convenience-wrapper-nodes)
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
- 
-
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
 
 ![](http://scenejs.org/images/physics400Bodies.png)
 
