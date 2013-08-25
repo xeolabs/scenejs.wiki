@@ -274,7 +274,6 @@ Each supported physics engine will be a RequireJS module  within the plugin supp
        * Integrates this physics system
        */
       this.integrate = function () {
-             worker.postMessage({ cmd:"integrate" });
       }
 }
 ```
