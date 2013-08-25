@@ -19,6 +19,10 @@ SceneJS supports rigid-body physics through nodes which may be inserted into sce
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
 
 ## Demos
+|---|---|
+| [![](http://scenejs.org/images/physics100Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheres) | [![](http://scenejs.org/images/physics400Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems) |
+| 100 bodies | 400 bodies in four systems, 100 bodies per system, each system in a separate Web Worker |
+
 [![](http://scenejs.org/images/physics400Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems)
 
 Live demo of 400 bodies in four systems, 100 bodies per system, each system in a separate Web Worker - 
