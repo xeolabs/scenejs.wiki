@@ -2,7 +2,7 @@
 
 SceneJS supports rigid-body physics through nodes which may be inserted into scene graphs to define physical behaviours for their children. Physics simulations may be run across multiple systems within the same scene, each running on a separate worker thread. The internal physics engine is pluggable - it's JigLibJS by default, but may be easily replaced with an alternative (eg. AmmoJS, BulletJS etc).
 
-* [Introduction](https://github.com/xeolabs/scenejs/wiki/Physics#introduction)
+* [Demos](https://github.com/xeolabs/scenejs/wiki/Physics#demos)
 * [Creating a Physics Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-physics-body)
  * [Box-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#box-shaped-body)
  * [Sphere-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-shaped-body)
@@ -18,9 +18,7 @@ SceneJS supports rigid-body physics through nodes which may be inserted into sce
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
 
-## Introduction
-Rigid body physics may be set up for a scene subgraph using a ```physics/body``` node, which defines a body in a physics system and transforms its child nodes according to the body's behavior within the system. The physics systems themselves may be configured via optional ```physics/system``` nodes.
-
+## Demos
 [![](http://scenejs.org/images/physics400Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems)
 
 Live demo of 400 bodies in four systems, 100 bodies per system, each system in a separate Web Worker - 
