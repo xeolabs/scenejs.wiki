@@ -252,20 +252,49 @@ physicsSystem.setConfigs({
 
 ## Physics Primitives
 
-There is a collection of convenience nodes, each of which wraps a ```physics/body``` and provide a child geometry primitive node, configuring the body extents of the ```physics/body``` to enclose the primitive.  These allows you to just create, for example, a box with physics behaviours, in one node:
+There is a collection of convenience nodes, each of which wraps a child ```physics/body```, which in turn wraps a child geometry primitive node, and configures the extents of the ```physics/body``` to enclose the primitive.  These allow you to just create, for example, a box with physics behaviours, in one shot:
 
-### Box
+### Box Primitive
 ```javascript
 someNode.addNode({
     type: "physics/box", 
     pos: [-100.0, 30.4, 234.1],   
     velocity: [0.2,0.3,-0.2],
     size: [3.0, 4.0, 2.0],
-    mass: 5,  
-    //...
+    mass: 5
 });
 ```
-TODO: document the other physics prims
+
+### Sphere Primitive
+```javascript
+someNode.addNode({
+    type: "physics/sphere", 
+    pos: [-100.0, 30.4, 234.1],   
+    velocity: [0.2,0.3,-0.2],
+    radius: 1,
+    latitudeBands: 30,
+    longitudeBands: 30,
+    wire: false,
+    mass: 5
+});
+```
+
+### Plane Primitive
+```javascript
+someNode.addNode({
+    type: "physics/plane", 
+    pos: [-100.0, 30.4, 234.1],   
+    velocity: [0.2,0.3,-0.2],
+    direction: [0,1,0,
+    width: 10,
+    height: 10,
+    widthSegments: 10,
+    heightSegments: 10
+    wire: false,
+    mass: 5
+});
+```
+[TODO: document other physics prims]
 
 ## Switching Physics Engines
 JigLibJS is the default physics engine, however other supported engines may be selected with a ```physicsEngine``` SceneJS global config. The config will be "jiglibjs" by default, but might also be "cannonjs" or "ammojs" if those are available:
