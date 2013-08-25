@@ -10,11 +10,11 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
 * [Convenience Body Nodes](https://github.com/xeolabs/scenejs/wiki/Physics#convenience-wrapper-nodes)
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
-* [TODO](https://github.com/xeolabs/scenejs/wiki/Physics#todo)
+* [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
  
 ![](http://scenejs.org/images/physics400Bodies.png)
 
-400 bodies in four systems, 100 bodies per system. 
+400 bodies in four systems, 100 bodies per system. Run it [here](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems). 
 
 ## Creating a Body within a Physics System
 
@@ -174,7 +174,7 @@ Each supported physics engine will be a RequireJS module  within the plugin supp
 }
 ```
 
-## TODO
+## Roadmap
 
 * Ability to specify physics attributes such as ```restitution``` or ```friction``` once for multiple ```physics/body``` nodes, using scene graph state inheritance in the same way as a parent ```material``` defines surface lighting properties for child ```geometry``` nodes. We'll probably have something like a ```physics/material``` node.
 * Ability to enable or disable physics systems so they don't keep running when their bodies are culled from the view (ie. by frustum culling etc)
