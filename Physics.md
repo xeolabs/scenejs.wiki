@@ -13,8 +13,7 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
 
 [![](http://scenejs.org/images/physics400Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems)
-
-400 bodies in four systems, 100 bodies per system, each system in a separate Web Worker - 
+Live demo of 400 bodies in four systems, 100 bodies per system, each system in a separate Web Worker - 
 [Run it here](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems)  
 
 ## Creating a Body within a Physics System
