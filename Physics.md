@@ -264,7 +264,8 @@ someNode.addNode({
     type: "physics/teapot", 
     pos: [-100.0, 30.4, 234.1],   
     velocity: [0.2,0.3,-0.2],
-    mass: 5
+    mass: 5,
+    //...
 });
 ```
 
@@ -275,7 +276,8 @@ someNode.addNode({
     pos: [-100.0, 30.4, 234.1],   
     velocity: [0.2,0.3,-0.2],
     size: [3.0, 4.0, 2.0],
-    mass: 5
+    mass: 5,
+    //...
 });
 ```
 
@@ -289,7 +291,8 @@ someNode.addNode({
     latitudeBands: 30,
     longitudeBands: 30,
     wire: false,
-    mass: 5
+    mass: 5,
+    //...
 });
 ```
 
@@ -305,7 +308,8 @@ someNode.addNode({
     widthSegments: 10,
     heightSegments: 10
     wire: false,
-    mass: 5
+    mass: 5,
+    //...
 });
 ```
 [TODO: document other physics prims]
