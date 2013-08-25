@@ -3,7 +3,7 @@
 * [Introduction](https://github.com/xeolabs/scenejs/wiki/Physics#introduction)
 * [Creating a Physics Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-phsics-body)
  * [Box-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#box-shaped-body)
- * [Sphere-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#spherical-shaped-body)
+ * [Sphere-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-shaped-body)
  * [Plane-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#plane-shaped-body)
  * [Body extents must enclose child nodes](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents-must-enclose-child-nodes)
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
@@ -84,7 +84,7 @@ someNode.addNode({
 * Using an optional ```systemId``` property on the ```physics/body``` node, multiple physics systems may be created per scene
 * Note that vectors (size, pos, velocity) on the ```physics/body``` and ``prims/box``` are arrays - we're deprecating object formats for those sort of params.
 
-### Spherical Body
+### Sphere-shaped Body
 
 Example:
 ```javascript
@@ -131,7 +131,7 @@ someNode.addNode({
 });
 ```
 
-### Planar Body
+### Plane-shaped Body
 
 Example:
 ```javascript
