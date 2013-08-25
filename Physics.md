@@ -125,6 +125,7 @@ someNode.addNode({
       }
    ]
 });
+```
 
 ### plane
 
@@ -180,6 +181,7 @@ someNode.addNode({
         }
     ]
 });
+```
 
 ### Body extents must enclose child nodes
 You must ensure that the extents of the ```physics/body``` enclose the space occupied by its child nodes. Ideally, we would do that automatically, expanding and contracting the extents as child nodes are added and removed. 
