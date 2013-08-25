@@ -21,7 +21,7 @@ SceneJS supports rigid-body physics through [custom nodes](https://github.com/xe
 ## Demos
 [![](http://scenejs.org/images/physics100Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheres) | [![](http://scenejs.org/images/physics400Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems) | [![](http://scenejs.org/images/physicsBoxes.png)](http://scenejs.org/examples.html?page=physicsBouncingBoxes) 
 ----|----|---
-100 bodies in a single system - [[Run]](http://scenejs.org/examples.html?page=physicsBouncingSpheres)  | 400 bodies across four systems - [[Run]](http://scenejs.org/examples.html?page=physicsBouncingSpheres)  | 30 Falling boxes - [[Run]](http://scenejs.org/examples.html?page=physicsBouncingBoxes)  
+100 bodies in a single system - [Run](http://scenejs.org/examples.html?page=physicsBouncingSpheres)  | 400 bodies across four systems - [Run](http://scenejs.org/examples.html?page=physicsBouncingSpheres)  | 30 Falling boxes - [Run](http://scenejs.org/examples.html?page=physicsBouncingBoxes)  
 
 ## Creating a Physics Body
 
