@@ -1,4 +1,4 @@
-**Note: Physics is ALPHA status and page is work in progress - expect API changes!**
+**Achtung! Physics is ALPHA and this page is work in progress - expect API changes!**
 
 * [Introduction](https://github.com/xeolabs/scenejs/wiki/Physics#introduction)
 * [Creating a Body within a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-body-within-a-physics-system)
