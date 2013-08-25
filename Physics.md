@@ -9,6 +9,9 @@
 * [Physics Materials](https://github.com/xeolabs/scenejs/wiki/Physics#physics-materials)
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
 * [Physics Primitives](https://github.com/xeolabs/scenejs/wiki/Physics#physics-primitives)
+ * [Box Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#box-primitive)
+ * [Sphere Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-primitive)
+ * [Plane Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#plane-primitive)
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
 
