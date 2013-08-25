@@ -261,6 +261,15 @@ Each supported physics engine will be a RequireJS module  within the plugin supp
      createBody : function (params, callback) {
      };
 
+     /** Updates physics properties an existing body in the engine. Note this 
+      * does not change the shape of the phycics body, just things  like mass, 
+      * restitution, velocity, position etc.
+      * @params bodyId Body ID      
+      * @params params Body properties
+      */
+     updateBody : function (bodyid, params) {
+     },
+
      /** Removes a body from the engine
       */
      removeBody : function (bodyId) {
