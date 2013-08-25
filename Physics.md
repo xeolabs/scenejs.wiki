@@ -199,7 +199,7 @@ However, the reasons we don't (re)calculated them automatically are:
 ## Physics Materials
 Although you can specify properties like ```restitution``` and ```friction``` on individual ```physics/body``` nodes, sometimes you'll want to share those properties among a group of ```physics/body``` nodes.
 
-Just as we can have a parent ```material``` node wrapping multiple child ```geometry``` nodes, we can have a ```physics/material``` nodes wrapping multiple child ```physics/body``` nodes, so that the children inherit state from the parent:
+Just as we can have a parent ```material``` node wrapping multiple child ```geometry``` nodes, we can have a ```physics/material``` node wrapping multiple child ```physics/body``` nodes, so that the children inherit properties from the parent:
 
 ```javascript
 someNode.addNode({
@@ -225,7 +225,7 @@ someNode.addNode({
 });
 ```
 
-Note that body-specific properties (```pos```, ```dir```, ```mass``` etc) are not supported on a ```physics/material``` node.
+Note that body-specific properties like ```pos```, ```dir```, ```mass``` etc. are not supported on a ```physics/material``` node, because those only make sense on an actual physical body.
 
 ## Configuring a Physics System
 
