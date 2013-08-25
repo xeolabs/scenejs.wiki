@@ -24,6 +24,7 @@ The ```shape``` parameter on this node specifies the shape of the region occupie
 
 ### box
 
+Example:
 ```javascript
 someNode.addNode({
    type: "physics/body",
@@ -83,6 +84,7 @@ someNode.addNode({
 
 ### sphere
 
+Example:
 ```javascript
 someNode.addNode({
    type: "physics/body",
@@ -129,12 +131,16 @@ someNode.addNode({
 
 ### plane
 
+Example:
 ```javascript
 someNode.addNode({
    type: "physics/body",
    
    // Optional physics system ID - fall back on scene's default system
    systemId: "mySystem",
+
+   // Planar body shape
+   shape: "plane",
 
    // Points upwards
    dir:[0, 1, 0],
