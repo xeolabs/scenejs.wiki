@@ -6,6 +6,7 @@
  * [Sphere-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-shaped-body)
  * [Plane-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#plane-shaped-body)
 * [Body Extents](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents)
+* [Physics Materials](https://github.com/xeolabs/scenejs/wiki/Physics#physics-materials)
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
 * [Convenience Body Nodes](https://github.com/xeolabs/scenejs/wiki/Physics#convenience-wrapper-nodes)
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
@@ -194,6 +195,37 @@ However, the reasons we don't (re)calculated them automatically are:
 * It's complex, where there are too many cases to consider (at least at this stage), and we need to keep the JavaScript simple
 * The child nodes might be moving, and thus the boundary would be specified for the extents of their movement, (which again, could be hard to compute in advance, or synchronise the body extents with)
 * Whatever creates the ```physics/body``` node (eg. a loader, or another custom node type) is likely to be in a position of calculate the extents of child nodes anyway
+
+## Physics Materials
+Although you can specify properties like ```restitution``` and ```friction``` on the ```physics/body``` nodes, sometimes you'll want to share those properties among multiple ```physics/body``` nodes.
+
+This may be done in the same way as is done with parent ```material``` nodes wrapping child ```geometry``` nodes, where a ```physics/material``` nodes can wrap one or more child ```physics/body``` nodes, so that the children inherit state from the parent:
+
+```javascript
+someNode.addNode({
+   type: "physics/material",
+
+   mass:0.0,
+   restitution:0.9,
+   friction:0.3,
+
+   nodes: [
+       {
+           type: "physics/body",
+           shape: "plane",
+           //...
+       },
+       {
+           type: "physics/body",
+           shape: "sphere",
+           //...
+       },
+       //...
+    ]
+});
+```
+
+Note that body-specific properties (```pos```, ```dir```, ```mass``` etc) are not supported on a ```physics/material``` node.
 
 ## Configuring a Physics System
 
