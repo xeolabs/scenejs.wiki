@@ -8,7 +8,7 @@
 * [Body Extents](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents)
 * [Physics Materials](https://github.com/xeolabs/scenejs/wiki/Physics#physics-materials)
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
-* [Convenience Body Nodes](https://github.com/xeolabs/scenejs/wiki/Physics#convenience-wrapper-nodes)
+* [Physics Primitives](https://github.com/xeolabs/scenejs/wiki/Physics#physics-primitives)
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
 
@@ -250,10 +250,11 @@ physicsSystem.setConfigs({
 * ```physics/system``` nodes are optional - if you create ```physics/body``` nodes for a ```systemId``` (or the scene's 
  default system) for which no ```physics/system``` node exists in the scene, then that system will just use its default configuration.
 
-## Convenience Body Nodes
+## Physics Primitives
 
-Eventually, there will also be a bunch of convenience nodes, each of which will wrap a ```physics/body``` and provide a geometry primitive child, while configuring the body extents of the ```physics/body``` to enclose the primitive.  This allows you to just create, for example, a box with physics behaviours, in one node:
+There is a collection of convenience nodes, each of which wraps a ```physics/body``` and provide a child geometry primitive node, configuring the body extents of the ```physics/body``` to enclose the primitive.  These allows you to just create, for example, a box with physics behaviours, in one node:
 
+### Box
 ```javascript
 someNode.addNode({
     type: "physics/box", 
@@ -264,6 +265,8 @@ someNode.addNode({
     //...
 });
 ```
+TODO: document the other physics prims
+
 ## Switching Physics Engines
 JigLibJS is the default physics engine, however other supported engines may be selected with a ```physicsEngine``` SceneJS global config. The config will be "jiglibjs" by default, but might also be "cannonjs" or "ammojs" if those are available:
 
