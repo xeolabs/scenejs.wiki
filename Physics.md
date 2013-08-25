@@ -1,4 +1,6 @@
 **Achtung! Physics is ALPHA and this page is work in progress - expect API changes!**
+## Abstract
+SceneJS supports rigid-body physics through nodes which may be inserted into scene graphs to define physical behaviours for their children. Physics simulations may be run across multiple systems within the same scene, each running on a separate worker thread. The internal physics engine is pluggable - it's JigLibJS by default, but may be easily replaced with an alternative (eg. AmmoJS, BulletJS etc).
 
 * [Introduction](https://github.com/xeolabs/scenejs/wiki/Physics#introduction)
 * [Creating a Physics Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-physics-body)
