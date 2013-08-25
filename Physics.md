@@ -4,8 +4,8 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 
 * [Creating a Body within a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-body-within-a-physics-system)
  * [box](https://github.com/xeolabs/scenejs/wiki/Physics#box)
- * [sphere]()
- * [plane]()
+ * [sphere](https://github.com/xeolabs/scenejs/wiki/Physics#sphere)
+ * [plane](https://github.com/xeolabs/scenejs/wiki/Physics#plane)
  * [Body extents must enclose child nodes](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents-must-enclose-child-nodes)
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
 * [Convenience Body Nodes](https://github.com/xeolabs/scenejs/wiki/Physics#convenience-wrapper-nodes)
@@ -82,10 +82,104 @@ someNode.addNode({
 * Note that vectors (size, pos, velocity) on the ```physics/body``` and ``prims/box``` are arrays - we're deprecating object formats for those sort of params.
 
 ### sphere
-TODO
+
+```javascript
+someNode.addNode({
+   type: "physics/body",
+
+   // Optional physics system ID - fall back on scene's default system
+   systemId: "mySystem",
+
+   // Spherical body shape
+   shape: "sphere",
+
+   // Center of body
+   pos: [-10, 2, 100],
+
+   // Sphere radius
+   radius: 1.0,
+
+   // Mass
+   mass: 0.4,
+
+   // The coefficient of restitution
+   restitution: 0.9,
+
+   // Friction
+   friction: 0.3,
+
+   // Velocity vector
+   velocity: [0.2,0.3,-0.2],
+   
+   // Body is moving
+   movable: true,
+
+   // Child nodes
+   nodes: [
+
+      // Child sphere primitive, implemented by the plugin at 
+      // http://scenejs.org/api/latest/plugins/node/prims/sphere.js
+      {
+         type: "prims/sphere",
+         radius: 1
+      }
+   ]
+});
 
 ### plane
-TODO
+
+```javascript
+someNode.addNode({
+   type: "physics/body",
+   
+   // Optional physics system ID - fall back on scene's default system
+   systemId: "mySystem",
+
+   // Points upwards
+   dir:[0, 1, 0],
+   
+   width:100,
+   depth:100,
+   height:0,
+
+   // Position 
+   pos:[0, 0, 0],
+
+   // Does not move
+   velocity:[0, 0, 0],
+
+   // Mass not relevant for unmoving object
+   mass:0.0,
+
+   // The coefficient of restitution
+   restitution:0.9,
+
+   friction:0.3,
+
+   // Does not move
+   movable:false,
+
+   // Child nodes
+   nodes:[
+
+        // Blue color for ground plane
+        {
+            type:"material",
+            color:{ r:0.8, g:0.8, b:1.0 },
+            nodes:[
+
+                // Grid ground plane geometry, implemented by plugin at
+                // http://scenejs.org/api/latest/plugins/node/prims/grid.js
+                {
+                    type:"prims/grid",
+                    size:{ x:1000, z:1000 },
+                    xSegments:200,
+                    zSegments:200
+                }
+            ]
+        }
+    ]
+});
 
 ### Body extents must enclose child nodes
 You must ensure that the extents of the ```physics/body``` enclose the space occupied by its child nodes. Ideally, we would do that automatically, expanding and contracting the extents as child nodes are added and removed. 
