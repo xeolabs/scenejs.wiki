@@ -1,7 +1,6 @@
 **Note: Physics is ALPHA status and page is work in progress - expect API changes!**
 
-Rigid body physics may be set up for a scene subgraph using a ```physics/body``` node, which defines a body in a physics system and transforms its child nodes according to the body's behavior within the system. The physics systems themselves may be configured via optional ```physics/system``` nodes.
-
+* [Introduction](https://github.com/xeolabs/scenejs/wiki/Physics#introduction)
 * [Creating a Body within a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-body-within-a-physics-system)
  * [box](https://github.com/xeolabs/scenejs/wiki/Physics#box)
  * [sphere](https://github.com/xeolabs/scenejs/wiki/Physics#sphere)
@@ -11,6 +10,9 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 * [Convenience Body Nodes](https://github.com/xeolabs/scenejs/wiki/Physics#convenience-wrapper-nodes)
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
+
+## Introduction
+Rigid body physics may be set up for a scene subgraph using a ```physics/body``` node, which defines a body in a physics system and transforms its child nodes according to the body's behavior within the system. The physics systems themselves may be configured via optional ```physics/system``` nodes.
 
 [![](http://scenejs.org/images/physics400Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems)
 
