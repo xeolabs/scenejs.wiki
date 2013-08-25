@@ -5,7 +5,7 @@
  * [Box-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#box-shaped-body)
  * [Sphere-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-shaped-body)
  * [Plane-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#plane-shaped-body)
- * [Body extents must enclose child nodes](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents-must-enclose-child-nodes)
+* [Body Extents](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents)
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
 * [Convenience Body Nodes](https://github.com/xeolabs/scenejs/wiki/Physics#convenience-wrapper-nodes)
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
@@ -187,7 +187,7 @@ someNode.addNode({
 });
 ```
 
-### Body extents must enclose child nodes
+## Body Extents
 You must ensure that the extents of the ```physics/body``` enclose the space occupied by its child nodes. Ideally, we would do that automatically, expanding and contracting the extents as child nodes are added and removed. 
 
 However, the reasons we don't (re)calculated them automatically are:
