@@ -1,7 +1,7 @@
 **Achtung! Physics is ALPHA and this page is work in progress - expect API changes!**
 
 * [Introduction](https://github.com/xeolabs/scenejs/wiki/Physics#introduction)
-* [Creating a Physics Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-phsics-body)
+* [Creating a Physics Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-physics-body)
  * [Box-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#box-shaped-body)
  * [Sphere-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-shaped-body)
  * [Plane-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#plane-shaped-body)
