@@ -13,7 +13,8 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 * [TODO](https://github.com/xeolabs/scenejs/wiki/Physics#todo)
  
 ![](http://scenejs.org/images/physics400Bodies.png)
-400 bodies in four systems, 100 bodies per system
+
+400 bodies in four systems, 100 bodies per system. 
 
 ## Creating a Body within a Physics System
 
