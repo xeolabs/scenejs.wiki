@@ -315,7 +315,7 @@ someNode.addNode({
 
 ## Switching Physics Engines
 
-**In development*
+**In development**
 
 JigLibJS is the default physics engine, however other supported engines may be selected with a ```physicsEngine``` SceneJS global config. The config will be "jiglibjs" by default, but might also be "cannonjs" or "ammojs" if those are available:
 
