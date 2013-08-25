@@ -14,7 +14,7 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 
 100 Bodies | 400 Bodies
 ----|----
-![](http://scenejs.org/images/physics400Bodies.png) | ![](http://scenejs.org/images/physics400Bodies.png)
+![](http://scenejs.org/images/physics100Bodies.png) | ![](http://scenejs.org/images/physics400Bodies.png)
 400 bodies in four systems, 100 bodies per system. Run it [here](http://scenejs.org/examples.html?page=physicsBouncingSpheres). 
  | 400 bodies in four systems, 100 bodies per system. Run it [here](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems). 
 
