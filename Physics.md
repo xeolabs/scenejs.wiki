@@ -197,9 +197,9 @@ However, the reasons we don't (re)calculated them automatically are:
 * Whatever creates the ```physics/body``` node (eg. a loader, or another custom node type) is likely to be in a position of calculate the extents of child nodes anyway
 
 ## Physics Materials
-Although you can specify properties like ```restitution``` and ```friction``` on the ```physics/body``` nodes, sometimes you'll want to share those properties among multiple ```physics/body``` nodes.
+Although you can specify properties like ```restitution``` and ```friction``` on individual ```physics/body``` nodes, sometimes you'll want to share those properties among a group of ```physics/body``` nodes.
 
-This may be done in the same way as is done with parent ```material``` nodes wrapping child ```geometry``` nodes, where a ```physics/material``` nodes can wrap one or more child ```physics/body``` nodes, so that the children inherit state from the parent:
+Just as we can have a parent ```material``` node wrapping multiple child ```geometry``` nodes, we can have a ```physics/material``` nodes wrapping multiple child ```physics/body``` nodes, so that the children inherit state from the parent:
 
 ```javascript
 someNode.addNode({
