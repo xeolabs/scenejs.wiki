@@ -311,7 +311,7 @@ someNode.addNode({
     //...
 });
 ```
-[TODO: document other physics prims]
+[More to come..]
 
 ## Switching Physics Engines
 
