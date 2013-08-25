@@ -224,7 +224,7 @@ physicsSystem.setConfigs({
 
 ## Convenience Body Nodes
 
-There will also be a bunch of convenience nodes, each of which will wrap a ```physics/body``` and provide a geometry primitive child, while configuring the body extents of the ```physics/body``` to enclose the primitive.  This allows you to just create, for example, a box with physics behaviours, in one node:
+Eventually, there will also be a bunch of convenience nodes, each of which will wrap a ```physics/body``` and provide a geometry primitive child, while configuring the body extents of the ```physics/body``` to enclose the primitive.  This allows you to just create, for example, a box with physics behaviours, in one node:
 
 ```javascript
 someNode.addNode({
