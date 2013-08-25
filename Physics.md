@@ -1,7 +1,7 @@
 **Achtung! Physics is ALPHA and this page is work in progress - expect API changes!**
 
 * [Introduction](https://github.com/xeolabs/scenejs/wiki/Physics#introduction)
-* [Creating a Body within a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-body-within-a-physics-system)
+* [Creating a Physics Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-phsics-body)
  * [box](https://github.com/xeolabs/scenejs/wiki/Physics#box)
  * [sphere](https://github.com/xeolabs/scenejs/wiki/Physics#sphere)
  * [plane](https://github.com/xeolabs/scenejs/wiki/Physics#plane)
@@ -19,7 +19,7 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 Live demo of 400 bodies in four systems, 100 bodies per system, each system in a separate Web Worker - 
 [Run it here](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems)  
 
-## Creating a Body within a Physics System
+## Creating a Physics Body
 
 A ```physics/body``` node creates a body in a physics system and causes its child nodes to translate and rotate  according to the body's movements and interactions with other bodies. 
 The ```shape``` parameter on this node specifies the shape of the region occupied by the body. We'll describe the different shapes available, starting with the ```box``` shape, with which we'll introduce the general parameters of the node. Then we'll describe the other shape types, describing only the parameters specific to each of those shape types.
@@ -143,18 +143,14 @@ someNode.addNode({
 
    // Planar body shape
    shape: "plane",
-
-   // Points upwards
-   dir:[0, 1, 0],
    
-   width:100,
-   depth:100,
-   height:0,
-
    // Position 
    pos:[0, 0, 0],
 
-   // Does not move
+   // Points upwards
+   dir:[0, 1, 0],
+      
+   // Let's make it stationary
    velocity:[0, 0, 0],
 
    // Mass not relevant for unmoving object
@@ -165,7 +161,7 @@ someNode.addNode({
 
    friction:0.3,
 
-   // Does not move
+   // Let's make it stationary
    movable:false,
 
    // Child nodes
