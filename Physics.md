@@ -13,6 +13,9 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
 * [TODO](https://github.com/xeolabs/scenejs/wiki/Physics#todo)
  
+![](http://postimg.org/image/n43lldsl7/)
+400 bodies in four systems, 100 bodies per system
+
 ## Creating a Body within a Physics System
 
 A ```physics/body``` node creates a body in a physics system and causes its child nodes to translate and rotate  according to the body's movements and interactions with other bodies. 
