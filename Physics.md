@@ -9,6 +9,7 @@
 * [Physics Materials](https://github.com/xeolabs/scenejs/wiki/Physics#physics-materials)
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
 * [Physics Primitives](https://github.com/xeolabs/scenejs/wiki/Physics#physics-primitives)
+ * [Teapot Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#teapot-primitive)
  * [Box Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#box-primitive)
  * [Sphere Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-primitive)
  * [Plane Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#plane-primitive)
@@ -256,6 +257,16 @@ physicsSystem.setConfigs({
 ## Physics Primitives
 
 There is a collection of convenience nodes, each of which wraps a child ```physics/body```, which in turn wraps a child geometry primitive node, and configures the extents of the ```physics/body``` to enclose the primitive.  These allow you to just create, for example, a box with physics behaviours, in one shot:
+
+### Teapot Primitive
+```javascript
+someNode.addNode({
+    type: "physics/teapot", 
+    pos: [-100.0, 30.4, 234.1],   
+    velocity: [0.2,0.3,-0.2],
+    mass: 5
+});
+```
 
 ### Box Primitive
 ```javascript
