@@ -12,8 +12,7 @@ Rigid body physics may be set up for a scene subgraph using a ```physics/body```
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
  
-dog | bird | cat
-----|------|----
+
 foo | foo  | foo
 bar | bar  | bar
 baz | baz  | baz
