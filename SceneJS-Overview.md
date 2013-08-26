@@ -1,5 +1,5 @@
-* [What's a Scene Graph?](#whats-a-scene-graph)
-* [Draw List Compilation](#draw-list-compilation)
+* [What's a Scene Graph?](https://github.com/xeolabs/scenejs/wiki/SceneJS-Overview#whats-a-scene-graph)
+* [Draw List Compilation](https://github.com/xeolabs/scenejs/wiki/SceneJS-Overview#draw-list-compilation)
 
 ### What's a Scene Graph?
 
