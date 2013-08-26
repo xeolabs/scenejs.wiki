@@ -49,13 +49,15 @@ var scene = SceneJS.createScene({
 });
 ```
 
-## Draw List Optimisation
+### Draw List Optimisation
 
 When aiming at high performance 3D graphics in the browser, the greatest performance bottleneck is JavaScript execution overhead.
+
 SceneJS efficiently bridges the gap between its user-friendly scene graph representation and WebGL usage through a three step pipeline:
-Scene definition - a JSON definition like that of Listing 1 is parsed to create a scene graph like Figure 2, with resources such as vertex buffer objects (VBOs) and textures stored for its nodes on the GPU. Note the geometry nodes at the leaves.
-Draw list compilation - the scene graph is then compiled into an optimised sequence of WebGL calls, in which the calls are sorted so that the state changes they make on WebGL will be closer to the most efficient sequence for rendering the frame.
-The draw list is executed to render the frame.
+ 1. Scene definition - a JSON definition like that of Listing 1 is parsed to create a scene graph like Figure 2, with resources such as vertex buffer objects (VBOs) and textures stored for its nodes on the GPU. Note the geometry nodes at the leaves.
+ 2. Draw list compilation - the scene graph is then compiled into an optimised sequence of WebGL calls, in which the calls are sorted so that the state changes they make on WebGL will be closer to the most efficient sequence for rendering the frame.
+ 3. The draw list is executed to render the frame.
+
 SceneJS retains the draw list for fast redraw. Then whenever an update is made to the scene graph, SceneJS will recompile only the affected portion of the draw list from the modified nodes or branches. In many cases (such as changing a color or a rotation angle) this is trivial and instantaneous, where the display nodes and scene nodes share values by reference. In the worst case, such as for a scene restructuring, SceneJS must re-traverse the scene graph to regenerate nodes in the draw list, however in most cases this is just a limited branch re-traversal to regenerate a limited portion of the draw list.
 
 ## Shader Generation
