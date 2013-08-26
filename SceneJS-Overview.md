@@ -4,6 +4,48 @@ A scene graph is a data structure that arranges the logical and spatial represen
 A key feature of most scene graphs is state inheritance in which child nodes inherit the states set up by parents (e.g. coordinate spaces, appearance attributes etc).
 For SceneJS, a benefit of this kind structure is modularity, where JSON subtrees can be complete reusable components.
 
+```javascript
+var scene = SceneJS.createScene({
+    nodes: [{
+        type: "material",
+        color: {
+            r: 0.5,
+            g: 0.5,
+            b: 1.0
+        },
+
+        nodes: [{
+            type: "texture",
+            layers: [{
+                src: "../../textures/superman.jpg"
+            }],
+
+            nodes: [{
+                type: "translate",
+                id: "firstBoxPos,
+                x: -3.0,
+                y: 1.0,
+                z: 5.0,
+
+                nodes: [{
+                    type: "prims/box"
+                }]
+            }, {
+                type: "translate",
+                y: 1.0,
+                z: 5.0,
+
+                nodes: [{
+                    type: "prims/box"
+                }]
+            }]
+        }, {
+            type: "prims/teapot"
+        }]
+    }]
+});
+```
+
 ## Optimised Draw List
 
 When aiming at high performance 3D graphics in the browser, the greatest performance bottleneck is JavaScript execution overhead.
