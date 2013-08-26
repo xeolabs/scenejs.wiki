@@ -1,5 +1,5 @@
-* [What's a Scene Graph?]()
-* [Draw List Optimisation]()
+* [What's a Scene Graph?](#whats-a-scene-graph)
+* [Draw List Compilation](#draw-list-compilation)
 
 ### What's a Scene Graph?
 
@@ -56,6 +56,8 @@ var scene = SceneJS.createScene({
 SceneJS parses that description to create the node graph shown below. Note that geometries at the leaves inherit state from parent nodes, and that various nodes hold resources allocated for them on the GPU.
 
 ![](http://scenejs.org/images/sceneGraphObjects3.png)
+
+### Draw List Compilation
 
 When aiming at high performance 3D graphics in the browser, the greatest performance bottleneck is JavaScript execution overhead. Therefore, we use scene-to-draw-list compilation to attempt to keep the amount of JavaScript that's executed within each render loop to the minimum.
 
