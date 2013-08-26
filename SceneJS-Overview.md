@@ -1,4 +1,5 @@
-* [What's a Scene Graph]()
+* [What's a Scene Graph?]()
+* [Draw List Optimisation]()
 
 ### What's a Scene Graph?
 
@@ -48,7 +49,7 @@ var scene = SceneJS.createScene({
 });
 ```
 
-## Optimised Draw List
+## Draw List Optimisation
 
 When aiming at high performance 3D graphics in the browser, the greatest performance bottleneck is JavaScript execution overhead.
 SceneJS efficiently bridges the gap between its user-friendly scene graph representation and WebGL usage through a three step pipeline:
