@@ -57,7 +57,7 @@ SceneJS parses that description to create the node graph shown below. Note that 
 
 ![](http://scenejs.org/images/sceneGraphObjects3.png)
 
-When aiming at high performance 3D graphics in the browser, the greatest performance bottleneck is JavaScript execution overhead. Therefore, we try to keep the amount of JavaScript that's executed within the render loop down to a minimum.
+When aiming at high performance 3D graphics in the browser, the greatest performance bottleneck is JavaScript execution overhead. Therefore, we use scene-to-draw-list compilation to attempt to keep the amount of JavaScript that's executed within each render loop to the minimum.
 
 Traversing the scene graph for each frame is a flexible approach, but tends to be very wasteful due to things like node traversal, rebuilding hierarchies of transform matrices etc. 
 
