@@ -1,7 +1,11 @@
 **ALPHA status!**
 
+[![](http://scenejs.org/images/physics100Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheres) | [![](http://scenejs.org/images/physics400Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems) | [![](http://scenejs.org/images/physicsBoxes.png)](http://scenejs.org/examples.html?page=physicsBouncingBoxes) 
+----|----|---
+100 bodies in a single system - [Run demo](http://scenejs.org/examples.html?page=physicsBouncingSpheres)  | 400 bodies in four systems - [Run demo](http://scenejs.org/examples.html?page=physicsBouncingSpheres)  | 30 Falling boxes - [Run demo](http://scenejs.org/examples.html?page=physicsBouncingBoxes)  
+
+## Contents
 * [Overview](https://github.com/xeolabs/scenejs/wiki/Physics#overview)
-* [Demos](https://github.com/xeolabs/scenejs/wiki/Physics#demos)
 * [Creating a Physics Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-physics-body)
  * [Box-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#box-shaped-body)
  * [Sphere-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-shaped-body)
@@ -21,11 +25,6 @@
 [SceneJS](http://scenejs.org) supports rigid-body physics through [custom node types](https://github.com/xeolabs/scenejs#custom-node-types) which may be inserted into scene graphs to define physical behaviours (ie. coordinate system transformation) for child nodes. Physical simulations may be run across multiple systems, with each system running within an engine on a separate worker thread. This means that when one physics system is overloaded, it will not affect the performance of the rendering thread and other physics systems. The physics engines are pluggable - they are [JigLibJS](https://github.com/supereggbert/JigLibJS) by default, but may be easily replaced with alternatives such as [AmmoJS](https://github.com/kripken/ammo.js), [CannonJS](http://schteppe.github.io/cannon.js/), or even with a proxy to a high-performance server-based engine. 
 
 ![](http://scenejs.org/images/physics.png)
-
-## Demos
-[![](http://scenejs.org/images/physics100Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheres) | [![](http://scenejs.org/images/physics400Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems) | [![](http://scenejs.org/images/physicsBoxes.png)](http://scenejs.org/examples.html?page=physicsBouncingBoxes) 
-----|----|---
-100 bodies in a single system - [Run demo](http://scenejs.org/examples.html?page=physicsBouncingSpheres)  | 400 bodies in four systems - [Run demo](http://scenejs.org/examples.html?page=physicsBouncingSpheres)  | 30 Falling boxes - [Run demo](http://scenejs.org/examples.html?page=physicsBouncingBoxes)  
 
 ## Creating a Physics Body
 
