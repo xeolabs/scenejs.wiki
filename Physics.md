@@ -84,7 +84,7 @@ someNode.addNode({
 ```
 
 * There is one default physics system per scene
-* Each system has an physics engine (eg. JigLibJS) that runs in its own Web worker 
+* Each system has its own physics engine (eg. JigLibJS) that runs in its own Web worker 
 * Using an optional ```systemId``` property on the ```physics/body``` node, multiple physics systems may be created per scene
 * Note that vectors (size, pos, velocity) on the ```physics/body``` and ``prims/box``` are arrays - we're deprecating object formats for those sort of params.
 
