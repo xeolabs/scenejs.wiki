@@ -18,7 +18,7 @@
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
 
 ## Overview
-[SceneJS](http://scenejs.org) supports rigid-body physics through [custom nodes](https://github.com/xeolabs/scenejs#custom-node-types) which may be inserted into scene graphs to define physical behaviours for their children. Physical simulations may be run across multiple systems within the same scene, with each system running on a separate worker thread. The internal physics engine is pluggable - it's JigLibJS by default, but may be easily replaced with an alternative (eg. AmmoJS, BulletJS etc).
+[SceneJS](http://scenejs.org) supports rigid-body physics through [custom nodes](https://github.com/xeolabs/scenejs#custom-node-types) which may be inserted into scene graphs to define physical behaviours for their children. Physical simulations may be run across multiple systems within the same scene, with each system running within an engine on a separate worker thread. This means that even when one physics system is overloaded and running slowly, the performance of the main rendering thread and other physics systems will not be affected. The physics engines are pluggable - they are JigLibJS by default, but may be easily replaced with alternatives such as [AmmoJS](https://github.com/kripken/ammo.js), [CannonJS](http://schteppe.github.io/cannon.js/), or even with a proxy to a high-performance server-based engine.
 
 ![](http://scenejs.org/images/physics.png)
 
