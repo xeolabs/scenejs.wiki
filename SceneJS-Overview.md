@@ -65,7 +65,7 @@ SceneJS does this by compiling the scene graph to an optimised draw list of WebG
 
 This is much faster than rendering straight off a full scene graph traversal for each frame, and if we want to do state sorting, it would need to rebuild and resort a draw list each time.
 
-~[](http://scenejs.org/images/drawListObjects2.png)
+![](http://scenejs.org/images/drawListObjects2.png)
 
 
 ## Shader Generation
