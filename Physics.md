@@ -83,11 +83,11 @@ someNode.addNode({
 });
 ```
 
-* [Node implementation](http://scenejs.org/api/latest/plugins/node/physics/body.js)
 * There is one default physics system per scene
 * Each system has its own physics engine (eg. JigLibJS) that runs in its own Web worker 
 * Using an optional ```systemId``` property on the ```physics/body``` node, multiple physics systems may be created per scene
 * Note that vectors (size, pos, velocity) on the ```physics/body``` and ``prims/box``` are arrays - we're deprecating object formats for those sort of params.
+* ["physics/body" node implementation](http://scenejs.org/api/latest/plugins/node/physics/body.js)
 
 ### Sphere-shaped Body
 
@@ -207,8 +207,6 @@ Although you can specify properties like ```restitution```, ```friction``` and `
 
 Just as we can have a parent ```material``` node wrapping multiple child ```geometry``` nodes, we can have a ```physics/material``` node wrapping multiple child ```physics/body``` nodes, so that the children inherit properties from the parent:
 
-* [Node implementation](http://scenejs.org/api/latest/plugins/node/physics/material.js)
-
 ```javascript
 someNode.addNode({
    type: "physics/material",
@@ -235,6 +233,8 @@ someNode.addNode({
 
 Note that spatial properties like ```pos```, ```dir```, ```velocity``` etc. are not supported on a ```physics/material``` node, because those only make sense on an actual physical body.
 
+* ["physics/material" node implementation](http://scenejs.org/api/latest/plugins/node/physics/material.js)
+
 ## Configuring a Physics System
 
 The ```physics/system``` node configures a physics system and may appear anywhere within the scene graph. 
@@ -254,10 +254,10 @@ physicsSystem.setConfigs({
      solver:"FAST"
 });
 ```
-* [Plugin implementation](http://scenejs.org/api/latest/plugins/node/physics/system.js)
 * When the ```systemId``` is given, the ```physics/system``` node will configure that system, creating it first if not existing yet. When ```systemId``` is absent, the node will configure the scene's default physics system.
 * ```physics/system``` nodes are optional - if you create ```physics/body``` nodes for a ```systemId``` (or the scene's 
  default system) for which no ```physics/system``` node exists in the scene, then that system will just use its default configuration.
+* ["physics/system" node implementation](http://scenejs.org/api/latest/plugins/node/physics/system.js)
 
 ## Physics Primitives
 
@@ -273,7 +273,7 @@ someNode.addNode({
     //...
 });
 ```
-* [Plugin implementation](http://scenejs.org/api/latest/plugins/node/physics/teapot.js)
+* ["physics/teapot" node implementation](http://scenejs.org/api/latest/plugins/node/physics/teapot.js)
 
 ### Box Primitive
 ```javascript
@@ -286,7 +286,7 @@ someNode.addNode({
     //...
 });
 ```
-* [Plugin implementation](http://scenejs.org/api/latest/plugins/node/physics/box.js)
+* ["physics/box" node implementation](http://scenejs.org/api/latest/plugins/node/physics/box.js)
 
 ### Sphere Primitive
 ```javascript
@@ -303,7 +303,7 @@ someNode.addNode({
 });
 ```
 
-* [Plugin implementation](http://scenejs.org/api/latest/plugins/node/physics/sphere.js)
+* ["physics/sphere" node implementation](http://scenejs.org/api/latest/plugins/node/physics/sphere.js)
 
 ### Plane Primitive
 ```javascript
@@ -321,7 +321,7 @@ someNode.addNode({
     //...
 });
 ```
-* [Plugin implementation](http://scenejs.org/api/latest/plugins/node/physics/plane.js)
+* ["physics/plane" node implementation](http://scenejs.org/api/latest/plugins/node/physics/plane.js)
 
 [More to come..]
 
