@@ -1,4 +1,4 @@
-**ALPHA status - still in development!**
+**ALPHA status!**
 
 * [Overview](https://github.com/xeolabs/scenejs/wiki/Physics#overview)
 * [Demos](https://github.com/xeolabs/scenejs/wiki/Physics#demos)
