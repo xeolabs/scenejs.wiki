@@ -257,7 +257,7 @@ physicsSystem.setConfigs({
 
 ## Physics Primitives
 
-There is a collection of convenience nodes, each of which wraps a child ```physics/body```, which in turn wraps a child geometry primitive node, and configures the extents of the ```physics/body``` to enclose the primitive.  These allow you to just create, for example, a box with physics behaviours, in one shot:
+There is a collection of convenience nodes, each of which wraps a child ```physics/body```, which in turn wraps a child geometry primitive node, and configures the extents of the ```physics/body``` to enclose the primitive.  These allow you to just create, for example, a teapot with physics behaviours, in one shot:
 
 ### Teapot Primitive
 ```javascript
