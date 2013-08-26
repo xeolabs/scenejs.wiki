@@ -1,7 +1,6 @@
 **ALPHA status - still in development!**
 
-[SceneJS](http://scenejs.org) supports rigid-body physics through [custom nodes](https://github.com/xeolabs/scenejs#custom-node-types) which may be inserted into scene graphs to define physical behaviours for their children. Physics simulations may be run across multiple systems within the same scene, with each system running on a separate worker thread. The internal physics engine is pluggable - it's JigLibJS by default, but may be easily replaced with an alternative (eg. AmmoJS, BulletJS etc).
-
+* [Introduction](https://github.com/xeolabs/scenejs/wiki/Physics#overview)
 * [Demos](https://github.com/xeolabs/scenejs/wiki/Physics#demos)
 * [Creating a Physics Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-physics-body)
  * [Box-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#box-shaped-body)
@@ -17,6 +16,10 @@
  * [Plane Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#plane-primitive)
 * [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
+
+## Overview
+[SceneJS](http://scenejs.org) supports rigid-body physics through [custom nodes](https://github.com/xeolabs/scenejs#custom-node-types) which may be inserted into scene graphs to define physical behaviours for their children. Physics simulations may be run across multiple systems within the same scene, with each system running on a separate worker thread. The internal physics engine is pluggable - it's JigLibJS by default, but may be easily replaced with an alternative (eg. AmmoJS, BulletJS etc).
+![](http://scenejs.org/images/physics.png)
 
 ## Demos
 [![](http://scenejs.org/images/physics100Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheres) | [![](http://scenejs.org/images/physics400Bodies.png)](http://scenejs.org/examples.html?page=physicsBouncingSpheresMultiSystems) | [![](http://scenejs.org/images/physicsBoxes.png)](http://scenejs.org/examples.html?page=physicsBouncingBoxes) 
