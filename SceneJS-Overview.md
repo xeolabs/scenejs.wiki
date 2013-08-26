@@ -53,6 +53,8 @@ var scene = SceneJS.createScene({
 });
 ```
 
+SceneJS parses that description to create the node graph shown below. Note that geometries at the leaves inherit state from parent nodes, and that various nodes hold resources allocated for them on the GPU.
+
 ![](http://scenejs.org/images/sceneGraphObjects3.png)
 
 ### Draw List Optimisation
