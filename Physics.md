@@ -1,6 +1,6 @@
 **ALPHA status - still in development!**
 
-* [Introduction](https://github.com/xeolabs/scenejs/wiki/Physics#overview)
+* [Overview](https://github.com/xeolabs/scenejs/wiki/Physics#overview)
 * [Demos](https://github.com/xeolabs/scenejs/wiki/Physics#demos)
 * [Creating a Physics Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-physics-body)
  * [Box-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#box-shaped-body)
