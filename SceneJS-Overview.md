@@ -9,6 +9,8 @@ A key feature of most scene graphs is state inheritance in which child nodes inh
 
 For SceneJS, a benefit of scene graphs is modularity, where JSON subtrees can be complete reusable components.
 
+The snippet below gives an example of a 3D scene created with SceneJS. The scene graph is a directed acyclic graph expressed in JSON, in this case defining a scene containing a blue teapot and two boxes sharing the same textured appearance. Geometry nodes are normally at the leaves, where they inherit the state defined by higher nodes, in this case the material and rotation transform.
+
 ```javascript
 var scene = SceneJS.createScene({
     nodes: [{
