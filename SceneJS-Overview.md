@@ -59,13 +59,13 @@ SceneJS parses that description to create the node graph shown below. Note that 
 
 ### Draw List Compilation
 
-When aiming at high performance 3D graphics in the browser, the greatest performance bottleneck is JavaScript execution overhead. Therefore, we use scene-to-draw-list compilation to attempt to keep the amount of JavaScript that's executed within each render loop to the minimum.
+When aiming at high performance 3D graphics in the browser, the greatest performance bottleneck is JavaScript execution overhead. 
 
-Traversing the scene graph for each frame is a flexible approach, but tends to be very wasteful due to things like node traversal, traversing redundant nodes, rebuilding transform matrices, and so on. 
+Rendering each frame straight off the scene graph is a flexible approach, but for large scenes, things like node traversal, rebuilding transform matrices and the accumulation of state for draw calls adds up to a lot of JavaScript to repeatedly execute per frame.
 
-SceneJS compiles the scene graph to an optimised draw list of WebGL calls, as shown below, in which the calls are sorted so that the state changes they make on WebGL will be closer to the most efficient sequence for rendering the frame. In many cases it's able to retain the draw list and simply redraw it for each frame, while copying property updates on scene nodes (eg. material color, rotation angle etc.) straight into the corresponding draw list nodes. When a structural change is made to the scene graph, SceneJS will just recompile only the affected portions of the draw list from the modified scene nodes or branches. 
+SceneJS attempts to keep the code path that is re-executed per frame as short as possible by compiling the scene graph to an optimised draw list of nodes containing WebGL calls, as shown below. SceneJS optimises the draw list by sorting the nodes into a sequence that both avoids redundant repetition of WebGL state changes and attempts to drive those changes in a sequence that is efficient for the GPU to execute. 
 
-This is much faster than rendering straight off a scene graph traversal for each frame. Furthermore, if we want to do state sorting (a staple technique in 3D rendering), we would need to rebuild and resort a new draw list after each traversal.
+In many cases SceneJS is able to retain the draw list and simply redraw it for each frame, while copying property updates on scene nodes (eg. material color, rotation angle etc.) straight into the corresponding draw list nodes. When a structural change is made to the scene graph, SceneJS will recompile only the affected portions of the draw list from the modified scene nodes or branches. 
 
 ![](http://scenejs.org/images/drawListObjects2.png)
 
