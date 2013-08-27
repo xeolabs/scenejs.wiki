@@ -65,7 +65,7 @@ Rendering each frame straight off the scene graph is a flexible approach, but fo
 
 SceneJS attempts to keep the code path that is re-executed per frame as short as possible by compiling the scene graph to an optimised draw list of nodes containing WebGL calls, as shown below. SceneJS optimises the draw list by sorting the nodes into a sequence that is efficient for the GPU to execute, while also avoiding the redundant repetition of WebGL state changes (eg. texture and VBO rebinds). 
 
-As the scene graph is manipulated by application code, SceneJS is often able to retain the draw list and simply redraw it for each frame, in most cases just writing property updates on scene nodes (eg. material color, rotation angle etc.) straight through into the corresponding draw list nodes. When app code makes a structural change to the scene graph, SceneJS will recompile only the affected portions of the draw list from the modified scene branches. in short, SceneJS is carefully designed so that the draw list may be efficiently re-synchronised to the scene graph whenever the scene graph changes.
+Whenever the scene graph is subsequently updated by application code, SceneJS is often able to retain the draw list and simply redraw it for the next frame. In most cases, it can just write the updated scene node properties (materials, angles etc) straight through to the draw list nodes, without disrupting them. When app code makes a structural change to the scene graph, SceneJS will recompile only the affected portions of the draw list from the modified scene branches. In short, SceneJS is carefully designed for efficient re-synchronisation of the draw list for scene graph updates.
 
 ![](http://scenejs.org/images/drawListObjects2.png)
 
