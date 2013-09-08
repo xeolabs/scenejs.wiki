@@ -4,7 +4,7 @@
 
 ## Contents
 * [Overview](https://github.com/xeolabs/scenejs/wiki/Physics#overview)
-* [Creating a Detail Culling Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-detail-culling-body)
+* [Creating a Frustum Culling Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-detail-culling-body)
  * [Box-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#box-shaped-body)
  * [Sphere-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-shaped-body)
 * [Body Extents](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents)
