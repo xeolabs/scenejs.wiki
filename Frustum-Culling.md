@@ -1,6 +1,6 @@
 [![](http://scenejs.org/images/lod1.png)](http://scenejs.org/examples.html?page=detailCulling) | [![](http://scenejs.org/images/lod2.png)](http://scenejs.org/examples.html?page=detailCulling) | [![](http://scenejs.org/images/lod3.png)](http://scenejs.org/examples.html?page=detailCulling) | [![](http://scenejs.org/images/lod4.png)](http://scenejs.org/examples.html?page=detailCulling) 
 ----|----|----|---
-100 bodies in a single system - [Run demo](http://scenejs.org/examples.html?page=physicsBouncingSpheres)  | 400 bodies in four systems - [Run demo](http://scenejs.org/examples.html?page=physicsBouncingSpheres)  | 30 Falling boxes - [Run demo](http://scenejs.org/examples.html?page=physicsBouncingBoxes) | 30 Falling boxes - [Run demo](http://scenejs.org/examples.html?page=physicsBouncingBoxes)   
+Distant bodies culled | Body comes closer | Body detail increases | Body detail level increase more 
 
 ## Contents
 * [Overview](https://github.com/xeolabs/scenejs/wiki/Physics#overview)
