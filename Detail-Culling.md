@@ -4,10 +4,9 @@
 
 ## Contents
 * [Overview](https://github.com/xeolabs/scenejs/wiki/Physics#overview)
-* [Creating a Physics Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-physics-body)
+* [Creating a Detail Culling Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-detail-culling-body)
  * [Box-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#box-shaped-body)
  * [Sphere-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-shaped-body)
- * [Plane-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#plane-shaped-body)
 * [Body Extents](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents)
 * [Physics Materials](https://github.com/xeolabs/scenejs/wiki/Physics#physics-materials)
 * [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
