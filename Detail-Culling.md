@@ -27,11 +27,11 @@ Distant bodies culled | Body comes closer | Body detail increases | Body detail 
 
 The ```frustum/lod``` node encloses its child nodes in a World-space bounding box and enables the appropriate child for the box's current projected 2D canvas size. 
 
-By default, all of its children are disabled when the bounding box falls outside the view frustum, but we can disable that in order to cull the children based on proximity rather than visibility, which is useful for things like disabling distant sound effects.
-
-As shown below, we configure the node with a 2D size threshold for each child node. When the boundary's projected size falls below the first threshold, no child will be enabled. When the projected size is between the first and second thresholds, the first child is enabled, when between the second and third thresholds, the second child is enabled, and so on.
+We configure the node with a 2D size threshold for each child node. When the boundary's projected size falls below the first threshold, no child will be enabled. When the projected size is between the first and second thresholds, the first child is enabled, when between the second and third thresholds, the second child is enabled, and so on.
 
 An unlimited number of child nodes and size thresholds are supported.
+
+By default, all of the children are disabled when the bounding box falls outside the view frustum, but we can optionally disable that in order to cull the children solely on the projected box size, which actually works regardless of which direction the box is in with regard to the viewing direction. This is useful for disabling distant sound effects etc.
 
 Example:
 ```javascript
