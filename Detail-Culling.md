@@ -25,7 +25,7 @@ Distant bodies culled | Body comes closer | Body detail increases | Body detail 
 
 ## Creating a Detail Culling Body
 
-The ```frustum/lod``` node encloses its child nodes in a World-space axis-aligned bounding box and enables the appropriate child for the box's current projected 2D canvas size. 
+The ```frustum/lod``` node encloses its child nodes in a World-space bounding box and enables the appropriate child for the box's current projected 2D canvas size. 
 
 By default, all of its children are disabled when the bounding box falls outside the view frustum, but we can disable that in order to cull the children based on proximity rather than visibility, which is useful for things like disabling distant sound effects.
 
