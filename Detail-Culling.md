@@ -21,7 +21,7 @@ The ```frustum/lod``` node encloses its child nodes in an axis-aligned  World-sp
 
 As shown in the example below, we configure the node with a 2D size threshold for each child node, given in property ```sizes```. When the boundary's projected size falls below the first of these thresholds, then no child will be enabled. When the projected size is between the first and second thresholds, the first child is enabled, then when between the second and third thresholds, the second child is enabled, and so on.
 
-An unlimited number of child nodes and size thresholds are supported.
+You can have an unlimited number of child nodes and size thresholds.
 
 By default, all of the children are disabled when the bounding box falls outside the view frustum, but using the optional ```frustumCull``` property we can disable that behaviour in order to cull the children solely on the projected box size, which actually works regardless of which direction the box is in with regard to the viewing direction. This is useful for disabling distant sound effects etc.
 
