@@ -23,62 +23,153 @@ Distant bodies culled | Body comes closer | Body detail increases | Body detail 
 
 ![](http://scenejs.org/images/physics.png)
 
-## Creating a Physics Body
+## Creating a Detail Culling Body
 
-A ```physics/body``` node creates a body in a physics system and causes its child nodes to translate and rotate  according to the body's movements and interactions with other bodies. 
-The ```shape``` parameter on this node specifies the shape of the body boundary. We'll describe the different shapes that are available, starting with the ```box``` shape, with which we'll introduce the general parameters of the node. Then we'll describe the other shape types, describing only the parameters specific to each of those shape types.
+The detail culling node is implemented by a [custom node type plugin](http://scenejs.org/api/latest/plugins/node/frustum/lod.js), which works by wrapping its child nodes in a World-space axis-aligned bounding box and enabling the appropriate child for the current projected 2D canvas size of the box.
 
-### Box-shaped Body
+By default, all of its children are disabled when the bounding box falls outside the view frustum, but we can disable that in order to cull the children based on proximity rather than visibility, which is useful for things like disabling distant sound effects.
+
+As shown below, we configure the node with a 2D size threshold for each child node. When the boundary's projected size falls below the first threshold, no child will be enabled. When the projected size is between the first and second thresholds, the first child is enabled, when between the second and third thresholds, the second child is enabled, and so on.
+
+An unlimited number of child nodes and size thresholds are supported.
 
 Example:
 ```javascript
 someNode.addNode({
-   type: "physics/body",
+   type: "frustum/lod",
 
-   // This optional "systemId" param selects which system to create body in, 
-   // allowing multiple systems per scene.  The system is created if not yet 
-   // existing. The body is created in the nameless default system when this 
-   // param is omitted.
-   systemId: "mySystem",
+   // World-space axis-aligned bounding box
+   min: [xPos - 8, yPos - 3, zPos - 5],
+   max: [xPos + 8, yPos + 6, zPos + 5],
 
-   // Available shapes are "box", "sphere", "plane" etc.
-   shape: "box",
+   // Size thresholds, one for each child node, in ascending 
+   // order for size, unlimited number
+   sizes: [
+      50, 250, 350 // More as required... 
+   ],
 
-   // Center of body
-   pos: [-10, 2, 100],
+   // Option to show the boundary as a wireframe box for debugging - default false
+   showBoundary: false,
 
-   // Dimension parameters will be shape-specific
-   size: [3,1, 2],
+   // Option to disable all child nodes when the bounding box 
+   // falls outside the view frustum - true by default
+   frustumCull: true,
 
-   // Mass
-   mass: 0.4,
-
-   // The coefficient of restitution (COR) of two colliding objects is a 
-   // fractional value representing the ratio of speeds after and before 
-   // an impact, taken along the line of the impact.
-   restitution: 0.9,
-
-   // Friction
-   friction: 0.3,
-
-   // Velocity vector
-   velocity: [0.2,0.3,-0.2],
-   
-   // Specify whether or not this body is able to move
-   // Unmoving bodies would be things like walls and floors
-   movable: true,
-
-   // Child nodes
+   // A child node for each size, in ascending order of 
+   // detail, unlimited number
    nodes: [
 
-      // Child nodes can be anything, but must fit within the dimensions 
-      // of the physics body. In this case, we have a child box primitive, 
-      // implemented by the plugin at 
-      // http://scenejs.org/api/latest/plugins/node/prims/box.js
+      // Detail level #1 (lowest)
+      // A light blue box
+
       {
-         type: "prims/box",
-         size: [3, 1, 2]
+         type: "material",
+         color: {
+            r: 0.6,
+            g: 0.6,
+            b: 1.0
+         },
+
+         nodes: [
+
+            {
+               type: "translate",
+               x: xPos,
+               y: yPos,
+               z: zPos,
+
+               nodes: [{
+                  type: "scale",
+                  x: 4,
+                  y: 3,
+                  z: 4,
+                  nodes: [
+
+                     // Box primitive, implemented by plugin at
+                     // http://scenejs.org/api/latest/plugins/node/prims/box.js
+                     {
+                        type: "prims/box"
+                     }
+                  ]
+               }]
+            }
+         ]
+      },
+
+      // Detail level #2 (middle)
+      // A medium-blue sphere
+
+      {
+         type: "material",
+         color: {
+            r: 0.5,
+            g: 0.5,
+            b: 1.0
+         },
+
+         nodes: [{
+            type: "translate",
+            x: xPos,
+            y: yPos,
+            z: zPos,
+
+            nodes: [{
+               type: "scale",
+               x: 1.0,
+               y: 0.7,
+               z: 1.0,
+
+               nodes: [
+
+                  // Sphere primitive, implemented by plugin at
+                  // http://scenejs.org/api/latest/plugins/node/prims/sphere.js
+                  {
+                     type: "prims/sphere",
+                     radius: 5,
+                     latitudeBands: 16, // A fairly low-rez sphere
+                     longitudeBands: 16
+                  }
+               ]
+            }]
+         }]
+      },
+
+      // Detail level #3 (highest)
+      // A dark blue teapot
+
+      {
+         type: "material",
+         color: {
+            r: 0.3,
+            g: 0.3,
+            b: 1.0
+         },
+
+         nodes: [{
+            type: "translate",
+            x: xPos,
+            y: yPos - 2.5,
+            z: zPos,
+
+            nodes: [{
+               type: "scale",
+               x: 2.5,
+               y: 2.5,
+               z: 2.5,
+
+               nodes: [
+
+                  // Teapot primitive, implemented by plugin at
+                  // http://scenejs.org/api/latest/plugins/node/prims/teapot.js
+                  {
+                     type: "prims/teapot"
+                  }
+               ]
+            }]
+         }]
       }
+
+      // Mode children as required..
    ]
 });
 ```
