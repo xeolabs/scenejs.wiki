@@ -3,10 +3,10 @@
 Distant bodies culled | Body comes closer | Body detail increases | Body detail level increase more 
 
 ## Contents
-* [Overview](https://github.com/xeolabs/scenejs/wiki/Physics#overview)
-* [Creating a Frustum Culling Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-detail-culling-body)
-* [Implementation](#implementation)
-* [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
+* [Overview](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#overview)
+* [Creating a Detail Culling Body](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#creating-a-detail-culling-body)
+* [Implementation](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#wiki-implementation)
+* [Roadmap](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#roadmap)
 
 ## Overview
 [SceneJS](http://scenejs.org) supports rigid-body physics through a collection of special node types which may be inserted into scene graphs to define physical behaviours (ie. coordinate system transformations) for child nodes. Physical simulations may be run across multiple systems, with each system running within an engine on a separate worker thread. This means that when one physics system is overloaded, it will not starve the rendering thread and other physics systems. The physics engines are pluggable - they are [JigLibJS](https://github.com/supereggbert/JigLibJS) by default, but may be easily replaced with alternatives such as [AmmoJS](https://github.com/kripken/ammo.js), [CannonJS](http://schteppe.github.io/cannon.js/), or even with a proxy to a high-performance server-based engine. 
@@ -175,4 +175,3 @@ someNode.addNode({
 * [Culling system pool](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystemPool.js)
 
 ## Roadmap
-
