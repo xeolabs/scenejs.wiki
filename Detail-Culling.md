@@ -11,8 +11,6 @@ Distant bodies culled | Body comes closer | Body detail increases | Body detail 
 ## Overview
 [SceneJS](http://scenejs.org) supports rigid-body physics through a collection of special node types which may be inserted into scene graphs to define physical behaviours (ie. coordinate system transformations) for child nodes. Physical simulations may be run across multiple systems, with each system running within an engine on a separate worker thread. This means that when one physics system is overloaded, it will not starve the rendering thread and other physics systems. The physics engines are pluggable - they are [JigLibJS](https://github.com/supereggbert/JigLibJS) by default, but may be easily replaced with alternatives such as [AmmoJS](https://github.com/kripken/ammo.js), [CannonJS](http://schteppe.github.io/cannon.js/), or even with a proxy to a high-performance server-based engine. 
 
-![](http://scenejs.org/images/frustumCulling.png)
-
 ## Creating a Detail Culling Body
 
 The ```frustum/lod``` node encloses its child nodes in a World-space bounding box and enables the appropriate child for the box's current projected 2D canvas size. 
@@ -166,12 +164,9 @@ someNode.addNode({
 
 ## Implementation 
 
+![](http://scenejs.org/images/frustumCullingArchitecture.png)
+
 * The ```frustum/cull``` node is implementated by this [custom node plugin](http://scenejs.org/api/latest/plugins/node/frustum/lod.js). That actually extends (wraps) a basic [ [```frustum/body```](http://scenejs.org/api/latest/plugins/node/frustum/lod.js) node type, which provides a low-level ability to subscribe to frustum intersection and 2D size updates on the bounding box.
 * For performance, culling is distributed across multiple [culling engines](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullEngine.js), each running within its own [worker thread](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullWorker.js). Each or those workers is proxied by a [system](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystem.js) which the ```frustum/cull``` nodes integrate with, and those systems are managed in a load-balanced [pool](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystemPool.js).
-
-* [Culling engine implementation](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullEngine.js)
-* Each [culling worker](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullWorker.js) wraps 
-* [Culling system](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystem.js)
-* [Culling system pool](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystemPool.js)
 
 ## Roadmap
