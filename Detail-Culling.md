@@ -164,7 +164,7 @@ someNode.addNode({
 
 ## Implementation 
 
-![](http://scenejs.org/images/frustumCullingArchitecture.png)
+![](http://scenejs.org/images/frustumCulling.png)
 
 * The ```frustum/cull``` node is implementated by this [custom node plugin](http://scenejs.org/api/latest/plugins/node/frustum/lod.js). That actually extends (wraps) a basic [ [```frustum/body```](http://scenejs.org/api/latest/plugins/node/frustum/lod.js) node type, which provides a low-level ability to subscribe to frustum intersection and 2D size updates on the bounding box.
 * For performance, culling is distributed across multiple [culling engines](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullEngine.js), each running within its own [worker thread](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullWorker.js). Each or those workers is proxied by a [system](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystem.js) which the ```frustum/cull``` nodes integrate with, and those systems are managed in a load-balanced [pool](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystemPool.js).
