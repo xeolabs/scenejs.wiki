@@ -5,17 +5,7 @@ Distant bodies culled | Body comes closer | Body detail increases | Body detail 
 ## Contents
 * [Overview](https://github.com/xeolabs/scenejs/wiki/Physics#overview)
 * [Creating a Frustum Culling Body](https://github.com/xeolabs/scenejs/wiki/Physics#creating-a-detail-culling-body)
- * [Box-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#box-shaped-body)
- * [Sphere-shaped Body](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-shaped-body)
-* [Body Extents](https://github.com/xeolabs/scenejs/wiki/Physics#body-extents)
-* [Physics Materials](https://github.com/xeolabs/scenejs/wiki/Physics#physics-materials)
-* [Configuring a Physics System](https://github.com/xeolabs/scenejs/wiki/Physics#configuring-a-physics-system)
-* [Physics Primitives](https://github.com/xeolabs/scenejs/wiki/Physics#physics-primitives)
- * [Teapot Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#teapot-primitive)
- * [Box Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#box-primitive)
- * [Sphere Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#sphere-primitive)
- * [Plane Primitive](https://github.com/xeolabs/scenejs/wiki/Physics#plane-primitive)
-* [Switching Physics Engines](https://github.com/xeolabs/scenejs/wiki/Physics#switching-physics-engines)
+* [Implementation](#implementation)
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Physics#roadmap)
 
 ## Overview
