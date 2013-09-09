@@ -172,6 +172,9 @@ someNode.addNode({
 
 * The ```frustum/lod``` node is implementated by this [custom node plugin](http://scenejs.org/api/latest/plugins/node/frustum/lod.js). 
 * For performance, culling is distributed across multiple [culling engines](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullEngine.js), each running within its own [worker thread](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullWorker.js). Each of those workers is proxied by a [system](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystem.js) in which the ```frustum/lod``` nodes create frustum collision bodies, and those systems are managed in a load-balanced [pool](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystemPool.js).
-* The ```frustum/lod``` node actually wraps a more basic [```frustum/body```](http://scenejs.org/api/latest/plugins/node/frustum/body.js) node type, which creates the collision body and subscribes to it's frustum intersection status and projected 2D boundary size. The ```frustum/lod``` node does the job of translating those updates into child node enables/disables. This strategy allows us to reuse the ```frustum/body``` to create new types of culling node.
+* The ```frustum/lod``` node actually wraps a more basic [```frustum/body```](http://scenejs.org/api/latest/plugins/node/frustum/body.js) node type, which creates the collision body and subscribes to it's frustum intersection status and projected 2D boundary size. The ```frustum/lod``` node does the job of translating those updates into child node enables/disables. This strategy allows us to reuse the ```frustum/body``` to as the internal workings of new types of culling node in future.
 
 ## Roadmap
+
+* Allow ```frustum/cull``` boundaries to be defined in Model-space, where they are transformed by parent transform nodes
+* Other types of boundary shape, such as spherical
