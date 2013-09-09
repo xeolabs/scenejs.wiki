@@ -17,7 +17,7 @@ Internally, culling is distributed across multiple culling engines, each running
 
 ## Creating a Detail Culling Body
 
-The ```frustum/lod``` node encloses its child nodes in a World-space bounding box and enables the appropriate child for the box's current projected 2D canvas size. 
+The ```frustum/lod``` node encloses its child nodes in an axis-aligned  World-space bounding box and enables the appropriate child for the box's current projected 2D canvas size. 
 
 As shown in the example below, we configure the node with a 2D size threshold for each child node, given in property ```sizes```. When the boundary's projected size falls below the first of these thresholds, then no child will be enabled. When the projected size is between the first and second thresholds, the first child is enabled, when between the second and third thresholds, the second child is enabled, and so on.
 
