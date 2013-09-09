@@ -25,7 +25,7 @@ Distant bodies culled | Body comes closer | Body detail increases | Body detail 
 
 ## Creating a Detail Culling Body
 
-The detail culling node is implemented by a [custom node type plugin](http://scenejs.org/api/latest/plugins/node/frustum/lod.js), which works by wrapping its child nodes in a World-space axis-aligned bounding box and enabling the appropriate child for the current projected 2D canvas size of the box.
+The ```frustum/lod``` node encloses its child nodes in a World-space axis-aligned bounding box and enables the appropriate child for the box's current projected 2D canvas size. 
 
 By default, all of its children are disabled when the bounding box falls outside the view frustum, but we can disable that in order to cull the children based on proximity rather than visibility, which is useful for things like disabling distant sound effects.
 
@@ -178,7 +178,7 @@ someNode.addNode({
 * Each system has its own physics engine (eg. JigLibJS) that runs in its own Web worker 
 * Using an optional ```systemId``` property on the ```physics/body``` node, multiple physics systems may be created per scene
 * Note that vectors (size, pos, velocity) on the ```physics/body``` and ``prims/box``` are arrays - we're deprecating object formats for those sort of params.
-* [```physics/body``` node implementation](http://scenejs.org/api/latest/plugins/node/physics/body.js)
+* [```frustum/cull``` node implementation](http://scenejs.org/api/latest/plugins/node/frustum/lod.js)
 
 ### Sphere-shaped Body
 
