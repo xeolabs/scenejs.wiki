@@ -1,4 +1,4 @@
-[![](http://scenejs.org/images/lod1.png)](http://scenejs.org/examples.html?page=detailCulling) | [![](http://scenejs.org/images/lod2.png)](http://scenejs.org/examples.html?page=detailCulling) | [![](http://scenejs.org/images/lod3.png)](http://scenejs.org/examples.html?page=detailCulling) | [![](http://scenejs.org/images/lod4.png)](http://scenejs.org/examples.html?page=detailCulling) 
+[![](http://scenejs.org/images/lod1.png)](http://scenejs.org/examples.html?page=frustumDetailCulling) | [![](http://scenejs.org/images/lod2.png)](http://scenejs.org/examples.html?page=frustumDetailCulling) | [![](http://scenejs.org/images/lod3.png)](http://scenejs.org/examples.html?page=frustumDetailCulling) | [![](http://scenejs.org/images/lod4.png)](http://scenejs.org/examples.html?page=frustumDetailCulling) 
 ----|----|----|---
 Distant bodies culled | Body comes closer | Body detail increases | Body detail level increase more 
 
