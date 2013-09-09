@@ -25,7 +25,7 @@ You can have an unlimited number of child nodes and size thresholds.
 
 By default, all of the children are disabled when the bounding box falls outside the view frustum, but as mentioned above, we can use the optional ```frustumCull``` property to disable that behaviour and cull the children solely on the projected box size, which actually works regardless of which direction the box is in with regard to the viewing direction. This is useful for disabling distant sound effects etc.
 
-###Example:###
+####Example:####
 ```javascript
 someNode.addNode({
    type: "frustum/lod",
