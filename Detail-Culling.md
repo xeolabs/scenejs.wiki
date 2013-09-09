@@ -5,11 +5,11 @@ Distant bodies culled | Body comes closer | Body detail increases | Body detail 
 ## Contents
 * [Overview](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#overview)
 * [Creating a Detail Culling Body](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#creating-a-detail-culling-body)
-* [Implementation](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#wiki-implementation)
+* [Implementation](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#implementation)
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#roadmap)
 
 ## Overview
-[SceneJS](http://scenejs.org) supports rigid-body physics through a collection of special node types which may be inserted into scene graphs to define physical behaviours (ie. coordinate system transformations) for child nodes. Physical simulations may be run across multiple systems, with each system running within an engine on a separate worker thread. This means that when one physics system is overloaded, it will not starve the rendering thread and other physics systems. The physics engines are pluggable - they are [JigLibJS](https://github.com/supereggbert/JigLibJS) by default, but may be easily replaced with alternatives such as [AmmoJS](https://github.com/kripken/ammo.js), [CannonJS](http://schteppe.github.io/cannon.js/), or even with a proxy to a high-performance server-based engine. 
+[SceneJS](http://scenejs.org) supports detail culling via a special ```frustum/lod``` node type, which creates a bounding box around its child nodes and selects an appropriate child for the current projected 2D canvas size of the boundary. This node type can also be configured to simply cull the children from the view when the boundary falls outside the view frustum. Internally, frustum culling is distributed across multiple culling systems, each running in a separate worker thread. This means that when one culling system is overloaded, it will not starve the main rendering thread and other culling systems. 
 
 ## Creating a Detail Culling Body
 
@@ -166,7 +166,8 @@ someNode.addNode({
 
 ![](http://scenejs.org/images/frustumCulling.png)
 
-* The ```frustum/cull``` node is implementated by this [custom node plugin](http://scenejs.org/api/latest/plugins/node/frustum/lod.js). That actually extends (wraps) a basic [ [```frustum/body```](http://scenejs.org/api/latest/plugins/node/frustum/lod.js) node type, which provides a low-level ability to subscribe to frustum intersection and 2D size updates on the bounding box.
-* For performance, culling is distributed across multiple [culling engines](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullEngine.js), each running within its own [worker thread](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullWorker.js). Each or those workers is proxied by a [system](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystem.js) which the ```frustum/cull``` nodes integrate with, and those systems are managed in a load-balanced [pool](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystemPool.js).
+* The ```frustum/lod``` node is implementated by this [custom node plugin](http://scenejs.org/api/latest/plugins/node/frustum/lod.js). 
+* For performance, culling is distributed across multiple [culling engines](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullEngine.js), each running within its own [worker thread](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullWorker.js). Each of those workers is proxied by a [system](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystem.js) in which the ```frustum/lod``` nodes create frustum collision bodies, and those systems are managed in a load-balanced [pool](http://scenejs.org/api/latest/plugins/lib/frustum/frustumCullSystemPool.js).
+* The ```frustum/lod``` node actually wraps a more basic [```frustum/body```](http://scenejs.org/api/latest/plugins/node/frustum/body.js) node type, which creates the collision body and subscribes to it's frustum intersection status and projected 2D boundary size. The ```frustum/lod``` node does the job of translating those updates into child node enables/disables. This strategy allows us to reuse the ```frustum/body``` to create new types of culling node.
 
 ## Roadmap
