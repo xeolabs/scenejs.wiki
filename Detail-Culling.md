@@ -13,7 +13,7 @@ Distant bodies culled | Body comes closer | Body detail increases | Body detail 
 
 The ```frustum/body``` node can be configured to disable all its children when the boundary falls outside the view frustum. This is an optional configuration because the node might potentially be used to switch detail for non-visible objects, such as sound sources, which could influence the scene even when they fall outside the frustum. Note that the node disables all children at the lowest level of detail, effectively working as a sort of distance culling.
 
-Internally, culling is distributed across multiple culling systems, each running in a separate web worker. This attempts to make culling efficient while preventing it from starving the main rendering thread. 
+Internally, culling is distributed across multiple culling engines, each running in its own web worker. This attempts to make culling responsive, while preventing it from starving the main rendering thread. 
 
 ## Creating a Detail Culling Body
 
