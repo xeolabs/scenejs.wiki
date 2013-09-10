@@ -1,6 +1,6 @@
 [![](http://scenejs.org/images/lod1.png)](http://scenejs.org/examples.html?page=frustumDetailCulling) | [![](http://scenejs.org/images/lod2.png)](http://scenejs.org/examples.html?page=frustumDetailCulling) | [![](http://scenejs.org/images/lod3.png)](http://scenejs.org/examples.html?page=frustumDetailCulling) | [![](http://scenejs.org/images/lod4.png)](http://scenejs.org/examples.html?page=frustumDetailCulling) 
 ----|----|----|---
-Distant bodies are culled | Bodies come closer | Detail level increases | Detail increase again
+Distant bodies are culled | Bodies come closer | Detail level increases | Further detail increase
 
 [Run this example](http://scenejs.org/examples.html?page=frustumDetailCulling)
 
