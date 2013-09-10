@@ -11,7 +11,7 @@ Distant bodies are culled | Bodies come closer | Detail level increases | Furthe
 * [Roadmap](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#roadmap)
 
 ## Overview
-[SceneJS](http://scenejs.org) supports detail culling via a special ```frustum/lod``` node type, which sets up an axis-aligned bounding box around its child nodes. Each child provides a different level of detail for the object within the boundary, and the ```frustum/lod``` enables one of its children at any instant in order to show the appropriate level of detail based on the current projected 2D canvas size of the boundary. 
+[SceneJS](http://scenejs.org) supports detail culling via the ```frustum/lod``` node, which sets up an axis-aligned bounding box around its child nodes. Each child provides a different level of detail for the object within the boundary, and the ```frustum/lod``` enables one of its children at any instant in order to show the appropriate detail level for the current projected 2D canvas size of the boundary. 
 
 The ```frustum/body``` node can be configured to disable all its children when the boundary falls outside the view frustum. This is an optional configuration because the node might potentially be used to switch detail for non-visible objects, such as sound sources, which could influence the scene even when they fall outside the frustum. Note that the node disables all children at the lowest level of detail, effectively working as a sort of distance culling.
 
