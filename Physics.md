@@ -95,7 +95,7 @@ someNode.addNode({
 ### Sphere-shaped Body
 
 Example:
-````javascript
+```javascript
 someNode.addNode({
    type: "physics/body",
 
@@ -137,7 +137,7 @@ someNode.addNode({
       }
    ]
 });
-````
+```
 
 ### Plane-shaped Body
 
