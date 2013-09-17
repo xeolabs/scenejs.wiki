@@ -12,8 +12,8 @@
 
 ### Features
 
-* Custom nodes can signal task progress (eg. data loading) - [demo](http://scenejs.org/examples.html?page=customNodeDefWithTasks)
-* Custom nodes can publish data through the API - [demo](http://scenejs.org/examples.html?page=customNodeDefWithPublications)
-* RequireJS now built in to SceneJS, so that custom nodes can load 3rd-party dependencies - [demo](http://scenejs.org/examples.html?page=customNodeDefWithRequire)
+* Nodes can signal task progress (eg. data loading) - [demo](http://scenejs.org/examples.html?page=customNodeDefWithTasks)
+* Nodes can publish data through the API - [demo](http://scenejs.org/examples.html?page=customNodeDefWithPublications)
+* Built-in RequireJS so that nodes can load 3rd-party dependencies - [demo](http://scenejs.org/examples.html?page=customNodeDefWithRequire)
 
 ### Fixes
