@@ -1,8 +1,8 @@
-[Createing a New Node Type]()
-[using a New Node Type]()
-[Using 3rd-Party Libraries in Nodes]()
-[Publishing Data from Nodes]()
-[Task Tracking on Nodes]()
+* [Createing a New Node Type]()
+* [using a New Node Type]()
+* [Using 3rd-Party Libraries in Nodes]()
+* [Publishing Data from Nodes]()
+* [Task Tracking on Nodes]()
 
 Additional node types may provided for SceneJS as a special type of plugin. This is a powerful extension mechanism which
 allows you to create your own high-level scene components that just slot straight into your scene graphs as nodes which
