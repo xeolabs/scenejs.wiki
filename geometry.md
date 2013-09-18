@@ -2,7 +2,7 @@ A **geometry** is a [[node]] subtype that defines a mesh geometry within a scene
 
 The following example defines a cube, with positions, normals, UV coordinates and indices for triangle primitives. Although this geometry supports shading and texturing, no [[material]] or [[texture]] nodes are included in this first example - see the pages for those for more info on how to shade and texture a geometry.
 
-````javascript
+```javascript
 {
 
      type: "geometry",
@@ -79,7 +79,7 @@ The following example defines a cube, with positions, normals, UV coordinates an
            20,21,22, 20,22,23  // Back
      ]
 }
-````
+```
 
 ##Vertex Colors
 

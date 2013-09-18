@@ -1,19 +1,25 @@
-* [What's a Scene Graph?](https://github.com/xeolabs/scenejs/wiki/SceneJS-Overview#whats-a-scene-graph)
-* [Draw List Compilation](https://github.com/xeolabs/scenejs/wiki/SceneJS-Overview#draw-list-compilation)
+### Contents
+* [What's a Scene Graph?]()
+* [Draw List Compilation]()
+
+[[images/procedural-city.jpg]]
 
 ### What's a Scene Graph?
+A scene graph is a data structure that arranges the logical and spatial representation of a graphical scene as a collection
+of nodes in a graph, typically a tree. Scene graphs can provide a convenient abstraction on top of low-level graphics APIs
+(such as WebGL) that encapsulates optimisations and API best practices, leaving the developer free to concentrate on scene content.
 
-[[procedural-city.jpg]]
-
-A scene graph is a data structure that arranges the logical and spatial representation of a graphical scene as a collection of nodes in a graph, typically a tree. Scene graphs can provide a convenient abstraction on top of low-level graphics APIs (such as WebGL) that encapsulates optimisations and API best practices, leaving the developer free to concentrate on scene content.
-
-A key feature of most scene graphs is state inheritance in which child nodes inherit the states set up by parents (e.g. coordinate spaces, appearance attributes etc). 
+A key feature of most scene graphs is state inheritance in which child nodes inherit the states set up by parents
+(e.g. coordinate spaces, appearance attributes etc).
 
 For SceneJS, a benefit of scene graphs is modularity, where JSON subtrees can be complete reusable components.
 
-The snippet below gives an example of a 3D scene created with SceneJS. The scene graph is a directed acyclic graph expressed in JSON, in this case defining a scene containing a blue teapot and two boxes sharing the same textured appearance. Geometry nodes are normally at the leaves, where they inherit the state defined by higher nodes, in this case the material and rotation transform.
+The snippet below gives an example of a 3D scene created with SceneJS. The scene graph is a directed acyclic graph expressed
+in JSON, in this case defining a scene containing a blue teapot and two boxes sharing the same textured appearance.
+Geometry nodes are normally at the leaves, where they inherit the state defined by higher nodes, in this case the material
+and rotation transform.
 
-```javascript
+```` javascript
 var scene = SceneJS.createScene({
     nodes: [{
         type: "material",
@@ -53,11 +59,12 @@ var scene = SceneJS.createScene({
         }]
     }]
 });
-```
+````
 
-SceneJS parses that description to create the node graph shown below. Note that geometries at the leaves inherit state from parent nodes, and that various nodes hold resources allocated for them on the GPU.
+SceneJS parses that description to create the node graph shown below. Note that geometries at the leaves inherit state
+from parent nodes, and that various nodes hold resources allocated for them on the GPU.
 
-![](http://scenejs.org/images/sceneGraphObjects3.png)
+![](images/sceneGraphObjects3.png)
 
 ### Draw List Compilation
 
@@ -69,7 +76,7 @@ SceneJS attempts to keep the code path that is re-executed per frame as short as
 
 Whenever the scene graph is subsequently updated by application code, SceneJS is often able to retain the draw list and simply redraw it for the next frame. In most cases, it can just write the updated scene node properties (materials, angles etc) straight through to the draw list nodes, without disrupting them. When app code makes a structural change to the scene graph, SceneJS will recompile only the affected portions of the draw list from the modified scene branches. In short, SceneJS is carefully designed for efficient re-synchronisation of the draw list for scene graph updates.
 
-![](http://scenejs.org/images/drawListObjects2.png)
+![](images/drawListObjects2.png)
 
 ## Shader Generation
 
