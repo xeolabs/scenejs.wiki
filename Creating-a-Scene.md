@@ -66,7 +66,7 @@ var scene = SceneJS.createScene({
 
 SceneJS parses that description to create the 3D scene shown below:
 
-[[images/secondExample.jpg]]
+[[[images/secondExample.jpg]]](http://scenejs.org/examples.html?page=secondExample)
 
 [Run this example here](http://scenejs.org/examples.html?page=secondExample).
 
@@ -97,6 +97,7 @@ Adding nodes to the scene is as simple as:
 ```javascript
 scene.getNode("myMaterial",
     function(myMaterial) {
+
         myMaterial.addNode({
             type: "translate",
                 x: 5,
@@ -116,6 +117,7 @@ Remove nodes like this:
 ```javascript
 scene.getNode("myMaterial",
     function(myMaterial) {
+
         myMaterial.destroy();
     });
 ```
