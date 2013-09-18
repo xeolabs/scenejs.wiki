@@ -1,10 +1,13 @@
+* [Introduction]()
 * [Creating a New Node Type]()
 * [using a New Node Type]()
 * [Using 3rd-Party Libraries in Nodes]()
 * [Publishing Data from Nodes]()
 * [Task Tracking on Nodes]()
 
-Additional node types may provided for SceneJS as a special type of plugin. This is a powerful extension mechanism which
+### Introduction
+
+Additional node types may provided for SceneJS via plugins. This is a powerful extension mechanism which
 allows you to create your own high-level scene components that just slot straight into your scene graphs as nodes which
 you can create and update as usual via the JSON API.
 
@@ -216,7 +219,8 @@ SceneJS.Types.addType("growingTeapot", {
                     nodes:[
 
                         // Teapot primitive,
-                        // implemented by plugin at http://scenejs.org/api/latest/plugins/node/prims/teapot.js
+                        // implemented by plugin at
+                        // http://scenejs.org/api/latest/plugins/node/prims/teapot.js
                         {
                             type:"prims/teapot"
                         }
@@ -335,7 +339,8 @@ SceneJS.Types.addType("myGrowingTeapot", {
                     nodes: [
 
                         // Teapot primitive,
-                        // implemented by plugin at http://scenejs.org/api/latest/plugins/node/prims/teapot.js
+                        // implemented by plugin at
+                        // http://scenejs.org/api/latest/plugins/node/prims/teapot.js
                         {
                             type: "prims/teapot"
                         }
