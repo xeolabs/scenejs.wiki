@@ -66,7 +66,7 @@ var scene = SceneJS.createScene({
 
 SceneJS parses that description to create the 3D scene shown below:
 
-[![images/secondExample.jpg]()](http://scenejs.org/examples.html?page=secondExample)
+[![](images/secondExample.jpg)](http://scenejs.org/examples.html?page=secondExample)
 
 [Run this example here](http://scenejs.org/examples.html?page=secondExample).
 
