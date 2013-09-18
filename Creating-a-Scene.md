@@ -40,7 +40,7 @@ var scene = SceneJS.createScene({
 
             nodes: [{
                 type: "translate",
-                id: "firstBoxPos,
+                id: "firstBoxPos",
                 x: -3.0,
                 y: 1.0,
                 z: 5.0,
