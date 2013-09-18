@@ -1,4 +1,4 @@
-* [Createing a New Node Type]()
+* [Creating a New Node Type]()
 * [using a New Node Type]()
 * [Using 3rd-Party Libraries in Nodes]()
 * [Publishing Data from Nodes]()
