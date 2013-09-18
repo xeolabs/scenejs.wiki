@@ -4,6 +4,7 @@
 * [Using 3rd-Party Libraries in Nodes]()
 * [Publishing Data from Nodes]()
 * [Task Tracking on Nodes]()
+* [Scene Compilation Hooks]()
 
 ### Introduction
 
@@ -285,7 +286,8 @@ var scene = SceneJS.createScene({
     ]
 });
 ```
-Then we'll get that node and sunscribe to its publication:
+
+Then we'll get that node and subscribe to its publication:
 
 ```javascript
 // Get the custom node
@@ -338,9 +340,9 @@ SceneJS.Types.addType("myGrowingTeapot", {
                     },
                     nodes: [
 
-                        // Teapot primitive,
-                        // implemented by plugin at
-                        // http://scenejs.org/api/latest/plugins/node/prims/teapot.js
+                    // Teapot primitive,
+                    // implemented by plugin at
+                    // http://scenejs.org/api/latest/plugins/node/prims/teapot.js
                         {
                             type: "prims/teapot"
                         }
@@ -385,7 +387,8 @@ SceneJS.Types.addType("myGrowingTeapot", {
 
     /**
      * Node destructor, unsubscribes from scene tick
-     * Aborts task if still running, ie. where the node is destroyed while the task is in process
+     * Aborts task if still running, ie. where the node
+     * is destroyed while the task is in process
      */
     destroy: function () {
         this.getScene().off(this._tick);
@@ -440,3 +443,6 @@ setInterval(function () {
 ```
 
 [Run this example](http://scenejs.org/examples.html?page=customNodeDefWithTasks)
+
+### Scene Compilation Hooks
+
