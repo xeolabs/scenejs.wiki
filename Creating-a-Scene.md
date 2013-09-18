@@ -4,7 +4,7 @@
 * [Adding Nodes]()
 * [Removing Nodes]()
 
-### What's a Scene Graph?
+### Introduction
 A scene graph is a data structure that arranges the logical and spatial representation of a graphical scene as a collection
 of nodes in a graph, typically a tree. Scene graphs can provide a convenient abstraction on top of low-level graphics APIs
 (such as WebGL) that encapsulates optimisations and API best practices, leaving the developer free to concentrate on scene content.
@@ -74,48 +74,49 @@ SceneJS parses that description to create the 3D scene shown below:
 We can animate one of those ```translate``` nodes like this:
 
 ```javascript
-scene.getNode("firstBoxPos", function (firstBoxPos) {
+scene.getNode("firstBoxPos",
+    function (firstBoxPos) {
 
-    var y = 1.0;
-    var inc = 0.02;
+        var y = 1.0;
+        var inc = 0.02;
 
-    scene.on("tick", function () {
-        firstBoxPos.setY(y);
-        y += inc;
+        scene.on("tick", function () {
+            firstBoxPos.setY(y);
+            y += inc;
 
-        if (y > 5 || y < 1.0) {
-            inc *= -1.0;
-        }
+            if (y > 5 || y < 1.0) {
+                inc *= -1.0;
+            }
+        });
     });
-});
 ```
 
 ### Adding Nodes
 Adding nodes to the scene is as simple as:
 
 ```javascript
-scene.getNode("myMaterial", function(myMaterial) {
-    myMaterial.addNode({
-        type: "translate",
-            x: 5,
-            nodes: [
-                {
-                    type: "prims/torus"
-                }
-            ]
-        }
+scene.getNode("myMaterial",
+    function(myMaterial) {
+        myMaterial.addNode({
+            type: "translate",
+                x: 5,
+                nodes: [
+                    {
+                        type: "prims/torus"
+                    }
+                ]
+            }
+        });
     });
-});
-
 ```
 
 ### Removing Nodes
 Remove nodes like this:
 
 ```javascript
-scene.getNode("myMaterial", function(myMaterial) {
-    myMaterial.destroy();
-});
-
+scene.getNode("myMaterial",
+    function(myMaterial) {
+        myMaterial.destroy();
+    });
 ```
 

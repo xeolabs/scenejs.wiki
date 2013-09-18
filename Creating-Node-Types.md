@@ -7,7 +7,7 @@
 
 ### Introduction
 
-Additional node types may provided for SceneJS via plugins. This is a powerful extension mechanism which
+New node types may provided for SceneJS via plugins. This is a powerful extension mechanism which
 allows you to create your own high-level scene components that just slot straight into your scene graphs as nodes which
 you can create and update as usual via the JSON API.
 
