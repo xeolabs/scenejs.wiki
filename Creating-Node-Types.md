@@ -1,4 +1,4 @@
-* [Introduction](Creating-Node-Types#removing-nodes)
+* [Introduction](Creating-Node-Types#introduction)
 * [Creating a New Node Type](Creating-Node-Types#creating-a-new-node-type)
 * [Using a New Node Type](Creating-Node-Types#using-a-new-node-type)
 * [Using 3rd-Party Libraries in Nodes](Creating-Node-Types#using-3rd-party-libraries-in-nodes)
@@ -340,9 +340,9 @@ SceneJS.Types.addType("myGrowingTeapot", {
                     },
                     nodes: [
 
-                    // Teapot primitive,
-                    // implemented by plugin at
-                    // http://scenejs.org/api/latest/plugins/node/prims/teapot.js
+                 // Teapot primitive,
+                 // implemented by plugin at
+                 // http://scenejs.org/api/latest/plugins/node/prims/teapot.js
                         {
                             type: "prims/teapot"
                         }
@@ -446,3 +446,4 @@ setInterval(function () {
 
 ### Scene Compilation Hooks
 
+TODO
