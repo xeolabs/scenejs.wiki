@@ -5,10 +5,10 @@ Distant bodies are culled | Bodies come closer | Detail level increases | Furthe
 [Run this example](http://scenejs.org/examples.html?page=frustumDetailCulling)
 
 ## Contents
-* [Overview](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#overview)
-* [Creating a Detail-Switched Object](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#creating-a-detail-switched-object)
-* [Implementation](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#implementation)
-* [Roadmap](https://github.com/xeolabs/scenejs/wiki/Detail-Culling#roadmap)
+* [Overview](Detail-Culling#overview)
+* [Creating a Detail-Switched Object](Detail-Culling#creating-a-detail-switched-object)
+* [Implementation](Detail-Culling#implementation)
+* [Roadmap](Detail-Culling#roadmap)
 
 ## Overview
 [SceneJS](http://scenejs.org) supports detail culling via the ```frustum/lod``` node, which sets up an axis-aligned bounding box around its child nodes. Each child provides a different level of detail for the object within the boundary, and the ```frustum/lod``` enables one of its children at any instant in order to show the appropriate detail level for the current projected 2D canvas size of the boundary. 

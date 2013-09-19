@@ -1,8 +1,8 @@
-* [What is a Scene Graph?]()
-* [Creating a Scene Graph]()
-* [Updating Nodes]()
-* [Adding Nodes]()
-* [Removing Nodes]()
+* [Introduction](Creating-a-Scene#introduction)
+* [Creating a Scene Graph](Creating-a-Scene#creating-a-scene-graph)
+* [Updating Nodes](Creating-a-Scene#updating-nodes)
+* [Adding Nodes](Creating-a-Scene#adding-nodes)
+* [Removing Nodes](Creating-a-Scene#removing-nodes)
 
 ### Introduction
 A scene graph is a data structure that arranges the logical and spatial representation of a graphical scene as a collection

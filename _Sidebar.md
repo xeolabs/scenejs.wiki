@@ -1,10 +1,9 @@
+(Work in progress!)
 
 **Tutorials**
 * [[Creating a Scene|Creating-a-Scene]]
 * [[Creating Node Types|Creating-Node-Types]]
-
-**Subsystems**
-* [[Culling|detail-culling]]
+* [[Detail Culling|detail-culling]]
 * [[Physics|physics]]
 
 **Change logs**

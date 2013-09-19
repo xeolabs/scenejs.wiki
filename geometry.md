@@ -1,6 +1,10 @@
-A **geometry** is a [[node]] subtype that defines a mesh geometry within a scene graph. It supports various primitive types, from points to triangles, allows us to share vertex arrays to reduce WebGL calls and redundant vertex use, and supports custom loading strategies, such as via binary streams.
+A **geometry** is a [[node]] subtype that defines a mesh geometry within a scene graph. It supports various primitive types,
+from points to triangles, allows us to share vertex arrays to reduce WebGL calls and redundant vertex use, and supports
+custom loading strategies, such as via binary streams.
 
-The following example defines a cube, with positions, normals, UV coordinates and indices for triangle primitives. Although this geometry supports shading and texturing, no [[material]] or [[texture]] nodes are included in this first example - see the pages for those for more info on how to shade and texture a geometry.
+The following example defines a cube, with positions, normals, UV coordinates and indices for triangle primitives.
+Although this geometry supports shading and texturing, no [[material]] or [[texture]] nodes are included in this first
+example - see the pages for those for more info on how to shade and texture a geometry.
 
 ```javascript
 {

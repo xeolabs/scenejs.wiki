@@ -1,10 +1,10 @@
-* [Introduction]()
-* [Creating a New Node Type]()
-* [using a New Node Type]()
-* [Using 3rd-Party Libraries in Nodes]()
-* [Publishing Data from Nodes]()
-* [Task Tracking on Nodes]()
-* [Scene Compilation Hooks]()
+* [Introduction](Creating-Node-Types#removing-nodes)
+* [Creating a New Node Type](Creating-Node-Types#creating-a-new-node-type)
+* [Using a New Node Type](Creating-Node-Types#using-a-new-node-type)
+* [Using 3rd-Party Libraries in Nodes](Creating-Node-Types#using-3rd-party-libraries-in-nodes)
+* [Publishing Data from Nodes](Creating-Node-Types#publishing-data-from-nodes)
+* [Task Tracking on Nodes](Creating-Node-Types#task-tracking-on-nodes)
+* [Scene Compilation Hooks](Creating-Node-Types#scene-compilation-hooks)
 
 ### Introduction
 
