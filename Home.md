@@ -8,4 +8,4 @@ Welcome to the SceneJS Wiki!
 
 ## API Changes
 * [Changes in 3.1](https://github.com/xeolabs/scenejs/wiki/Changes-in-V3.1)
-* [Changes in 3.1](https://github.com/xeolabs/scenejs/wiki/Changes-in-V3.2)
+* [Changes in 3.2](https://github.com/xeolabs/scenejs/wiki/Changes-in-V3.2)
