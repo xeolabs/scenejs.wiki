@@ -4,13 +4,26 @@ This breaks all GitHub pages that are embedded in iframes, including (at least) 
 
 Therefore, we need to redesign those examples browsers so that they don't rely on iframes.  Until then, for [SceneJS](http://scenejs.org/examples) and [xeoEngine](http://xeoengine.org/examples), you'll need to access the example pages directly. 
 
+### SceneJS
+
 For example, to access the SceneJS Spherical Billboards demo, instead of going to: 
 
-http://scenejs.org/examples.html#billboards_spherical
+http://scenejs.org/examples/index.html#billboards_spherical
 
 go to this link instead:
 
 http://scenejs.org/examples/billboards_spherical.html
 
 Note that you need to replace the '**#**' with '**\**' and add '**.html**' to the end of the URL. 
+
+### xeoEngine
+
+To access the xeoEngine Spherical Billboards demo, instead of going to: 
+
+http://xeoengine.org/examples/#billboards_spherical
+
+go to this link instead:
+
+http://xeoEngine.org/examples/billboards_spherical.html
+
 
