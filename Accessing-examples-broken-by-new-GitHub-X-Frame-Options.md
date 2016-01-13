@@ -1,6 +1,6 @@
 On January 13, 2016, GitHub suddenly set ````X-Frame-Options```` to ````DENY```` in the HTTP headers of GitHub Pages.
 
-This breaks all GitHub pages that are embedded in iframes, including the examples galleries for [SceneJS](http://scenejs.org/examples), [xeoEngine](http://xeoengine.org/examples) and [THREE.js](http://xeoengine.org).
+This breaks all GitHub pages that are embedded in iframes, including (at least) the examples galleries for [SceneJS](http://scenejs.org/examples), [xeoEngine](http://xeoengine.org/examples) and [THREE.js](http://xeoengine.org).
 
 Therefore, we need to redesign the examples browser so that they don't rely on iframes.  Until then, for [SceneJS](http://scenejs.org/examples) and [xeoEngine](http://xeoengine.org/examples), you'll need to access the example pages directly. 
 
