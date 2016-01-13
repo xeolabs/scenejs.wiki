@@ -18,7 +18,7 @@ Note that you need to replace the '**#**' with '**\**' and add '**.html**' to th
 
 ### xeoEngine
 
-To access the xeoEngine Spherical Billboards demo, instead of going to: 
+Similarly, to access the xeoEngine Spherical Billboards demo, instead of going to: 
 
 http://xeoengine.org/examples/#billboards_spherical
 
