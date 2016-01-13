@@ -12,5 +12,5 @@ go to this link instead:
 
 http://scenejs.org/examples/billboards_spherical.html
 
-Note that you need to replace the '**#**' with '**\**' and add '**.html**' to the end of the URL. This works for [xeoEngine](http://xeoengine.org) examples also.
+Note that you need to replace the '**#**' with '**\**' and add '**.html**' to the end of the URL. 
 
