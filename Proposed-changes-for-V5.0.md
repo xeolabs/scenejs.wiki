@@ -1,4 +1,4 @@
-SceneJS V5.0 will contain some API changes that will break backwards compatibility, along with a bunch of optimizations that worked out well for (xeoEngine)[http://xeoengine.org].
+SceneJS V5.0 will contain some API changes that will break backwards compatibility, along with a bunch of optimizations that worked out well for [xeoEngine](http://xeoengine.org).
 
 #### Arrays instead of vectors
 Use arrays for node attributes such as positions and colors, instead of objects. Eg instead of 
