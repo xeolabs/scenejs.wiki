@@ -11,7 +11,7 @@ we would have
 ````
 
 #### Tidy up event management
-See https://github.com/xeolabs/scenejs/issues/332
+ * See https://github.com/xeolabs/scenejs/issues/332
 
 #### Optimizations
  * Use numeric state IDs within the renderer core for faster state tracking.
