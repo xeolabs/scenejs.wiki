@@ -12,3 +12,9 @@ we would have
 
 #### Tidy up event management
 See https://github.com/xeolabs/scenejs/issues/332
+
+#### Optimizations
+ * Use numeric state IDs within the renderer core for faster state tracking.
+
+#### Task queue with per-frame budget
+ * Asynch tasks, eg. geometry generation, node creation etc, will be pushed as tasks to a global queue which will be pumped on each frame, to try to keep the FPS stable.
