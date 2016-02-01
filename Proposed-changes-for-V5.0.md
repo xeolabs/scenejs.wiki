@@ -18,3 +18,6 @@ we would have
 
 #### Task queue with per-frame budget
  * Asynch tasks, eg. geometry generation, node creation etc, will be pushed as tasks to a global queue which will be pumped on each frame, to try to keep the FPS stable.
+
+#### Node component changes
+ * Node attribute accessors will be properties that fire correspondingly-named change events when updated, similar to [xeoEngine component attributes](http://xeoengine.org/).
