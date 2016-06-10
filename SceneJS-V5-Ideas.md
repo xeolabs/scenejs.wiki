@@ -15,5 +15,4 @@ Some functions in SceneJS turned out to be best done at the app layer, and shoul
 - Remove on-demand plugin loading. That forces getting of nodes to be asynchronous, ie. ````myScene.getNode("foo", function(foo) { .. });````. Require that plugins be explicitly included JS files.
 
 ## Optimizations
-- Schedule texture/geometry/matrix updates to a task queue
-- Likewise maybe schedule scene recompilations
+- Schedule texture/geometry/matrix updates (and maybe scene recompilations) to a task queue
