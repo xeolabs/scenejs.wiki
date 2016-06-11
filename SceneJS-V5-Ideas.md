@@ -16,3 +16,6 @@ Some functions in SceneJS turned out to be best done at the app layer, and shoul
 
 ## Optimizations
 - Schedule texture/geometry/matrix updates (and maybe scene recompilations) to a task queue
+
+## Manual Mode
+- I'd love to see SceneJS expose an API that allows more control over the render loop. A first step would be optionally not starting the render loop inside SceneJS when a scene is created; just expose the `Display.render` method so the calling application can use it to draw the scene in a render loop that lives in the application. Other key lifecycle moments that might be useful to control are scene compilation (already done) and state sorting. Allowing the application to control these expensive ops would allow people to really fine-tune rendering performance for the needs of their particular application. Perhaps there could be options like `autoRender`, `autoCompile`, `autoSort` that default to true, but that the application could set to false if it wants more control.
