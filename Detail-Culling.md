@@ -1,1 +1,1 @@
-Moved to: http://xeolabs.com/articles/scenejs-detail-culling/
+Moved to: http://xeolabs.com/articles/scenejs-detail-culling
